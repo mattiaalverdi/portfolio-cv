@@ -8,4 +8,4 @@ Repository privata del lavoro `01 - NewCVStructure`.
 
 Per l'anteprima locale, aprire `02 - output\site-prototype\index.html` nel browser.
 
-**Stato:** bozza non pubblicata. GitHub Pages è disabilitato, quindi al momento non esiste un indirizzo web pubblico del sito. La repository contiene solo i sorgenti del prototipo e questo README; questionari, log e altri documenti interni restano esclusi tramite `.gitignore`.
+**Stato:** bozza non pubblicata. GitHub Pages è disabilitato, quindi al momento non esiste un indirizzo web pubblico del sito. La repository contiene il README di progetto, `.gitignore` e i sorgenti del prototipo; questionari, log e altri documenti interni restano esclusi.

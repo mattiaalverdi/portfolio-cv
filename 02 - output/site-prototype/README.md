@@ -9,7 +9,7 @@ Bozza statica compatibile con GitHub Pages, preparata sulla base delle quattro e
 - Le informazioni su Daikin e sul progetto del drive sono sintetizzate; il testo resta da approvare prima della pubblicazione.
 - Il collegamento al diario Scuba Schools International (SSI) è riportato dalla scheda QR; l'accesso pubblico non è stato verificato.
 - Il download del Curriculum Vitae (CV) non è attivo: la rev.04 contiene dati personali e non è una copia pubblica approvata. Aggiungere solo un PDF redatto e approvato.
-- Il repository remoto `mattiaalverdi/portfolio-cv` è privato. La radice locale è `01 - NewCVStructure`; `.gitignore` ammette in versione solo i tre file del sito e sé stesso, lasciando fuori questionari, log e altri documenti interni.
+- Il repository remoto `mattiaalverdi/portfolio-cv` è privato. La radice locale è `01 - NewCVStructure`; `.gitignore` ammette in versione il README di progetto, `.gitignore` e i tre file del sito, lasciando fuori questionari, log e altri documenti interni.
 - GitHub Pages non è stato abilitato. Non rendere pubblico il sito prima di approvare testi, privacy e collegamenti.
 
 ## Anteprima locale
