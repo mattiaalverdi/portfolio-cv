@@ -9,7 +9,8 @@ Bozza statica compatibile con GitHub Pages, preparata sulla base delle quattro e
 - Le informazioni su Daikin e sul progetto del drive sono sintetizzate; il testo resta da approvare prima della pubblicazione.
 - Il collegamento al diario Scuba Schools International (SSI) è riportato dalla scheda QR; l'accesso pubblico non è stato verificato.
 - Il download del Curriculum Vitae (CV) non è attivo: la rev.04 contiene dati personali e non è una copia pubblica approvata. Aggiungere solo un PDF redatto e approvato.
-- Non eseguire il rilascio su GitHub Pages prima di approvare testo, repository pubblico/privato, privacy e collegamenti.
+- Il repository remoto `mattiaalverdi/portfolio-cv` è privato. La radice locale è `01 - NewCVStructure`; `.gitignore` ammette in versione solo i tre file del sito e sé stesso, lasciando fuori questionari, log e altri documenti interni.
+- GitHub Pages non è stato abilitato. Non rendere pubblico il sito prima di approvare testi, privacy e collegamenti.
 
 ## Anteprima locale
 
@@ -17,9 +18,8 @@ Aprire `index.html` nel browser. Il sito usa soltanto `index.html` e `styles.css
 
 ## Pubblicazione futura su GitHub Pages
 
-1. Creare o indicare il repository GitHub approvato per il sito.
-2. Copiare nel repository i file di questa cartella, senza CV privati, sorgenti LaTeX, credenziali o materiali di lavoro.
-3. Abilitare GitHub Pages dal ramo/cartella approvati e verificare la pagina in un browser anonimo.
-4. Pubblicare solo dopo l'approvazione dei contenuti e della copia pubblica del CV.
+1. Confermare la visibilità del repository e l'approvazione dei contenuti.
+2. Solo dopo l'approvazione, abilitare GitHub Pages dal ramo/cartella approvati e verificare la pagina in un browser anonimo.
+3. Aggiungere un PDF solo dopo aver creato e approvato una copia pubblica priva dei dati da escludere.
 
-Il repository del progetto non è stato creato, non è stato eseguito alcun push e la pagina non è pubblicata.
+La bozza è stata caricata sul repository privato `https://github.com/mattiaalverdi/portfolio-cv` (ramo `main`). La pagina non è pubblicata e il download del CV resta disattivato.
