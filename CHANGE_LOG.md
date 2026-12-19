@@ -11,4 +11,12 @@
 | CREA | `02 - output/site-prototype/cv_04.pdf` | Copia identica al CV 04 indicato dal PM e autorizzato per la pubblicazione. |
 | CREA | `02 - output/06 - Questionario approfondimento Quest 5.md` | Questionario misto di 30 minuti; funzioni e contenuti estesi rinviati alla compilazione. |
 | MOD | `README.md`, `02 - output/site-prototype/README.md` | Aggiornati stato beta, URL previsto e perimetro dei file pubblicati. |
-| GIT | Repository `portfolio-cv` | Commit previsto: `feat: publish portfolio beta with CV 04 download`. |
+| GIT | Repository `portfolio-cv` | Commit `1641d18`: `feat: publish portfolio beta with CV 04 download`. |
+
+## Iterazione 2 — 2026-12-19
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| MOD | `.github/workflows/pages.yml` | Abilitazione esplicita di GitHub Pages tramite `configure-pages`; il primo tentativo si è fermato perché Pages non era ancora configurato. |
+| TEST | GitHub Actions run `50528971750` | `configure-pages` ha restituito Not Found con enablement disattivato; retry con abilitazione esplicita. |
+| GIT | Repository `portfolio-cv` | Commit previsto: `fix: enable GitHub Pages for beta deployment`. |
