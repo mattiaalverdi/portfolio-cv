@@ -1,5 +1,6 @@
 /*
 !/.gitignore
+!/README.md
 !/02 - output/
 /02 - output/*
 !/02 - output/site-prototype/
