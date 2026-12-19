@@ -1,0 +1,14 @@
+# CHANGE LOG — NewCVStructure
+
+## Iterazione 1 — 2026-12-19
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| MOD | `.gitignore` | Rimosse le esclusioni su richiesta del PM; i documenti locali sono accessibili alle ricerche CLI. |
+| CREA | `.github/workflows/pages.yml` | Configurato il deploy di Pages con un artefatto limitato ai file pubblici del sito e al CV approvato. |
+| MOD | `02 - output/site-prototype/index.html` | Aggiunto un avviso beta e il collegamento al download del CV 04. |
+| MOD | `02 - output/site-prototype/styles.css` | Aggiunti stili responsivi per l'avviso beta e il link di download. |
+| CREA | `02 - output/site-prototype/cv_04.pdf` | Copia identica al CV 04 indicato dal PM e autorizzato per la pubblicazione. |
+| CREA | `02 - output/06 - Questionario approfondimento Quest 5.md` | Questionario misto di 30 minuti; funzioni e contenuti estesi rinviati alla compilazione. |
+| MOD | `README.md`, `02 - output/site-prototype/README.md` | Aggiornati stato beta, URL previsto e perimetro dei file pubblicati. |
+| GIT | Repository `portfolio-cv` | Commit previsto: `feat: publish portfolio beta with CV 04 download`. |

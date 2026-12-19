@@ -103,6 +103,34 @@ a:focus-visible {
   color: var(--mint);
 }
 
+.beta-banner {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid rgba(255, 209, 102, 0.55);
+  border-radius: 4px;
+  background: rgba(255, 209, 102, 0.1);
+}
+
+.beta-label {
+  flex: 0 0 auto;
+  padding: 0.15rem 0.45rem;
+  border-radius: 3px;
+  background: #ffd166;
+  color: #211600;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.beta-banner p {
+  margin: 0;
+  color: var(--ink);
+  font-size: 0.88rem;
+}
+
 .hero {
   display: grid;
   min-height: 620px;
@@ -574,13 +602,10 @@ h1 span {
   color: var(--mint);
 }
 
-.cv-notice {
+.cv-download {
   grid-column: 2;
+  justify-self: start;
   margin: 1.2rem 0 0;
-  padding-left: 0.8rem;
-  border-left: 2px solid var(--lilac);
-  color: var(--muted);
-  font-size: 0.78rem;
 }
 
 .site-footer {
@@ -634,7 +659,7 @@ h1 span {
   }
 
   .social-links,
-  .cv-notice {
+  .cv-download {
     grid-column: 1;
     grid-row: auto;
   }
