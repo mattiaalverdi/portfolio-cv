@@ -1,0 +1,9 @@
+/*
+!/.gitignore
+!/02 - output/
+/02 - output/*
+!/02 - output/site-prototype/
+/02 - output/site-prototype/*
+!/02 - output/site-prototype/index.html
+!/02 - output/site-prototype/styles.css
+!/02 - output/site-prototype/README.md
