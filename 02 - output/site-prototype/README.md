@@ -13,6 +13,6 @@ Prototipo statico in inglese, compatibile con GitHub Pages, preparato sulla base
 
 ## Anteprima e beta
 
-Aprire `index.html` nel browser per l'anteprima locale. Il workflow GitHub Actions pubblica la beta all'indirizzo previsto <https://mattiaalverdi.github.io/portfolio-cv/> dopo una sua esecuzione riuscita.
+Aprire `index.html` nel browser per l'anteprima locale. Il workflow è pronto, ma la pubblicazione è bloccata finché GitHub Pages non viene configurato in **Settings → Pages** con visibilità **Public** e sorgente **GitHub Actions**. Il token del workflow non ha potuto creare il sito; la URL prevista è <https://mattiaalverdi.github.io/portfolio-cv/> dopo la configurazione e un'esecuzione riuscita.
 
 La beta non è la versione finale: le sezioni aggiuntive e le interazioni richieste saranno progettate dopo la compilazione e l'approvazione del questionario `06 - Questionario approfondimento Quest 5.md`.

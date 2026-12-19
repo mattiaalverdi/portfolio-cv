@@ -19,4 +19,12 @@
 |--------|-----------------|------|
 | MOD | `.github/workflows/pages.yml` | Abilitazione esplicita di GitHub Pages tramite `configure-pages`; il primo tentativo si è fermato perché Pages non era ancora configurato. |
 | TEST | GitHub Actions run `50528971750` | `configure-pages` ha restituito Not Found con enablement disattivato; retry con abilitazione esplicita. |
-| GIT | Repository `portfolio-cv` | Commit previsto: `fix: enable GitHub Pages for beta deployment`. |
+| GIT | Repository `portfolio-cv` | Commit `94934c3`: `fix: enable GitHub Pages for beta deployment`; il deploy resta bloccato dai permessi Pages. |
+
+## Iterazione 3 — 2026-12-19
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| MOD | `README.md`, `02 - output/site-prototype/README.md` | Documentato che il deploy è bloccato finché GitHub Pages non viene configurato manualmente; mantenuto l'avviso di non rendere pubblica la repo senza autorizzazione. |
+| TEST | GitHub Actions run `50529091985`; URL Pages | `configure-pages` con `enablement: true` ha restituito `Resource not accessible by integration`; l'URL previsto risponde 404. Richiesta configurazione Pages da Settings. |
+| GIT | Repository `portfolio-cv` | Commit previsto: `docs: record Pages setup blocker and beta status`. |
