@@ -167,7 +167,7 @@ CV_yyyymmdd_AlverdiMattia
 
 dove metti annno mese e giorno (01 se 1 ) quando lo scarichi.
 
-**ESITO:** In corso: revisionata la beta 1.1.4 con foto a sfondo trasparente, tema chiaro/scuro persistente, timeline in ordine decrescente, linea COVID integrata e senza ingrandimento delle card. Il dettaglio master include un riassunto tecnico da PDF/abstract (150 parole circa); il bachelor segnala esplicitamente che la fonte completa non è ancora disponibile. Prima della pubblicazione restano da verificare il run Pages e i contenuti live.
+**ESITO:** Completata con un elemento documentato come aperto: beta 1.1.4 pubblicata con foto trasparente, tema chiaro/scuro persistente, timeline decrescente, COVID integrato nella linea principale, titoli a larghezza completa, rimozione dell’ingrandimento delle card e download CV datato. Il dettaglio master contiene il riassunto tecnico verificato dal PDF ufficiale. Il bachelor segnala chiaramente che il testo completo non è presente in `00 - input` e non viene inventato. Run Pages `50673735809` riuscito; homepage e `profile.png` rispondono `200`.
 
 ---
 

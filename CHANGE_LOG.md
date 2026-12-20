@@ -63,6 +63,7 @@
 | MOD | `02 - output/site-prototype/index.html` | Aggiunti tema chiaro/scuro, nome CV datato, timeline decrescente, abstract tecnico master e stato bachelor. |
 | MOD | `02 - output/site-prototype/styles.css` | Rimossa ingrandimento delle timeline, titolo sezioni a larghezza completa, linee COVID e supporto tema chiaro. |
 | MOD | `02 - output/site-prototype/profile.png` | Sfondo bianco reso trasparente e foto adattata al pannello senza ritaglio della testa. |
+| MOD | `02 - output/site-prototype/index.html` | Aggiunta panoramica del percorso meccatronico e riassunto tecnico verificato della tesi master; bachelor lasciato esplicitamente incompleto fino alla fonte. |
 
 ## Iterazione 7 — 2026-12-20
 
