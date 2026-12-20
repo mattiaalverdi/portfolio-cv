@@ -46,3 +46,12 @@
 | MOD | `02 - output/site-prototype/styles.css` | Aggiunto il colore mint ai punti del wordmark. |
 | TEST | GitHub Pages run `50662239043` | Workflow terminato con esito `success`; homepage live verificata con HTTP 200. |
 | GIT | Repository `portfolio-cv` | Commit `b88698b` pubblicato su `main`. |
+
+## Iterazione 6 — 2026-12-20
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| MOD | `02 - output/site-prototype/index.html` | Aggiornati hero, About, timeline parallela, progetti tesi/VFD, link diving e skills. |
+| MOD | `02 - output/site-prototype/styles.css` | Aggiunto header sticky, menu attivo, timeline parallela, progetto list e skill molecule. |
+| TEST | GitHub Pages run `50663428324` | Workflow terminato con esito `success`; homepage live verificata con HTTP 200. |
+| GIT | Repository `portfolio-cv` | Commit `10d3fc4` pubblicato su `main`. |

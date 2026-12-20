@@ -1,0 +1,206 @@
+# SESSION LOG — NewCVStructure
+
+## Sessione 2026-12-19 18:42
+
+**Direttiva PM:** Eseguire la quest 1 del prompt `01 - NewCVStructure prompt_261219.md`: raccogliere requisiti per un portfolio web-CV tramite Q&A e questionari, quindi predisporre un piano preliminare; non implementare né pubblicare il sito.
+**Prompt generato:** Completare il kickoff documentale, uniformare le sigle alla prima occorrenza, verificare che il piano rispecchi le risposte e mantenere espliciti i gate di privacy e le decisioni aperte.
+**Modello esecuzione:** Auto (selezione runtime).
+
+### Operazioni eseguite
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| MOD | `01 - NewCVStructure prompt_261219.md` | Registrate le risposte Q&A; chiarite le sigle nel testo e aggiornato l'esito della quest. |
+| CREA/MOD | `02 - output/01 - Questionario profilo e contenuti.md` | Creato il questionario e uniformata la prima occorrenza delle sigle. |
+| CREA/MOD | `02 - output/02 - Questionario sicurezza e privacy.md` | Creato questionario/informativa; espansi CV, PDF e HTTPS. |
+| CREA/MOD | `02 - output/03 - Questionario funzioni e transizioni.md` | Creato questionario e reso esplicito il significato di CV e PDF. |
+| CREA/MOD | `02 - output/04 - Questionario requisiti per il piano.md` | Creato questionario e uniformate le sigle tecniche. |
+| CREA/MOD | `02 - output/05 - Piano preliminare di sviluppo.md` | Redatto il piano con fasi, rischi, criteri di accettazione e decisioni da chiudere. |
+| TEST | Ricerca delle sigle nei documenti Markdown | Verificata la presenza delle espansioni alla prima occorrenza nei materiali del kickoff. |
+
+### Risultato
+
+Q&A iniziale completata e piano preliminare disponibile in `02 - output`. Nessun codice del sito è stato scritto né pubblicato. Le informazioni pubbliche restano soggette ad approvazione preventiva.
+
+### Elementi aperti / da supervisionare
+
+- Completare i quattro questionari e chiudere le decisioni elencate nel piano.
+- Approvare una versione pubblica del CV, escludendo dati personali o informazioni aziendali non autorizzate.
+- Verificare il diario SSI senza autenticazione e scegliere hosting/dominio prima di implementare o pubblicare.
+
+## Sessione 2026-12-19 19:41
+
+**Direttiva PM:** Creare la repo e mostrare il risultato preliminare; i sorgenti devono restare nel lavoro `01 - NewCVStructure`.
+**Prompt generato:** Creare una repo remota privata nella radice indicata, caricare soltanto i file statici del sito e mostrare l'anteprima locale; non abilitare GitHub Pages.
+**Modello esecuzione:** Auto (selezione runtime).
+
+### Operazioni eseguite
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| CREA | `01 - NewCVStructure/.gitignore` | Allowlist che esclude documenti interni e mantiene in versione soltanto i file del sito e `.gitignore`. |
+| CREA/MOD | Repo privata `mattiaalverdi/portfolio-cv` | Branch `main`; commit iniziale `a7b5986`; aggiornamento README `2d60a62`; quattro file versionati. |
+| TEST | Repository GitHub | Verificati visibilità privata, SHA remoto coincidente col commit locale, quattro soli file versionati e GitHub Pages non configurato. |
+| APRI | `02 - output/site-prototype/index.html` | Anteprima locale aperta nel browser. |
+
+### Risultato
+
+Repository remota privata pronta per la revisione: <https://github.com/mattiaalverdi/portfolio-cv>. GitHub Pages non è abilitato e non è stata pubblicata alcuna pagina.
+
+### Elementi aperti / da supervisionare
+
+- Rivedere il sito nella preview e approvare i contenuti prima di un eventuale rilascio pubblico.
+- Creare una copia pubblica del CV prima di aggiungere il download.
+- Verificare il diario SSI da una sessione anonima; la privacy del profilo esterno non è stata testata.
+
+## Sessione 2026-12-19 19:53
+
+**Direttiva PM:** Inserire nel README di progetto il link al sito.
+**Prompt generato:** Aggiungere nel README principale il link disponibile al prototipo privato, includere il README nel repository e non inventare un URL pubblico mentre GitHub Pages resta disabilitato.
+**Modello esecuzione:** Auto (selezione runtime).
+
+### Operazioni eseguite
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| CREA | `01 - NewCVStructure/README.md` | Link alla cartella del prototipo su GitHub e percorso di anteprima locale; indicato che il sito non è pubblicato. |
+| MOD | `01 - NewCVStructure/.gitignore` | Consentito il README root nella allowlist della repo, mantenendo esclusi i documenti interni. |
+| MOD | Repo privata `mattiaalverdi/portfolio-cv` | README di progetto aggiunto al repository; Pages resta disabilitato. |
+
+### Risultato
+
+Il README principale permette di raggiungere i sorgenti del prototipo privato e contiene il percorso per aprire l'anteprima locale. Un URL live non esiste ancora.
+
+## Sessione 2026-12-19 19:31
+
+**Direttiva PM:** Eseguire la Quest 2 del prompt: preparare un primo sito per GitHub Pages e ricostruire cronologicamente le esperienze dalle quattro versioni del CV.
+**Prompt generato:** Confrontare in locale i PDF 01–04, creare una bozza statica in inglese adatta a GitHub Pages, escludere dati personali e non pubblicare né collegare il CV non approvato.
+**Modello esecuzione:** Auto (selezione runtime); routing medio-avanzato, nessuna autorizzazione premium.
+
+### Operazioni eseguite
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| TEST | `CV_2026/AlverdiMattiaCV2026_01.pdf`–`_04.pdf` | Estratto testo in locale con `pdftotext` già installato; il profilo tecnico MarkItDown non era disponibile. Confrontati date ed esperienze; nessuna installazione. |
+| CREA | `02 - output/site-prototype/index.html` | Pagina statica in inglese con profilo, timeline, progetto, competenze e collegamenti. |
+| CREA | `02 - output/site-prototype/styles.css` | Layout responsive, stile futuristico-minimalista, focus visibile e supporto al movimento ridotto. |
+| CREA | `02 - output/site-prototype/README.md` | Istruzioni di anteprima e pubblicazione futura con gate esplicito; repository non creato. |
+| MOD | `02 - output/05 - Piano preliminare di sviluppo.md` | Aggiunto lo stato reale dopo la Quest 2 e i gate ancora aperti. |
+| MOD | `01 - NewCVStructure prompt_261219.md` | Aggiornati gli esiti delle quest con lo stato effettivo. |
+| TEST | Validazione HTML/CSS locale | Tag bilanciati, ID univoci e ancore valide, link esterni con `noopener noreferrer`, breakpoint responsive, movimento ridotto, contrasto minimo 4,5:1 per il testo secondario su pannello; verificata l'assenza dei dati personali campionati e di link a PDF. |
+
+### Risultato
+
+Disponibile un prototipo locale compatibile con GitHub Pages in `02 - output/site-prototype/`. La cronologia unifica le quattro revisioni in eventi professionali unici. Nessun dato personale di contatto è incluso e il PDF pubblico non è ancora collegato.
+
+### Elementi aperti / da supervisionare
+
+- Approvare testo, descrizione del progetto aziendale e repository pubblico o privato.
+- Creare/indicare il repository GitHub e autorizzare il rilascio; nessun push o deploy è stato eseguito.
+- Preparare e approvare una versione pubblica del CV prima di attivare il download.
+- Verificare il diario SSI senza autenticazione; il rendering visivo su browser/dispositivo non è stato provato.
+
+## Sessione 2026-12-19 20:19
+
+**Direttiva PM:** Eseguire la Quest 5 in modalità fleet/orchestrazione avanzata, preparare il questionario di approfondimento e pubblicare una beta con il CV 04 scaricabile.
+**Prompt generato:** Creare un questionario misto di circa 30 minuti; aggiornare la beta solo con un avviso chiaro e il download approvato del CV 04; rinviare foto e nuove funzionalità fino alla compilazione; pubblicare la pagina mantenendo privata la repo e limitando l'artefatto ai soli file approvati.
+**Modello esecuzione:** Auto; tier Avanzato/Massimo non selezionato.
+
+### Operazioni eseguite
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| CREA | `02 - output/06 - Questionario approfondimento Quest 5.md` | Questionario misto da 30 minuti; compilazione ancora da parte del PM. |
+| MOD | `02 - output/site-prototype/index.html`, `styles.css` | Aggiunto avviso BETA e link scaricabile al CV 04 originale. |
+| CREA | `02 - output/site-prototype/cv_04.pdf` | Copia identica al file indicato dal PM, verificata con SHA-256 e autorizzata alla pubblicazione pubblica. |
+| CREA | `.github/workflows/pages.yml` | Workflow che trasferisce nell'artefatto soltanto `index.html`, `styles.css` e `cv_04.pdf`; questionari, prompt e log restano fuori. |
+| MOD | `.gitignore`, `README.md`, `02 - output/site-prototype/README.md` | Rimosse le esclusioni richieste dal PM e documentati beta, download e perimetro di pubblicazione. |
+| CREA | `CHANGE_LOG.md` | Registrata l'iterazione. |
+| MOD | `01 - NewCVStructure prompt_261219.md` | Chiusa la Quest 5 con esito parziale; registrati questionario, beta, commit e blocco Pages. |
+| TEST | Verifica HTML e artefatto Pages | 13 link controllati, nessun ID duplicato, link locali presenti, supporto a movimento ridotto; artefatto limitato ai tre file autorizzati. |
+| GIT | Repository privata `mattiaalverdi/portfolio-cv` | Commit `1641d18`, `94934c3` e `9d1a96a` inviati a `main`; Pages non ancora pubblicato. |
+
+### Risultato
+
+Questionario pronto e beta aggiornata. La repository sorgente è rimasta privata. Il deploy Pages è fallito anche con `enablement: true` perché il token GitHub Actions non può creare il sito (`Resource not accessible by integration`); la URL prevista risponde 404. Il CV 04 originale contiene dati personali; la sua inclusione pubblica è stata autorizzata esplicitamente dal PM, ma non risulta ancora pubblicata.
+
+### Elementi aperti / da supervisionare
+
+- Impostare manualmente in GitHub **Settings → Pages** la visibilità pubblica del sito e la sorgente **GitHub Actions**, poi rilanciare il workflow. Se la visibilità pubblica non è disponibile per la repo privata, chiedere autorizzazione prima di cambiare la visibilità della repository.
+- Il PM deve compilare il questionario prima di aggiungere foto, nuove sezioni, animazioni o contenuti dettagliati.
+- Quest 5 chiusa con esito parziale su richiesta del PM; il deploy resta bloccato in attesa della configurazione manuale di Pages.
+
+## Sessione 2026-12-19 20:06
+
+**Direttiva PM:** Non escludere dalla CLI i file della nuova struttura in `01 - NewCVStructure`.
+**Prompt generato:** Rimuovere le regole `.gitignore` che nascondono i documenti interni, rendendoli disponibili alle ricerche e aggiungibili a Git; non eseguire commit né push.
+**Modello esecuzione:** Auto (selezione runtime).
+
+### Operazioni eseguite
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| MOD | `.gitignore` | Rimosse le esclusioni; i file del progetto sono ora visibili alle ricerche e tracciabili da Git. |
+| MOD | `01 - log/SESSION_LOG.md` | Registrata la modifica e il relativo perimetro. |
+| TEST | `git status` e `git check-ignore` | Verificare che i documenti non siano più ignorati. |
+
+### Risultato
+
+I documenti interni non sono più esclusi tramite `.gitignore`; nessun commit o push è stato eseguito.
+
+### Elementi aperti / da supervisionare
+
+- I documenti interni saranno candidati all'aggiunta nei prossimi commit della repository.
+
+## Sessione 2026-12-20 18:58
+
+**Direttiva PM:** Aggiornare il link del divelog, mostrare il primo render del CV su GitHub Pages e spiegare il precedente errore.
+
+### Operazioni eseguite
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| TEST | GitHub Pages API e workflow | Repository privata diagnosticata come causa del blocco per il piano attuale; l'URL pubblicato restituiva 404. |
+| GIT | Repository `portfolio-cv` | Dopo le autorizzazioni esplicite del PM, repository resa pubblica e Pages attivato con sorgente GitHub Actions. |
+| DEPLOY | GitHub Actions run `50660207718` | Workflow terminato con esito `success`. |
+| TEST | URL Pages e PDF | Pagina principale e `cv_04.pdf` verificati con HTTP 200. |
+| MOD | README e prompt Quest 1 | Inserito l'URL live; mantenuto invariato il link personale SSI del divelog. |
+
+### Risultato
+
+Il primo render è disponibile su <https://mattiaalverdi.github.io/portfolio-cv/>. Il PDF è disponibile su <https://mattiaalverdi.github.io/portfolio-cv/cv_04.pdf>. L'errore precedente era dovuto alla mancanza di configurazione Pages compatibile con il piano/repository privata: il token GitHub Actions non aveva il permesso di creare il sito.
+
+## Sessione 2026-12-20 19:16
+
+**Direttiva PM:** Aggiornare il wordmark del sito con `M.A.` secondo l'immagine allegata alla q2.
+
+### Operazioni eseguite
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| MOD | `02 - output/site-prototype/index.html` | Inserito il wordmark `M.A.` con i punti separati per mantenere il colore mint. |
+| MOD | `02 - output/site-prototype/styles.css` | Applicato `var(--mint)` ai punti del wordmark. |
+| TEST | GitHub Pages run `50662239043` | Workflow terminato con esito `success`; pagina live HTTP 200. |
+| GIT | Repository `portfolio-cv` | Commit `b88698b` pubblicato su `main`. |
+
+### Risultato
+
+Il header pubblicato mostra `M.A.` con i due punti in colore mint e conserva l'`aria-label` esistente.
+
+## Sessione 2026-12-20 19:24
+
+**Direttiva PM:** Implementare la q3: nuova frase d'ingresso e heading, role Mechatronics Engineer, menu sticky, timeline parallela, tesi, diving portfolio e skills a atomi/elettroni.
+
+### Operazioni eseguite
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| MOD | `02 - output/site-prototype/index.html` | Aggiornati copy, timeline, progetti, diving link e skills; aggiunto script per la sezione attiva. |
+| MOD | `02 - output/site-prototype/styles.css` | Implementato header sticky, layout timeline parallela e skill molecule responsive. |
+| TEST | Link diving portfolio | URL corretto verificato con HTTP 200. |
+| DEPLOY | GitHub Pages run `50663428324` | Workflow terminato con esito `success`; homepage verificata con HTTP 200. |
+| GIT | Repository `portfolio-cv` | Commit `10d3fc4` pubblicato su `main`. |
+
+### Risultato
+
+La q3 è stata implementata nel prototipo live. Le descrizioni delle tesi restano limitate ai dati presenti nel CV 04 locale; non sono stati inseriti abstract ufficiali non verificabili.
