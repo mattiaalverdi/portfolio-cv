@@ -244,7 +244,7 @@ rimettila .
 
 per oggi ci fermiamo qui.
 
-**ESITO:** Completata. Beta 1.1.6: rimossa l'immagine LNL mantenendo indirizzo e link; ampliato il layout desktop; ripristinata la timeline a diagramma di flusso con rami, merge e COVID rosso; aggiornati README, changelog e testi. Deploy in corso con commit/push e verifica Pages.
+**ESITO:** Completata. Beta 1.1.6 pubblicata con commit `6b24fb9`; workflow `50678018489` riuscito. Rimossa l'immagine LNL mantenendo indirizzo e link; ampliato il layout desktop; ripristinata la timeline a diagramma di flusso con rami, merge e COVID rosso. Homepage live restituisce `200`, mentre `lnl-legnaro.png` restituisce `404`.
 
 ---
 
