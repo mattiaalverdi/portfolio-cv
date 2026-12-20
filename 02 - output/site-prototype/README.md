@@ -9,10 +9,10 @@ Prototipo statico in inglese, compatibile con GitHub Pages, preparato sulla base
 - Le informazioni su Daikin e sul progetto del drive sono sintetizzate; le nuove descrizioni tecniche restano da raccogliere e approvare.
 - Il collegamento al diario Scuba Schools International (SSI) è riportato dalla scheda QR; l'accesso pubblico non è stato verificato.
 - La copia pubblica del CV 04 è quella originale scelta dal PM. Il documento contiene dati personali.
-- La repo sorgente `mattiaalverdi/portfolio-cv` resta privata. Il workflow di Pages copia nell'artefatto soltanto `index.html`, `styles.css` e `cv_04.pdf`, non i README, questionari, prompt o log.
+- La repository sorgente `mattiaalverdi/portfolio-cv` è pubblica. Il workflow di Pages copia nell'artefatto soltanto `index.html`, `styles.css` e `cv_04.pdf`, non i README, questionari, prompt o log.
 
 ## Anteprima e beta
 
-Aprire `index.html` nel browser per l'anteprima locale. Il workflow è pronto, ma la pubblicazione è bloccata finché GitHub Pages non viene configurato in **Settings → Pages** con visibilità **Public** e sorgente **GitHub Actions**. Il token del workflow non ha potuto creare il sito; la URL prevista è <https://mattiaalverdi.github.io/portfolio-cv/> dopo la configurazione e un'esecuzione riuscita.
+Aprire `index.html` nel browser per l'anteprima locale o visitare il sito pubblicato su <https://mattiaalverdi.github.io/portfolio-cv/>. Il workflow `50660207718` è terminato con esito `success`.
 
 La beta non è la versione finale: le sezioni aggiuntive e le interazioni richieste saranno progettate dopo la compilazione e l'approvazione del questionario `06 - Questionario approfondimento Quest 5.md`.

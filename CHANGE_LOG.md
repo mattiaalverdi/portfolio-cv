@@ -28,3 +28,12 @@
 | MOD | `README.md`, `02 - output/site-prototype/README.md` | Documentato che il deploy è bloccato finché GitHub Pages non viene configurato manualmente; mantenuto l'avviso di non rendere pubblica la repo senza autorizzazione. |
 | TEST | GitHub Actions run `50529091985`; URL Pages | `configure-pages` con `enablement: true` ha restituito `Resource not accessible by integration`; l'URL previsto risponde 404. Richiesta configurazione Pages da Settings. |
 | GIT | Repository `portfolio-cv` | Commit previsto: `docs: record Pages setup blocker and beta status`. |
+
+## Iterazione 4 — 2026-12-20
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| GIT | Repository `portfolio-cv` | Repository resa pubblica con autorizzazione esplicita del PM. |
+| DEPLOY | GitHub Pages | Pages attivato con `build_type: workflow` e sorgente GitHub Actions. |
+| TEST | Run `50660207718` | Workflow terminato con esito `success`; pagina principale e CV 04 rispondono HTTP 200. |
+| MOD | `README.md`, `02 - output/site-prototype/README.md`, `01 - NewCVStructure prompt_261220.md` | Inserito l'URL pubblico verificato e chiusa la quest con esito completato. |
