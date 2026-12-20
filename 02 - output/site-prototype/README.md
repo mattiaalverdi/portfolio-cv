@@ -1,4 +1,4 @@
-# Technical README — portfolio beta 1.1.5
+# Technical README — portfolio beta 1.1.6
 
 ## Purpose
 
@@ -10,7 +10,6 @@ Static portfolio for Mattia Alverdi, published with GitHub Pages. The source is 
 - `styles.css`: dark/light themes, responsive layout, Git-style timeline, lateral panel transitions and the atom-style skills/languages cards.
 - `source/content/content.json`: editable public text blocks.
 - `profile.png`: approved transparent portrait.
-- `lnl-legnaro.png`: image served from the official INFN-LNL website.
 - `cv_04.pdf`: public CV approved by the PM.
 
 ## Technical choices
@@ -46,6 +45,6 @@ Open `http://localhost:8000/`. Use HTTP rather than `file://` so `fetch()` can l
 
 ## Deployment
 
-GitHub Actions publishes only the public HTML, CSS, profile, INFN-LNL image, CV PDF and content JSON. Internal prompts, logs and questionnaires are excluded.
+GitHub Actions publishes only the public HTML, CSS, profile, CV PDF and content JSON. The master’s thesis detail retains the INFN-LNL address and official website link without an institutional image. Internal prompts, logs and questionnaires are excluded.
 
 Commit and push `main` to rerun Pages. Increment the beta label in `index.html` and `content.json` for every revision.

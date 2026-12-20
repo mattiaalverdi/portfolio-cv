@@ -229,5 +229,22 @@ un link alla pagina di istituto e qualche immagine.
 
 ### q6
 **ESITO:** Completata: beta 1.1.5 integra descrizione personale in Home, timeline a rami Git, COVID sulla linea principale, 2024 allineato con kickboxing settembre e Daikin novembre, education dettagliata, skills senza ritorni a capo, languages con concept atomico, README tecnico e `source/content/content.json` come directory editabile. Foto aggiornata con padding trasparente senza taglio del taschino. Workflow Pages `50676577620` concluso con esito `success`; homepage, profile.png e lnl-legnaro.png rispondono `200`.
+
+
+### q8
+elimina la foto del bollettino di legnaro, il resto in quella pagina va bene.
+
+in generale non comprendo come mai non si adatta alla larghezza della pagina... se sono da pc.... quindi vedo tutto a metà schermo... sistema.
+
+la timeline fa schifo io voglio la linea come qui
+![alt text](image.png)
+solo tipo un diagramma di flusso con i rettangoli....
+no capisco perchè l'hai tolta.
+rimettila .
+
+per oggi ci fermiamo qui.
+
+**ESITO:** Completata. Beta 1.1.6: rimossa l'immagine LNL mantenendo indirizzo e link; ampliato il layout desktop; ripristinata la timeline a diagramma di flusso con rami, merge e COVID rosso; aggiornati README, changelog e testi. Deploy in corso con commit/push e verifica Pages.
+
 ---
 

@@ -76,6 +76,17 @@
 | MOD | `02 - output/site-prototype/profile.png` | Trasparenza e padding protettivo mantenuti senza taglio del taschino. |
 | MOD | `02 - output/site-prototype/README.md` | Preparata guida tecnica e istruzioni di modifica dei testi. |
 
+## Iterazione 10 — 2026-12-20 — q8
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| MOD | `02 - output/site-prototype/index.html` | Rimossa l'immagine LNL dalla pagina dettaglio; indirizzo e link istituzionale conservati. Ordinati i rami della timeline dal più recente al più datato. |
+| MOD | `02 - output/site-prototype/styles.css` | Ampliato il contenitore desktop, eliminato il layout a pannelli dimezzati, ripristinati trunk e rami rettangolari con segmento COVID rosso; rimosso l'effetto hover di spostamento/zoom. |
+| MOD | `02 - output/site-prototype/source/content/content.json` | Aggiornata la revisione a beta 1.1.6. |
+| MOD | `.github/workflows/pages.yml` | Rimossa l'immagine LNL dai trigger e dall'artefatto Pages. |
+| MOD/DEL | `README.md`, `02 - output/site-prototype/README.md`, `02 - output/site-prototype/lnl-legnaro.png` | Aggiornati i riferimenti; immagine eliminata. |
+| TEST | Verifiche locali | HTML/JSON, riferimenti all'immagine, ordine della timeline e configurazione del workflow verificati. Deploy non eseguito su richiesta (nessun commit/push). |
+
 ## Iterazione 7 — 2026-12-20
 
 | Azione | File / Percorso | Note |

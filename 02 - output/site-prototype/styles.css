@@ -8,7 +8,7 @@
   --line: rgba(191, 204, 238, 0.16);
   --mint: #89f0d0;
   --lilac: #a69aff;
-  --width: 1120px;
+  --width: 1600px;
   font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
 }
 
@@ -308,11 +308,7 @@ h1 span {
   font-size: 0.9rem;
   font-weight: 650;
   text-decoration: none;
-  transition: background-color 180ms ease, border-color 180ms ease, transform 180ms ease;
-}
-
-.button:hover {
-  transform: translateY(-2px);
+  transition: background-color 180ms ease, border-color 180ms ease;
 }
 
 .button-primary {
@@ -478,8 +474,8 @@ body[data-theme="light"] .site-header {
 
 .section-block {
   display: grid;
-  grid-template-columns: minmax(220px, 0.75fr) minmax(0, 1.25fr);
-  gap: clamp(2rem, 7vw, 7rem);
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2rem;
   padding-block: 6rem;
   border-top: 1px solid var(--line);
 }
@@ -500,6 +496,8 @@ body[data-theme="light"] .site-header {
 
 .section-heading h2,
 .connect-panel h2 {
+  width: 100%;
+  max-width: none;
   margin-bottom: 1rem;
   font-size: clamp(2rem, 4vw, 3.25rem);
   letter-spacing: -0.045em;
@@ -582,51 +580,80 @@ body[data-theme="light"] .site-header {
   position: relative;
   grid-column: 1 / -1;
   display: grid;
-  gap: 1.1rem;
+  gap: 1.25rem;
   width: 100%;
-  padding: 0.25rem 0 0.5rem;
+  padding: 0.5rem 0 1rem;
 }
 
 .git-master-line {
   position: absolute;
-  top: 1.5rem;
-  bottom: 1.5rem;
-  left: 9.1rem;
+  z-index: 0;
+  top: 0;
+  bottom: 0;
+  left: 8.6rem;
   width: 3px;
-  background: linear-gradient(to bottom, var(--mint) 0 45%, #d85b69 45% 68%, var(--lilac) 68%);
+  background: var(--mint);
   box-shadow: 0 0 10px rgba(137, 240, 208, 0.18);
 }
 
 .git-covid {
-  grid-column: 1 / -1;
-  display: grid;
-  grid-template-columns: auto auto minmax(5rem, 1fr) auto;
-  gap: 0.75rem;
-  align-items: center;
-  margin-left: 9.1rem;
-  color: #d85b69;
+  position: absolute;
+  z-index: 2;
+  top: 56%;
+  left: 8.55rem;
+  display: block;
+  width: 5px;
+  height: 20%;
+  min-height: 5rem;
+  color: #ff6b62;
+  background: #ff554d;
+  box-shadow: 0 0 12px rgba(255, 85, 77, 0.5);
+}
+
+.git-covid span,
+.git-covid time {
+  position: absolute;
+  left: 1rem;
+  white-space: nowrap;
   font-size: 0.75rem;
   font-weight: 800;
 }
 
+.git-covid span {
+  top: 0;
+  color: #ff6b62;
+}
+
+.git-covid time:first-of-type {
+  top: 1.4rem;
+}
+
+.git-covid time:last-of-type {
+  bottom: 0;
+}
+
 .git-covid i {
-  height: 3px;
-  background: #d85b69;
-  box-shadow: 0 0 10px rgba(216, 91, 105, 0.35);
+  display: none;
 }
 
 .git-row {
   position: relative;
   display: grid;
-  grid-template-columns: 8rem minmax(18rem, 1fr) minmax(16rem, 0.8fr);
+  grid-template-columns: 8rem minmax(0, 1.35fr) minmax(0, 1fr);
   gap: 1.25rem;
   align-items: center;
+}
+
+.git-row > time,
+.git-row > .timeline-card {
+  z-index: 1;
 }
 
 .git-row time {
   color: var(--mint);
   font-size: 0.78rem;
   font-weight: 800;
+  white-space: nowrap;
 }
 
 .git-master {
@@ -635,12 +662,13 @@ body[data-theme="light"] .site-header {
 
 .git-side {
   grid-column: 3;
-  margin-left: 1.8rem;
+  margin-left: 0;
 }
 
 .git-row::before {
   position: absolute;
-  left: 8.9rem;
+  z-index: 1;
+  left: 8.35rem;
   width: 0.7rem;
   height: 0.7rem;
   border: 3px solid var(--base);
@@ -650,15 +678,43 @@ body[data-theme="light"] .site-header {
   content: "";
 }
 
+.git-master::before,
+.git-side::before {
+  position: absolute;
+  top: 50%;
+  left: -1.25rem;
+  width: 1.25rem;
+  border-top: 2px solid var(--mint);
+  content: "";
+}
+
 .git-kick,
 .git-rider,
 .git-sports {
   border-left-width: 2px;
 }
 
-.git-kick { border-left-color: var(--lilac); }
-.git-rider { border-left-color: var(--mint); }
-.git-sports { border-left-color: #ffae57; }
+.git-kick { --branch-color: var(--lilac); border-left-color: var(--branch-color); }
+.git-rider { --branch-color: var(--mint); border-left-color: var(--branch-color); }
+.git-sports { --branch-color: #ffae57; border-left-color: var(--branch-color); }
+
+.git-side::before {
+  border-top-color: var(--branch-color, var(--mint));
+}
+
+.git-row-sports .git-side {
+  grid-column: 2;
+}
+
+.git-rider::after,
+.git-sports::after {
+  position: absolute;
+  bottom: 0.65rem;
+  left: -1.25rem;
+  width: 1.25rem;
+  border-top: 2px solid var(--branch-color);
+  content: "";
+}
 
 .timeline-item {
   position: relative;
@@ -712,6 +768,7 @@ body[data-theme="light"] .site-header {
 
 .timeline-card:hover {
   border-color: rgba(137, 240, 208, 0.55);
+  transform: none;
 }
 
 .abstract-status {
@@ -1022,8 +1079,9 @@ body[data-theme="light"] .site-header {
 }
 
 .detail-content {
-  grid-column: 2;
-  max-width: 48rem;
+  grid-column: 1 / -1;
+  width: 100%;
+  max-width: none;
 }
 
 .detail-content h2 {
@@ -1033,27 +1091,6 @@ body[data-theme="light"] .site-header {
 
 .detail-content > p:not(.eyebrow) {
   color: var(--muted);
-}
-
-.institution-figure {
-  margin: 1.25rem 0;
-  overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  background: var(--panel);
-}
-
-.institution-figure img {
-  width: 100%;
-  max-height: 22rem;
-  display: block;
-  object-fit: cover;
-}
-
-.institution-figure figcaption {
-  padding: 0.65rem 0.8rem;
-  color: var(--subtle);
-  font-size: 0.75rem;
 }
 
 .thesis-abstract {
@@ -1198,16 +1235,28 @@ body[data-theme="light"] .site-header {
   }
 
   .git-row {
-    grid-template-columns: 7.5rem 1fr;
+    grid-template-columns: 6.5rem minmax(0, 1fr);
+  }
+
+  .git-master-line {
+    left: 7.1rem;
+  }
+
+  .git-row::before {
+    left: 6.85rem;
+  }
+
+  .git-covid {
+    left: 7.05rem;
+  }
+
+  .git-master {
+    grid-column: 2;
   }
 
   .git-side {
     grid-column: 2;
     margin: 0;
-  }
-
-  .git-covid {
-    grid-template-columns: auto auto 1fr auto;
   }
 
   .career-tracks {
