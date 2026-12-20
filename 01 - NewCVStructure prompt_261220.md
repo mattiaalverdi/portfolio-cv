@@ -31,7 +31,7 @@ scrivendo la risposta subito sotto ogni domanda numerata.
 
 ### Quest 1
 riprendiamo da dove abbiamo lasciato ieri.
-devi aggiornare il link del divelog, inserisci il link pubbliicato su pages 
+devi aggiornare il link del divelog, inserisci il link pubbliicato su pages
 poi voglio vedere il primo render di questo sito del cv su pages, non ho capito che errore è avvvenuto.
 
 
@@ -39,7 +39,7 @@ poi voglio vedere il primo render di questo sito del cv su pages, non ho capito 
 
 ### q2
 ![alt text](image.png)
-inserisci M.A. 
+inserisci M.A.
 
 **ESITO:** Completata. Nel wordmark dell'header è stato inserito `M.A.`, mantenendo il punto in colore mint come nella reference allegata. Commit `b88698b` pubblicato su `main`; workflow Pages `50662239043` concluso con esito `success`. Il sito live risponde `200` su <https://mattiaalverdi.github.io/portfolio-cv/> e contiene il markup `M<span>.</span>A<span>.</span>`, con l'accessibilità preservata dall'`aria-label`.
 
@@ -63,7 +63,7 @@ la ttimeline non la vedo parallelizzata nelle parti temporali sovrapposte
 ![alt text](image-4.png)
 qui dovrebbe sdoppiare le carriere
 
-poi dal 2024 dovrebbe aprire una nuova carriera da istruttore di kickboxing amatoriale. per adolescenti 
+poi dal 2024 dovrebbe aprire una nuova carriera da istruttore di kickboxing amatoriale. per adolescenti
 
 dei progetti vorrei che riportassi anche le due tesi. in particolare vai a cercarle on line e riporta l'abstract.
 poi andremo a cercare delle immagini.
@@ -117,7 +117,7 @@ poi vorrei che mantenessi una sola pagina principale e tutte le seizoni di timel
 poi il covid non è segnato
 non hai parallelato la timeline del 2019-2024 con bachelor e rider e poi con master e rider.
 
-implementa tutte le transizioni e il sito con le nuove features. 
+implementa tutte le transizioni e il sito con le nuove features.
 fai anche la revisione della beta mettiamo 1.1.3 e sali di 1 ogni revisione.
 
 inserisci la ligua e i livelli come le skills quindi in un loro riquadro a parte.
@@ -126,5 +126,5 @@ nel mentre scelgo le frasi
 
 ho scelto le frasi
 
-**ESITO:** In corso: implementata la beta 1.1.3 con una sola pagina principale e pannelli selezionabili dal menu; transizioni laterali avanti/indietro, timeline COVID marzo 2020–settembre 2022, esperienze Bachelor/Master affiancate al ruolo rider e carriera kickboxing dal 2024. Aggiunti riquadro lingue separato, pannelli progetto e foto approvata in `00 - input`. Commit/push e verifica Pages completati nell’ultimo passaggio del deploy.
+**ESITO:** Completata. Implementata la beta 1.1.3 con una sola pagina principale e pannelli selezionabili dal menu; transizioni laterali avanti/indietro, timeline COVID marzo 2020–settembre 2022, esperienze Bachelor/Master affiancate al ruolo rider e carriera kickboxing dal 2024. Aggiunti riquadro lingue separato, pannelli progetto e foto approvata in `00 - input`. Commit `64daf6e` pubblicato su `main`; workflow Pages `50665221391` concluso con esito `success`; homepage e `profile.png` rispondono `200`.
 ---
