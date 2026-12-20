@@ -1,6 +1,6 @@
 # Portfolio beta — anteprima e pubblicazione
 
-Prototipo statico in inglese, compatibile con GitHub Pages, preparato sulla base delle quattro edizioni del Curriculum Vitae (CV) in Portable Document Format (PDF) (01–04). La versione 1.1.3 organizza il portfolio in pannelli navigabili, con timeline, istruzione, progetti, competenze, profilo personale e collegamenti. Include il download del CV 04 originale, secondo autorizzazione del PM.
+Prototipo statico in inglese, compatibile con GitHub Pages, preparato sulla base delle quattro edizioni del Curriculum Vitae (CV) in Portable Document Format (PDF) (01–04). Beta 1.1.4. La versione 1.1.3 organizza il portfolio in pannelli navigabili, con timeline, istruzione, progetti, competenze, profilo personale e collegamenti. Include il download del CV 04 originale, secondo autorizzazione del PM.
 
 ## Contenuti e cautele
 

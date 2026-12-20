@@ -56,6 +56,14 @@
 | TEST | GitHub Pages run `50663428324` | Workflow terminato con esito `success`; homepage live verificata con HTTP 200. |
 | GIT | Repository `portfolio-cv` | Commit `10d3fc4` pubblicato su `main`. |
 
+## Iterazione 8 — 2026-12-20
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| MOD | `02 - output/site-prototype/index.html` | Aggiunti tema chiaro/scuro, nome CV datato, timeline decrescente, abstract tecnico master e stato bachelor. |
+| MOD | `02 - output/site-prototype/styles.css` | Rimossa ingrandimento delle timeline, titolo sezioni a larghezza completa, linee COVID e supporto tema chiaro. |
+| MOD | `02 - output/site-prototype/profile.png` | Sfondo bianco reso trasparente e foto adattata al pannello senza ritaglio della testa. |
+
 ## Iterazione 7 — 2026-12-20
 
 | Azione | File / Percorso | Note |

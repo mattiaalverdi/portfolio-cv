@@ -127,4 +127,47 @@ nel mentre scelgo le frasi
 ho scelto le frasi
 
 **ESITO:** Completata. Implementata la beta 1.1.3 con una sola pagina principale e pannelli selezionabili dal menu; transizioni laterali avanti/indietro, timeline COVID marzo 2020–settembre 2022, esperienze Bachelor/Master affiancate al ruolo rider e carriera kickboxing dal 2024. Aggiunti riquadro lingue separato, pannelli progetto e foto approvata in `00 - input`. Commit `64daf6e` pubblicato su `main`; workflow Pages `50665221391` concluso con esito `success`; homepage e `profile.png` rispondono `200`.
+
+
+### q5
+lla foto mi hai tagliato la testa, elimina lo sfondo in modo che rimanga su sfondo del sito,
+aggiugni una feature che imposta la modalità scura (mantenendo la palette attuale) e la modlità a sfondo chiaro
+pertanto lo sfondo della foto deve adattarsi.
+
+nella pagina di apertura mantieni la sezione personal in cui c'è una mia descrizione.
+
+togliamo la feature di ingrnadimento delle caselle fas chifo, pensavo meglio.
+
+la timeline sistema in modo che non ci siano frasi sovrapposte
+![alt text](image-7.png)
+l'affiancamento è corretto infatti hanno le stesse date.
+
+nelle sezionii mantieni il titolo per l'intera larghezza della pagina
+![alt text](image-6.png)
+
+non capisco perchè siano affiancati i due del 2024, mantienili in alto e in linea con le atre milestone e d eventi nella timeline
+![alt text](image-8.png)
+riordina la timeline dall'evento più recente a quello meno recente.
+inoltre intendo che questa linea affianco deve essere rossa nel periodo covid.
+![alt text](image-9.png)
+quindi non fare una linea a parte
+
+per amster thesis e bachelor non hai inserito lábstract quando clicco.
+ho messo in input l'abstract e anche la tesi per intero se vuoi fare un riassunto tecnico di 150 parole.
+questo riassunto deve far comprendere i tool utilizzati e il metodo. deve essere simile ad un abstract ma prettamente tecnico.
+
+per la tesi bachelor vado a caccia, ma al momento non la trovo.
+
+in questa sezione
+![alt text](image-10.png)
+prima dei progetti spiega cosa insegna ingengeria meccatronica a vicenza e cerca nella scheda dei corsi e fai una panoramica di 100 parole che spiega il percorso di studi triennale e magistrale che definisce le mie competenze.
+
+nella sezione di link il nome del cv che scarichi deve essere
+CV_yyyymmdd_AlverdiMattia
+
+dove metti annno mese e giorno (01 se 1 ) quando lo scarichi.
+
+**ESITO:** In corso: revisionata la beta 1.1.4 con foto a sfondo trasparente, tema chiaro/scuro persistente, timeline in ordine decrescente, linea COVID integrata e senza ingrandimento delle card. Il dettaglio master include un riassunto tecnico da PDF/abstract (150 parole circa); il bachelor segnala esplicitamente che la fonte completa non è ancora disponibile. Prima della pubblicazione restano da verificare il run Pages e i contenuti live.
+
 ---
+

@@ -21,13 +21,16 @@
         <button type="button" data-panel="skills">Skills</button>
         <button type="button" data-panel="personal">Personal</button>
         <button type="button" data-panel="connect">Connect</button>
+        <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch to light theme" aria-pressed="false">
+          <span aria-hidden="true">☀</span>
+        </button>
       </nav>
     </header>
 
     <main id="main" class="panel-stack" tabindex="-1">
       <section class="hero section-shell panel is-active" id="home" data-panel-view="home" aria-labelledby="hero-title">
         <aside class="beta-banner" role="note" aria-label="Beta preview notice">
-          <span class="beta-label">BETA 1.1.3</span>
+          <span class="beta-label">BETA 1.1.4</span>
           <p>This portfolio is a beta preview and is still being reviewed.</p>
         </aside>
         <div class="hero-copy">
@@ -78,19 +81,47 @@
         <button class="panel-back" type="button" data-back="home">← Home</button>
         <div class="section-heading">
           <p class="eyebrow">02 / Career history</p>
-          <h2 id="timeline-title">A timeline of<br>learning by doing.</h2>
-          <p class="section-intro">Earlier education and experience in sequence; current careers shown side by side.</p>
+          <h2 id="timeline-title">A timeline of learning by doing.</h2>
         </div>
-        <div class="covid-period" role="note" aria-label="COVID-19 pandemic period, March 2020 to September 2022">
-          <span>COVID-19</span><time datetime="2020-03">Mar 2020</time><span class="covid-rail" aria-hidden="true"></span><time datetime="2022-09">Sep 2022</time>
-        </div>
+        <div class="timeline-covid-label" role="note" aria-label="COVID-19 period, March 2020 to September 2022">COVID-19 · Mar 2020 — Sep 2022</div>
         <ol class="timeline">
           <li class="timeline-item">
-            <time class="timeline-date" datetime="2013-09">2013 — 2018</time>
+            <time class="timeline-date" datetime="2024">2024 — Present</time>
             <div class="timeline-card">
-              <p class="timeline-type">Education</p>
-              <h3>Electronics and Electrotechnology</h3>
-              <p>High school diploma in Electronics and Electrotechnology, G. Marconi Technical Institute, Padua.</p>
+              <p class="timeline-type">Career · Daikin Applied Europe</p>
+              <h3>Hardware Test Engineer</h3>
+              <p>Design and validation activities for power-electronic VFD systems, project coordination and automated testing.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <time class="timeline-date" datetime="2024">Since 2024</time>
+            <div class="timeline-card">
+              <p class="timeline-type">Community coaching</p>
+              <h3>Amateur kickboxing instructor</h3>
+              <p>Coaching teenagers in amateur kickboxing alongside the engineering career.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <time class="timeline-date" datetime="2024-03">Mar — Sep 2024</time>
+            <div class="timeline-card">
+              <p class="timeline-type">Master’s thesis · Legnaro National Laboratories</p>
+              <h3>Real-time control for a helium cryostat test station</h3>
+              <p>Control and safety automation for experimental characterization.</p>
+            </div>
+          </li>
+          <li class="timeline-item timeline-overlap">
+            <time class="timeline-date" datetime="2021-09">2021 — 2024</time>
+            <div class="timeline-overlap-grid">
+              <div class="timeline-card">
+                <p class="timeline-type">Education · University of Padua</p>
+                <h3>Master’s degree in Mechatronics Engineering</h3>
+                <p>Thesis project: control system for a cryogenic characterization station.</p>
+              </div>
+              <div class="timeline-card">
+                <p class="timeline-type">Parallel work · 2021 — Sep 2024</p>
+                <h3>Rider, customer service &amp; food operations</h3>
+                <p>Pizzeria del Corso · Delivery, customer care, order management and cash handling.</p>
+              </div>
             </div>
           </li>
           <li class="timeline-item timeline-overlap">
@@ -108,21 +139,6 @@
               </div>
             </div>
           </li>
-          <li class="timeline-item timeline-overlap">
-            <time class="timeline-date" datetime="2021-09">2021 — 2024</time>
-            <div class="timeline-overlap-grid">
-              <div class="timeline-card">
-                <p class="timeline-type">Education · University of Padua</p>
-                <h3>Master’s degree in Mechatronics Engineering</h3>
-                <p>Thesis project: control system for a cryogenic characterization station.</p>
-              </div>
-              <div class="timeline-card">
-                <p class="timeline-type">Parallel work · 2021 — Sep 2024</p>
-                <h3>Rider, customer service &amp; food operations</h3>
-                <p>Pizzeria del Corso · Continued delivery, customer care, order management and cash handling.</p>
-              </div>
-            </div>
-          </li>
           <li class="timeline-item">
             <span class="timeline-date"><time datetime="2022">2022</time></span>
             <div class="timeline-card">
@@ -132,36 +148,14 @@
             </div>
           </li>
           <li class="timeline-item">
-            <span class="timeline-date"><time datetime="2023">2023</time></span>
+            <time class="timeline-date" datetime="2013-09">2013 — 2018</time>
             <div class="timeline-card">
-              <p class="timeline-type">Internship</p>
-              <h3>Junior Engineer internship</h3>
-              <p>Industrial automation, electrical and mechanical design, and robot programming.</p>
-            </div>
-          </li>
-          <li class="timeline-item">
-            <span class="timeline-date"><time datetime="2024">2024</time></span>
-            <div class="timeline-card">
-              <p class="timeline-type">Thesis · Legnaro National Laboratories · 2024</p>
-              <h3>Real-time control for a helium cryostat test station</h3>
-              <p>Control and safety automation for experimental characterization.</p>
+              <p class="timeline-type">Education</p>
+              <h3>Electronics and Electrotechnology</h3>
+              <p>High school diploma in Electronics and Electrotechnology, G. Marconi Technical Institute, Padua.</p>
             </div>
           </li>
         </ol>
-        <div class="career-tracks" role="group" aria-label="Parallel careers since 2024">
-          <article class="career-track timeline-card timeline-current">
-            <p class="timeline-type">Career 1 · Daikin Applied Europe</p>
-            <p class="timeline-date"><time datetime="2024">2024</time> — Present</p>
-            <h3>Hardware Test Engineer</h3>
-            <p>Lead design and validation activities for power-electronic VFD systems for HVAC applications. Responsible for requirements analysis, project coordination and automated testing, after closing a project as design leader and leading two projects as project leader.</p>
-          </article>
-          <article class="career-track timeline-card">
-            <p class="timeline-type">Community coaching · Since 2024</p>
-            <p class="timeline-date"><time datetime="2024">Since 2024</time></p>
-            <h3>Amateur kickboxing instructor</h3>
-            <p>Coaching teenagers in amateur kickboxing, alongside my current engineering role.</p>
-          </article>
-        </div>
       </section>
 
       <section class="section-shell section-block projects-section panel" id="projects" data-panel-view="projects" aria-labelledby="projects-title" hidden>
@@ -225,8 +219,9 @@
         <button class="panel-back" type="button" data-back="home">← Home</button>
         <div class="section-heading">
           <p class="eyebrow">04 / Education</p>
-          <h2 id="education-title">A foundation in<br>mechatronics.</h2>
+          <h2 id="education-title">A foundation in mechatronics.</h2>
         </div>
+        <p class="education-overview">Mechatronics Engineering at the University of Padua integrates mechanics, electronics, automation and computer science. The bachelor develops core knowledge of dynamics, electrical systems, sensors, programming and control, with laboratory and multidisciplinary project work. The master deepens mechatronic system modelling, power electronics, embedded control, robotics and industrial automation, emphasizing independent design, experimental validation and technical decision-making. This combined preparation supports work across hardware, software, testing and project delivery.</p>
         <div class="education-cards">
           <article class="timeline-card"><p class="timeline-type">2013 — 2018 · Diploma</p><h3>Electronics and Electrotechnology</h3><p>G. Marconi Technical Institute, Padua.</p></article>
           <article class="timeline-card"><p class="timeline-type">2018 — 2021 · Bachelor’s degree</p><h3>Mechatronics Engineering</h3><p>University of Padua. Thesis: experimental characterization of a drone thruster.</p></article>
@@ -237,12 +232,12 @@
 
       <section class="section-shell section-block panel detail-panel" id="detail-1" data-panel-view="detail-1" aria-labelledby="detail-1-title" hidden>
         <button class="panel-back" type="button" data-back="projects">← Projects</button>
-        <div class="detail-content"><p class="eyebrow">Bachelor’s thesis · University of Padua</p><h2 id="detail-1-title">Characterization of a drone’s thruster</h2><p>An experimental bench measured brushless-motor thrust against RPM, using PWM control, 2-DOF force sensors, RPM sensors and soft startup. The work produced an accurate thrust–RPM correlation and contributed to a full drone project.</p><div class="tag-row"><span>Experimental testing</span><span>Brushless motors</span><span>PWM control</span></div></div>
+        <div class="detail-content"><p class="eyebrow">Bachelor’s thesis · University of Padua</p><h2 id="detail-1-title">Characterization of a drone’s thruster</h2><p>An experimental bench was developed to measure brushless-motor thrust against RPM using PWM control, force and RPM sensors, and a soft-start procedure. The study produced an experimental thrust–RPM correlation for the drone project.</p><p class="abstract-status">Technical abstract: the complete bachelor thesis has not yet been located. This summary will be replaced with the approved thesis abstract when the source is available.</p><div class="tag-row"><span>Experimental testing</span><span>Brushless motors</span><span>PWM control</span></div></div>
       </section>
 
       <section class="section-shell section-block panel detail-panel" id="detail-2" data-panel-view="detail-2" aria-labelledby="detail-2-title" hidden>
         <button class="panel-back" type="button" data-back="projects">← Projects</button>
-        <div class="detail-content"><p class="eyebrow">Master’s thesis · Legnaro National Laboratories · INFN</p><h2 id="detail-2-title">Control system for a TWPA characterization station</h2><p>Designed and implemented PLC-based real-time control for a helium dilution cryostat test station using PLC, WinCC HMI, C/Python, safety relays and serial communications. The work automated safety, supported faster experimental campaigns and included leading commissioning.</p><div class="tag-row"><span>Real-time control</span><span>Cryostat</span><span>PLC</span></div></div>
+        <div class="detail-content"><p class="eyebrow">Master’s thesis · Legnaro National Laboratories · INFN</p><h2 id="detail-2-title">Control system for a TWPA characterization station</h2><p>At INFN–LNL, the axion-search experimental station required reliable control of vacuum, cryogenic circulation, magnetic and radio-frequency subsystems. This work analyzed instruments and process states, defined I/O and safety requirements, and translated them into an electrical panel and PLC implementation. A Machine Protection System managed safety interlocks and automatic sequences; RS-232, digital and automation signals connected pumps, controllers and relays. C/Python and TIA Portal supported machine logic and equipment communication, while WinCC HMI enabled manual/automatic operation, logging, alarms and parameter monitoring. Hardware, software and process states were validated through commissioning and experimental campaigns, with spare signals and rack capacity retained for future expansion.</p><div class="tag-row"><span>PLC</span><span>TIA Portal</span><span>WinCC HMI</span><span>C/Python</span><span>RS-232</span><span>Safety</span><span>Logging</span></div></div>
       </section>
 
       <section class="section-shell section-block panel detail-panel" id="detail-3" data-panel-view="detail-3" aria-labelledby="detail-3-title" hidden>
@@ -325,8 +320,8 @@
               <span>Diving portfolio</span><span aria-hidden="true">↗</span>
             </a>
           </div>
-          <a class="button button-primary cv-download" href="cv_04.pdf" download="cv_04.pdf"
-             aria-label="Download the selected original CV, version 04, as a PDF">
+          <a class="button button-primary cv-download" id="cv-download" href="cv_04.pdf" download="CV_20261220_AlverdiMattia.pdf"
+             aria-label="Download the selected original CV as a dated PDF">
             Download selected CV (PDF) <span aria-hidden="true">↓</span>
           </a>
         </div>
@@ -339,6 +334,34 @@
       <button class="footer-home" type="button" data-panel="home">Back to Home ↑</button>
     </footer>
     <script>
+      const savedTheme = localStorage.getItem("portfolio-theme");
+      const preferredTheme = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      const initialTheme = savedTheme || preferredTheme;
+      document.body.dataset.theme = initialTheme;
+
+      const themeToggle = document.getElementById("theme-toggle");
+      const themeSymbol = themeToggle.querySelector("span");
+      function updateThemeControl() {
+        const isLight = document.body.dataset.theme === "light";
+        themeToggle.setAttribute("aria-pressed", String(isLight));
+        themeToggle.setAttribute("aria-label", isLight ? "Switch to dark theme" : "Switch to light theme");
+        themeSymbol.textContent = isLight ? "☾" : "☀";
+      }
+      updateThemeControl();
+      themeToggle.addEventListener("click", () => {
+        const nextTheme = document.body.dataset.theme === "light" ? "dark" : "light";
+        document.body.dataset.theme = nextTheme;
+        localStorage.setItem("portfolio-theme", nextTheme);
+        updateThemeControl();
+      });
+
+      const today = new Date();
+      const pad = (value) => String(value).padStart(2, "0");
+      const datedName = `CV_${today.getFullYear()}${pad(today.getMonth() + 1)}${pad(today.getDate())}_AlverdiMattia.pdf`;
+      const cvDownload = document.getElementById("cv-download");
+      cvDownload.download = datedName;
+      cvDownload.setAttribute("aria-label", `Download ${datedName}`);
+
       const panels = [...document.querySelectorAll("[data-panel-view]")];
       const triggers = [...document.querySelectorAll("[data-panel]")];
       const navigation = [...document.querySelectorAll(".site-header [data-panel]")];

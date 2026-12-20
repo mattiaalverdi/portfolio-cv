@@ -170,6 +170,19 @@ I documenti interni non sono più esclusi tramite `.gitignore`; nessun commit o 
 
 Il primo render è disponibile su <https://mattiaalverdi.github.io/portfolio-cv/>. Il PDF è disponibile su <https://mattiaalverdi.github.io/portfolio-cv/cv_04.pdf>. L'errore precedente era dovuto alla mancanza di configurazione Pages compatibile con il piano/repository privata: il token GitHub Actions non aveva il permesso di creare il sito.
 
+## Sessione 2026-12-20 21:02
+
+**Direttiva PM:** Revisione q5 per foto trasparente, tema chiaro/scuro, timeline corretta, abstract tesi e panoramica didattica.
+
+### Stato implementazione
+
+- Rimosso sfondo bianco dalla foto approvata e verificato fit verticale senza taglio della testa.
+- Aggiunto tema chiaro/scuro persistente.
+- Timeline ordinata dal più recente e COVID integrato nella linea principale.
+- Rimossa la crescita 2x delle card; titoli sezionali impostati a larghezza completa.
+- Inserito riassunto tecnico master dalla tesi in PDF/abstract locale; bachelor segnato in attesa della fonte completa.
+- Download CV configurato con data dinamica `CV_yyyymmdd_AlverdiMattia.pdf`.
+
 ## Sessione 2026-12-20 19:16
 
 **Direttiva PM:** Aggiornare il wordmark del sito con `M.A.` secondo l'immagine allegata alla q2.
