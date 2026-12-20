@@ -1,11 +1,11 @@
 # Portfolio beta — anteprima e pubblicazione
 
-Prototipo statico in inglese, compatibile con GitHub Pages, preparato sulla base delle quattro edizioni del Curriculum Vitae (CV) in Portable Document Format (PDF) (01–04). La beta aggiunge un avviso visibile e il download del CV 04 originale, secondo autorizzazione del PM. L'uso della foto profilo e le modifiche a timeline, animazioni e sezioni restano rinviati alla compilazione del questionario di approfondimento.
+Prototipo statico in inglese, compatibile con GitHub Pages, preparato sulla base delle quattro edizioni del Curriculum Vitae (CV) in Portable Document Format (PDF) (01–04). La versione 1.1.3 organizza il portfolio in pannelli navigabili, con timeline, istruzione, progetti, competenze, profilo personale e collegamenti. Include il download del CV 04 originale, secondo autorizzazione del PM.
 
 ## Contenuti e cautele
 
 - Pagina responsive, senza framework, moduli, analitiche o dipendenze esterne.
-- La timeline rappresenta gli eventi una sola volta e in ordine cronologico; non tratta le revisioni del CV come esperienze distinte.
+- La timeline rappresenta gli eventi una sola volta, evidenzia i periodi paralleli e indica la pandemia COVID-19 da marzo 2020 a settembre 2022.
 - Le informazioni su Daikin e sul progetto del drive sono sintetizzate; le nuove descrizioni tecniche restano da raccogliere e approvare.
 - Il collegamento al diario Scuba Schools International (SSI) è riportato dalla scheda QR; l'accesso pubblico non è stato verificato.
 - La copia pubblica del CV 04 è quella originale scelta dal PM. Il documento contiene dati personali.
@@ -15,4 +15,4 @@ Prototipo statico in inglese, compatibile con GitHub Pages, preparato sulla base
 
 Aprire `index.html` nel browser per l'anteprima locale o visitare il sito pubblicato su <https://mattiaalverdi.github.io/portfolio-cv/>. Il workflow `50660207718` è terminato con esito `success`.
 
-La beta non è la versione finale: le sezioni aggiuntive e le interazioni richieste saranno progettate dopo la compilazione e l'approvazione del questionario `06 - Questionario approfondimento Quest 5.md`.
+La beta non è la versione finale; contenuti e descrizioni tecniche restano soggetti a revisione.

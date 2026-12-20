@@ -12,23 +12,24 @@
     <a class="skip-link" href="#main">Skip to content</a>
 
     <header class="site-header">
-      <a class="wordmark" href="#top" aria-label="Mattia Alverdi, home">M<span>.</span>A<span>.</span></a>
+      <a class="wordmark" href="#home" data-panel="home" aria-label="Mattia Alverdi, home">M<span>.</span>A<span>.</span></a>
       <nav aria-label="Main navigation">
-        <a href="#about">Profile</a>
-        <a href="#timeline">Timeline</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#connect">Connect</a>
+        <button type="button" data-panel="home" aria-current="page">Home</button>
+        <button type="button" data-panel="timeline">Timeline</button>
+        <button type="button" data-panel="projects">Projects</button>
+        <button type="button" data-panel="education">Education</button>
+        <button type="button" data-panel="skills">Skills</button>
+        <button type="button" data-panel="personal">Personal</button>
+        <button type="button" data-panel="connect">Connect</button>
       </nav>
     </header>
 
-    <aside class="beta-banner section-shell" role="note" aria-label="Beta preview notice">
-      <span class="beta-label">BETA</span>
-      <p>This portfolio is a beta preview and is still being reviewed.</p>
-    </aside>
-
-    <main id="main">
-      <section class="hero section-shell" id="top" aria-labelledby="hero-title">
+    <main id="main" class="panel-stack" tabindex="-1">
+      <section class="hero section-shell panel is-active" id="home" data-panel-view="home" aria-labelledby="hero-title">
+        <aside class="beta-banner" role="note" aria-label="Beta preview notice">
+          <span class="beta-label">BETA 1.1.3</span>
+          <p>This portfolio is a beta preview and is still being reviewed.</p>
+        </aside>
         <div class="hero-copy">
           <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> MECHATRONICS ENGINEER</p>
           <h1 id="hero-title">Driven by challenges<br><span>and committed to continuous growth.</span></h1>
@@ -37,23 +38,18 @@
             hands-on work across design, validation and technical delivery.
           </p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#timeline">Explore my journey <span aria-hidden="true">↓</span></a>
+            <button class="button button-primary" type="button" data-panel="timeline">Explore my journey <span aria-hidden="true">↓</span></button>
             <a class="button button-quiet" href="https://www.linkedin.com/in/mattia-alverdi-13dec1999/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
           </div>
           <p class="hero-note">Based in Italy · Open to hybrid work and business travel</p>
         </div>
-        <div class="hero-art" aria-hidden="true">
-          <div class="orbit orbit-one"></div>
-          <div class="orbit orbit-two"></div>
-          <div class="orbit orbit-three"></div>
-          <div class="orbit-core"><span>01</span><span>↗</span></div>
-          <span class="orbit-label label-top">DESIGN</span>
-          <span class="orbit-label label-right">TEST</span>
-          <span class="orbit-label label-bottom">DELIVER</span>
-        </div>
+        <figure class="profile-portrait">
+          <img src="profile.png" alt="Mattia Alverdi in a professional profile portrait">
+        </figure>
       </section>
 
-      <section class="section-shell section-block" id="about" aria-labelledby="about-title">
+      <section class="section-shell section-block panel" id="personal" data-panel-view="personal" aria-labelledby="about-title" hidden>
+        <button class="panel-back" type="button" data-back="home">← Home</button>
         <div class="section-heading">
           <p class="eyebrow">01 / Profile</p>
           <h2 id="about-title">Engineering through<br>testing and iteration.</h2>
@@ -78,11 +74,15 @@
         </div>
       </section>
 
-      <section class="section-shell section-block timeline-section" id="timeline" aria-labelledby="timeline-title">
+      <section class="section-shell section-block timeline-section panel" id="timeline" data-panel-view="timeline" aria-labelledby="timeline-title" hidden>
+        <button class="panel-back" type="button" data-back="home">← Home</button>
         <div class="section-heading">
           <p class="eyebrow">02 / Career history</p>
           <h2 id="timeline-title">A timeline of<br>learning by doing.</h2>
           <p class="section-intro">Earlier education and experience in sequence; current careers shown side by side.</p>
+        </div>
+        <div class="covid-period" role="note" aria-label="COVID-19 pandemic period, March 2020 to September 2022">
+          <span>COVID-19</span><time datetime="2020-03">Mar 2020</time><span class="covid-rail" aria-hidden="true"></span><time datetime="2022-09">Sep 2022</time>
         </div>
         <ol class="timeline">
           <li class="timeline-item">
@@ -93,40 +93,46 @@
               <p>High school diploma in Electronics and Electrotechnology, G. Marconi Technical Institute, Padua.</p>
             </div>
           </li>
-          <li class="timeline-item">
+          <li class="timeline-item timeline-overlap">
             <time class="timeline-date" datetime="2018-09">2018 — 2021</time>
-            <div class="timeline-card">
-              <p class="timeline-type">Education · University of Padua</p>
-              <h3>Bachelor’s degree in Mechatronics Engineering</h3>
-              <p>Thesis project: experimental characterization of a drone thruster.</p>
+            <div class="timeline-overlap-grid">
+              <div class="timeline-card">
+                <p class="timeline-type">Education · University of Padua</p>
+                <h3>Bachelor’s degree in Mechatronics Engineering</h3>
+                <p>Thesis project: experimental characterization of a drone thruster.</p>
+              </div>
+              <div class="timeline-card">
+                <p class="timeline-type">Parallel work · May 2019 — 2021</p>
+                <h3>Rider, customer service &amp; food operations</h3>
+                <p>Pizzeria del Corso · Delivery, customer care, order management and cash handling.</p>
+              </div>
             </div>
           </li>
-          <li class="timeline-item">
-            <span class="timeline-date"><time datetime="2019-05">May 2019</time> — <time datetime="2024-09">Sep 2024</time></span>
-            <div class="timeline-card">
-              <p class="timeline-type">Work experience</p>
-              <h3>Rider, customer service &amp; food operations</h3>
-              <p>Pizzeria del Corso · Delivery, customer care, order management and cash handling.</p>
-            </div>
-          </li>
-          <li class="timeline-item">
+          <li class="timeline-item timeline-overlap">
             <time class="timeline-date" datetime="2021-09">2021 — 2024</time>
-            <div class="timeline-card">
-              <p class="timeline-type">Education · University of Padua</p>
-              <h3>Master’s degree in Mechatronics Engineering</h3>
-              <p>Thesis project: control system for a cryogenic characterization station.</p>
+            <div class="timeline-overlap-grid">
+              <div class="timeline-card">
+                <p class="timeline-type">Education · University of Padua</p>
+                <h3>Master’s degree in Mechatronics Engineering</h3>
+                <p>Thesis project: control system for a cryogenic characterization station.</p>
+              </div>
+              <div class="timeline-card">
+                <p class="timeline-type">Parallel work · 2021 — Sep 2024</p>
+                <h3>Rider, customer service &amp; food operations</h3>
+                <p>Pizzeria del Corso · Continued delivery, customer care, order management and cash handling.</p>
+              </div>
             </div>
           </li>
           <li class="timeline-item">
-            <span class="timeline-date"><time datetime="2022-01">Jan</time> — <time datetime="2022-06">Jun 2022</time></span>
+            <span class="timeline-date"><time datetime="2022">2022</time></span>
             <div class="timeline-card">
-              <p class="timeline-type">Community experience</p>
+              <p class="timeline-type">Community sports · 2022</p>
               <h3>Sports promotion in schools</h3>
               <p>Abano Terme schools · Coaching, communication and teamwork.</p>
             </div>
           </li>
           <li class="timeline-item">
-            <span class="timeline-date"><time datetime="2023-10">Oct</time> — <time datetime="2023-12">Dec 2023</time></span>
+            <span class="timeline-date"><time datetime="2023">2023</time></span>
             <div class="timeline-card">
               <p class="timeline-type">Internship</p>
               <h3>Junior Engineer internship</h3>
@@ -134,9 +140,9 @@
             </div>
           </li>
           <li class="timeline-item">
-            <span class="timeline-date"><time datetime="2024-03">Mar</time> — <time datetime="2024-09">Sep 2024</time></span>
+            <span class="timeline-date"><time datetime="2024">2024</time></span>
             <div class="timeline-card">
-              <p class="timeline-type">Master’s thesis · Legnaro National Laboratories</p>
+              <p class="timeline-type">Thesis · Legnaro National Laboratories · 2024</p>
               <h3>Real-time control for a helium cryostat test station</h3>
               <p>Control and safety automation for experimental characterization.</p>
             </div>
@@ -145,26 +151,27 @@
         <div class="career-tracks" role="group" aria-label="Parallel careers since 2024">
           <article class="career-track timeline-card timeline-current">
             <p class="timeline-type">Career 1 · Daikin Applied Europe</p>
-            <p class="timeline-date"><time datetime="2024-11">Nov 2024</time> — Present</p>
+            <p class="timeline-date"><time datetime="2024">2024</time> — Present</p>
             <h3>Hardware Test Engineer</h3>
             <p>Lead design and validation activities for power-electronic VFD systems for HVAC applications. Responsible for requirements analysis, project coordination and automated testing, after closing a project as design leader and leading two projects as project leader.</p>
           </article>
           <article class="career-track timeline-card">
-            <p class="timeline-type">Career 2 · Community coaching</p>
+            <p class="timeline-type">Community coaching · Since 2024</p>
             <p class="timeline-date"><time datetime="2024">Since 2024</time></p>
             <h3>Amateur kickboxing instructor</h3>
-            <p>Coaching teenagers in amateur kickboxing.</p>
+            <p>Coaching teenagers in amateur kickboxing, alongside my current engineering role.</p>
           </article>
         </div>
       </section>
 
-      <section class="section-shell section-block projects-section" id="projects" aria-labelledby="projects-title">
+      <section class="section-shell section-block projects-section panel" id="projects" data-panel-view="projects" aria-labelledby="projects-title" hidden>
+        <button class="panel-back" type="button" data-back="home">← Home</button>
         <div class="section-heading">
           <p class="eyebrow">03 / Selected projects</p>
           <h2 id="projects-title">From concept<br>to validation.</h2>
         </div>
         <div class="project-list">
-          <article class="project-card thesis-card">
+          <a class="project-card thesis-card project-trigger" href="#detail-1" data-panel="detail-1" aria-label="Open bachelor thesis details">
             <div class="project-topline">
               <span class="project-number">01</span>
               <span class="project-date">Bachelor’s thesis</span>
@@ -179,8 +186,8 @@
             <div class="tag-row" aria-label="Project themes">
               <span>Experimental testing</span><span>Brushless motors</span><span>PWM control</span>
             </div>
-          </article>
-          <article class="project-card thesis-card">
+          </a>
+          <a class="project-card thesis-card project-trigger" href="#detail-2" data-panel="detail-2" aria-label="Open master thesis details">
             <div class="project-topline">
               <span class="project-number">02</span>
               <span class="project-date">Master’s thesis</span>
@@ -195,8 +202,8 @@
             <div class="tag-row" aria-label="Project themes">
               <span>Real-time control</span><span>Cryostat</span><span>PLC</span>
             </div>
-          </article>
-          <article class="project-card thesis-card">
+          </a>
+          <a class="project-card thesis-card project-trigger" href="#detail-3" data-panel="detail-3" aria-label="Open Daikin project details">
             <div class="project-topline">
               <span class="project-number">03</span>
               <span class="project-date"><time datetime="2024-11">Nov 2024</time> — <time datetime="2026-03">Mar 2026</time></span>
@@ -210,13 +217,43 @@
             <div class="tag-row" aria-label="Project themes">
               <span>Power electronics</span><span>Hardware validation</span><span>Thermal testing</span>
             </div>
-          </article>
+          </a>
         </div>
       </section>
 
-      <section class="section-shell section-block skills-section" id="skills" aria-labelledby="skills-title">
+      <section class="section-shell section-block panel education-section" id="education" data-panel-view="education" aria-labelledby="education-title" hidden>
+        <button class="panel-back" type="button" data-back="home">← Home</button>
         <div class="section-heading">
-          <p class="eyebrow">04 / Toolkit</p>
+          <p class="eyebrow">04 / Education</p>
+          <h2 id="education-title">A foundation in<br>mechatronics.</h2>
+        </div>
+        <div class="education-cards">
+          <article class="timeline-card"><p class="timeline-type">2013 — 2018 · Diploma</p><h3>Electronics and Electrotechnology</h3><p>G. Marconi Technical Institute, Padua.</p></article>
+          <article class="timeline-card"><p class="timeline-type">2018 — 2021 · Bachelor’s degree</p><h3>Mechatronics Engineering</h3><p>University of Padua. Thesis: experimental characterization of a drone thruster.</p></article>
+          <article class="timeline-card"><p class="timeline-type">2021 — 2024 · Master’s degree</p><h3>Mechatronics Engineering</h3><p>University of Padua. Thesis: control system for a cryogenic characterization station.</p></article>
+          <button class="button button-quiet" type="button" data-panel="projects">View selected projects <span aria-hidden="true">→</span></button>
+        </div>
+      </section>
+
+      <section class="section-shell section-block panel detail-panel" id="detail-1" data-panel-view="detail-1" aria-labelledby="detail-1-title" hidden>
+        <button class="panel-back" type="button" data-back="projects">← Projects</button>
+        <div class="detail-content"><p class="eyebrow">Bachelor’s thesis · University of Padua</p><h2 id="detail-1-title">Characterization of a drone’s thruster</h2><p>An experimental bench measured brushless-motor thrust against RPM, using PWM control, 2-DOF force sensors, RPM sensors and soft startup. The work produced an accurate thrust–RPM correlation and contributed to a full drone project.</p><div class="tag-row"><span>Experimental testing</span><span>Brushless motors</span><span>PWM control</span></div></div>
+      </section>
+
+      <section class="section-shell section-block panel detail-panel" id="detail-2" data-panel-view="detail-2" aria-labelledby="detail-2-title" hidden>
+        <button class="panel-back" type="button" data-back="projects">← Projects</button>
+        <div class="detail-content"><p class="eyebrow">Master’s thesis · Legnaro National Laboratories · INFN</p><h2 id="detail-2-title">Control system for a TWPA characterization station</h2><p>Designed and implemented PLC-based real-time control for a helium dilution cryostat test station using PLC, WinCC HMI, C/Python, safety relays and serial communications. The work automated safety, supported faster experimental campaigns and included leading commissioning.</p><div class="tag-row"><span>Real-time control</span><span>Cryostat</span><span>PLC</span></div></div>
+      </section>
+
+      <section class="section-shell section-block panel detail-panel" id="detail-3" data-panel-view="detail-3" aria-labelledby="detail-3-title" hidden>
+        <button class="panel-back" type="button" data-back="projects">← Projects</button>
+        <div class="detail-content"><p class="eyebrow">Daikin Applied Europe · 2024 — present</p><h2 id="detail-3-title">VFD design &amp; testing: 3-motor drive for heat pumps</h2><p>Contributed to an innovative three-motor PCB design, with thermal and performance validation, weekly visual-board updates and R&amp;D reviews.</p><div class="tag-row"><span>Power electronics</span><span>Hardware validation</span><span>Thermal testing</span></div></div>
+      </section>
+
+      <section class="section-shell section-block skills-section panel" id="skills" data-panel-view="skills" aria-labelledby="skills-title" hidden>
+        <button class="panel-back" type="button" data-back="home">← Home</button>
+        <div class="section-heading">
+          <p class="eyebrow">05 / Toolkit</p>
           <h2 id="skills-title">Tools for making<br>systems work.</h2>
           <p class="section-intro">Each category is an atom; its skills are the electrons that combine into a broader capability.</p>
         </div>
@@ -264,15 +301,17 @@
             </ul>
           </section>
         </div>
-        <p class="language-note">
-          Languages · Italian C1 · English B2 · French A1
-          <span>Levels as reported in the CV; Common European Framework of Reference for Languages (CEFR).</span>
-        </p>
+        <aside class="language-card" aria-labelledby="languages-title">
+          <p class="eyebrow">Languages</p><h3 id="languages-title">Communicate across teams.</h3>
+          <ul class="language-list"><li><span>Italian</span><strong>C1</strong></li><li><span>English</span><strong>B2</strong></li><li><span>French</span><strong>A1</strong></li></ul>
+          <p class="language-caption">Levels as reported in the CV; Common European Framework of Reference for Languages (CEFR).</p>
+        </aside>
       </section>
 
-      <section class="section-shell section-block connect-section" id="connect" aria-labelledby="connect-title">
+      <section class="section-shell section-block connect-section panel" id="connect" data-panel-view="connect" aria-labelledby="connect-title" hidden>
+        <button class="panel-back" type="button" data-back="home">← Home</button>
         <div class="connect-panel">
-          <p class="eyebrow">05 / Connect</p>
+          <p class="eyebrow">06 / Connect</p>
           <h2 id="connect-title">Let’s keep<br>the conversation going.</h2>
           <p>Find me on professional and personal platforms.</p>
           <div class="social-links">
@@ -297,55 +336,74 @@
     <footer class="site-footer section-shell">
       <span>© <span>2026</span> Mattia Alverdi</span>
       <span>Engineering portfolio · Draft preview</span>
-      <a href="#top">Back to top ↑</a>
+      <button class="footer-home" type="button" data-panel="home">Back to Home ↑</button>
     </footer>
     <script>
-      const navigationLinks = [...document.querySelectorAll('.site-header nav a[href^="#"]')];
-      const observedSections = navigationLinks
-        .map((link) => document.querySelector(link.getAttribute("href")))
-        .filter(Boolean);
+      const panels = [...document.querySelectorAll("[data-panel-view]")];
+      const triggers = [...document.querySelectorAll("[data-panel]")];
+      const navigation = [...document.querySelectorAll(".site-header [data-panel]")];
+      const panelHistory = ["home"];
+      let activePanel = "home";
+      let transitionToken = 0;
 
-      if ("IntersectionObserver" in window && observedSections.length) {
-        const visibleSections = new Set();
-        const header = document.querySelector(".site-header");
-        const headerHeight = header.offsetHeight;
-        const bottomMargin = Math.round(window.innerHeight * 0.65);
+      function showPanel(id, direction = "forward", remember = true) {
+        const nextPanel = panels.find((panel) => panel.dataset.panelView === id);
+        if (!nextPanel || id === activePanel) return;
+        if (remember) panelHistory.push(id);
 
-        const updateActiveLink = () => {
-          const activationLine = header.offsetHeight;
-          const activeSection = [...visibleSections].sort(
-            (first, second) =>
-              Math.abs(first.getBoundingClientRect().top - activationLine) -
-              Math.abs(second.getBoundingClientRect().top - activationLine)
-          )[0];
+        const previousPanel = panels.find((panel) => panel.dataset.panelView === activePanel);
+        previousPanel.hidden = true;
+        previousPanel.classList.remove("is-active", "enter-from-left", "enter-from-right");
+        nextPanel.hidden = false;
+        nextPanel.classList.remove("enter-from-left", "enter-from-right");
+        void nextPanel.offsetWidth;
+        nextPanel.classList.add(direction === "back" ? "enter-from-left" : "enter-from-right", "is-active");
+        activePanel = id;
 
-          if (!activeSection) return;
+        navigation.forEach((button) => {
+          const selected = button.dataset.panel === id || (id.startsWith("detail-") && button.dataset.panel === "projects");
+          if (selected) button.setAttribute("aria-current", "page");
+          else button.removeAttribute("aria-current");
+        });
+        const heading = nextPanel.querySelector("h1, h2");
+        if (heading) {
+          document.title = `${heading.textContent.trim()} — Mattia Alverdi`;
+          heading.setAttribute("tabindex", "-1");
+          heading.focus({ preventScroll: true });
+        }
+        window.scrollTo({ top: 0, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+        const token = ++transitionToken;
+        window.setTimeout(() => {
+          if (token === transitionToken) nextPanel.classList.remove("enter-from-left", "enter-from-right");
+        }, 420);
+      }
 
-          navigationLinks.forEach((link) => {
-            if (link.hash === `#${activeSection.id}`) {
-              link.setAttribute("aria-current", "location");
-            } else {
-              link.removeAttribute("aria-current");
+      triggers.forEach((trigger) => {
+        trigger.addEventListener("click", (event) => {
+          event.preventDefault();
+          const destination = trigger.dataset.panel;
+          const reverse = destination === "home" || (destination === "projects" && activePanel.startsWith("detail-"));
+          showPanel(destination, reverse ? "back" : "forward");
+        });
+        if (trigger.tagName === "A") {
+          trigger.addEventListener("keydown", (event) => {
+            if (event.key === " ") {
+              event.preventDefault();
+              trigger.click();
             }
           });
-        };
+        }
+      });
 
-        const observer = new IntersectionObserver(
-          (entries) => {
-            entries.forEach((entry) => {
-              if (entry.isIntersecting) {
-                visibleSections.add(entry.target);
-              } else {
-                visibleSections.delete(entry.target);
-              }
-            });
-            updateActiveLink();
-          },
-          { rootMargin: `-${headerHeight}px 0px -${bottomMargin}px 0px`, threshold: 0 }
-        );
-
-        observedSections.forEach((section) => observer.observe(section));
-      }
+      document.querySelectorAll("[data-back]").forEach((button) => {
+        button.addEventListener("click", () => {
+          const destination = button.dataset.back;
+          while (panelHistory.length > 1 && panelHistory[panelHistory.length - 1] !== activePanel) panelHistory.pop();
+          if (panelHistory.length > 1) panelHistory.pop();
+          if (panelHistory[panelHistory.length - 1] !== destination) panelHistory.push(destination);
+          showPanel(destination, "back", false);
+        });
+      });
     </script>
   </body>
 </html>

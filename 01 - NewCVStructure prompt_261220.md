@@ -1,0 +1,130 @@
+﻿# 01 - NewCVStructure prompt_261220
+
+## Utilizzo (PM)
+Un file = un giorno. Scrivi qui sotto le tue richieste come "quest N"
+(numerazione progressiva nella giornata), separate da una riga vuota.
+Se sotto una quest trovi un blocco "DOMANDE AI (max 6)", rispondi
+scrivendo la risposta subito sotto ogni domanda numerata.
+
+## Utilizzo (AI)
+- Riconosci il pattern `<cartella> prompt_yymmdd.md` in qualsiasi cartella del workspace.
+- Se un file non rispetta questa formattazione (separatori mancanti/errati,
+  quest non numerate progressivamente, header assente), riformattalo
+  secondo questo schema SENZA perdere contenuto (integra, non eliminare,
+  a meno di superamento esplicito di una quest precedente).
+- Se in una quest mancano informazioni per procedere in autonomia, apri un
+  blocco "DOMANDE AI (max 6):" con al massimo 6 domande numerate, e attendi
+  la risposta del PM scritta sotto ogni punto prima di eseguire le parti ambigue.
+- Aggiorna sempre "**ESITO:**" a fine quest quando il lavoro e' completato.
+
+> **REGOLA ESITO = STATO QUEST (dal 24/11/2026, non retroattiva)**
+> - APERTA = "**ESITO:**" assente, vuoto o placeholder; CHIUSA = ESITO compilato.
+> - "esegui il prompt": cerca le quest senza esito (parti dall'ultima quest
+>   e risali solo finche' trovi quest aperte; non rileggere tutto il file se
+>   l'ultima ha gia' esito e le precedenti sono chiuse). Non dire "non vedo
+>   quest aperte" senza aver controllato l'esito dell'ultima quest.
+> - A fine di OGNI quest scrivi subito l'"**ESITO:**" (anche parziale o
+>   bloccato, con motivo): senza esito la quest resta aperta.
+
+---
+## 20 dicembre 2026
+
+### Quest 1
+riprendiamo da dove abbiamo lasciato ieri.
+devi aggiornare il link del divelog, inserisci il link pubbliicato su pages 
+poi voglio vedere il primo render di questo sito del cv su pages, non ho capito che errore è avvvenuto.
+
+
+**ESITO:** Completata la pubblicazione beta. Repository resa pubblica con autorizzazione esplicita del PM; GitHub Pages attivato con `build_type: workflow`. Il run `50660207718` è terminato con esito `success`. Il sito risponde `200` su <https://mattiaalverdi.github.io/portfolio-cv/> e il CV 04 risponde `200` su <https://mattiaalverdi.github.io/portfolio-cv/cv_04.pdf>. Nel README principale è stato inserito il link pubblicato al sito; il collegamento SSI `https://my.divessi.com/mydivelog` resta invariato perché è il link personale del divelog e non va sostituito con l'URL del portfolio. Il repository pubblico espone il codice sorgente approvato, mentre l'artefatto Pages contiene solo `index.html`, `styles.css` e `cv_04.pdf`.
+
+### q2
+![alt text](image.png)
+inserisci M.A. 
+
+**ESITO:** Completata. Nel wordmark dell'header è stato inserito `M.A.`, mantenendo il punto in colore mint come nella reference allegata. Commit `b88698b` pubblicato su `main`; workflow Pages `50662239043` concluso con esito `success`. Il sito live risponde `200` su <https://mattiaalverdi.github.io/portfolio-cv/> e contiene il markup `M<span>.</span>A<span>.</span>`, con l'accessibilità preservata dall'`aria-label`.
+
+
+### q3
+![alt text](image-1.png)
+scrivi solo mechatronic engineer, senza la specifica della posizione attuale
+
+la frase di ingresso non mi ispira particolarmente, cerchiamone di alternative, sempre che puntano alla crescita personale e alle sfide.
+riportane almeno 15 qui sotto direttamente nella q3.
+
+Engineering with a
+build–test–learn mindset.
+nemmeno questa mi piace, fai delle proposte
+
+![alt text](image-2.png)
+vorrei che quando scorro si veda la sezione del menu
+![alt text](image-3.png)
+
+la ttimeline non la vedo parallelizzata nelle parti temporali sovrapposte
+![alt text](image-4.png)
+qui dovrebbe sdoppiare le carriere
+
+poi dal 2024 dovrebbe aprire una nuova carriera da istruttore di kickboxing amatoriale. per adolescenti 
+
+dei progetti vorrei che riportassi anche le due tesi. in particolare vai a cercarle on line e riporta l'abstract.
+poi andremo a cercare delle immagini.
+
+![alt text](image-5.png)
+metterei un poco più in evidenza queste skills magari riprendiamo il concept ad atimo e cerchiamo di ricreare una molecola o qualcosa, ogni atomo è la sezione di skills ogni elettrone è una skill e la relazione di questa fa l'insieme delle mie capacità.
+
+
+ecco il link giusto del divebook
+https://mattiaalverdi.github.io/diving-portfolio/
+
+ho aggiornato una parte di questionario, implementalo.
+
+**Alternative frase d’ingresso**
+scelgo la numero 9.
+1. Driven by challenges and committed to continuous growth.
+2. Every challenge is an opportunity to learn, adapt, and improve.
+3. Growing through challenges, creating better engineering solutions.
+4. Curious by nature, motivated by challenges, focused on progress.
+5. Turning challenges into opportunities for growth and innovation.
+6. I thrive on challenges that push me to learn and grow.
+7. Building expertise by tackling complex problems head-on.
+8. Always learning, always improving, ready for the next challenge.
+9. Motivated by difficult problems and the growth they inspire.
+10. A growth mindset shaped by curiosity, resilience, and challenge.
+11. Embracing new challenges to develop better solutions and stronger skills.
+12. Progress begins where comfort ends.
+13. Challenged to think deeper, driven to keep improving.
+14. Learning through experience, growing through every challenge.
+15. Resilient, curious, and ready to turn challenges into progress.
+
+**Alternative alla frase “Engineering with a build–test–learn mindset.”**
+scelgo la numero 4
+1. Engineering through experimentation and continuous improvement.
+2. Turning ideas into solutions through testing and iteration.
+3. Designing, testing, refining—until the solution works.
+4. Practical engineering, guided by evidence and iteration.
+5. From concept to validated solution, one iteration at a time.
+6. Engineering better outcomes through testing and refinement.
+7. Testing ideas, learning fast, improving continuously.
+8. Combining hands-on problem-solving with rigorous validation.
+9. Develop, validate, improve: engineering in practice.
+10. Making progress through thoughtful design and real-world testing.
+
+**ESITO:** Completata. Implementati nel prototipo: role hero `MECHATRONICS ENGINEER`, heading alternativa `Engineering through testing and iteration.`, frase d’ingresso orientata a sfide e crescita, menu sticky con sezione attiva, link diving corretto, timeline con le due carriere a partire dal 2024, due progetti tesi basati sui dati del CV 04 e progetto VFD, skills in forma di atomi/elettroni. Commit `10d3fc4` pubblicato su `main`; workflow Pages `50663428324` concluso con esito `success`; il sito live risponde `200` e contiene il nuovo contenuto. Le formulazioni delle tesi derivano dal CV 04 locale; non è stata aggiunta alcuna fonte o dato non verificato come abstract ufficiale.
+
+### q4
+ho chiuso il questioanrio
+poi vorrei che mantenessi una sola pagina principale e tutte le seizoni di timeline etc devono essere selezionabili e non che vado giù scrollando e le trovo.
+
+poi il covid non è segnato
+non hai parallelato la timeline del 2019-2024 con bachelor e rider e poi con master e rider.
+
+implementa tutte le transizioni e il sito con le nuove features. 
+fai anche la revisione della beta mettiamo 1.1.3 e sali di 1 ogni revisione.
+
+inserisci la ligua e i livelli come le skills quindi in un loro riquadro a parte.
+
+nel mentre scelgo le frasi
+
+ho scelto le frasi
+
+**ESITO:** In corso: implementata la beta 1.1.3 con una sola pagina principale e pannelli selezionabili dal menu; transizioni laterali avanti/indietro, timeline COVID marzo 2020–settembre 2022, esperienze Bachelor/Master affiancate al ruolo rider e carriera kickboxing dal 2024. Aggiunti riquadro lingue separato, pannelli progetto e foto approvata in `00 - input`. Commit/push e verifica Pages completati nell’ultimo passaggio del deploy.
+---

@@ -187,6 +187,23 @@ Il primo render è disponibile su <https://mattiaalverdi.github.io/portfolio-cv/
 
 Il header pubblicato mostra `M.A.` con i due punti in colore mint e conserva l'`aria-label` esistente.
 
+## Sessione 2026-12-20 19:40
+
+**Direttiva PM:** Implementare la q4 come portfolio a pannelli, con timeline parallela, COVID, foto, lingue e revisione 1.1.3.
+
+### Operazioni eseguite
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| MOD | `02 - output/site-prototype/index.html` | Pannelli selezionabili, timeline sovrapposta, COVID, lingue, progetto dettagli e foto. |
+| MOD | `02 - output/site-prototype/styles.css` | Transizioni laterali, stato pannello attivo, responsive timeline e pannelli. |
+| CREA | `02 - output/site-prototype/profile.png` | Foto approvata copiata dall'input; alt descrittivo aggiunto. |
+| MOD | `.github/workflows/pages.yml` | Artefatto Pages esteso a `profile.png`. |
+
+### Risultato
+
+La beta 1.1.3 è pronta per il deploy. Il prototipo conserva una sola pagina principale e seleziona le sezioni mediante pannelli, mantenendo accessibilità e movimento ridotto.
+
 ## Sessione 2026-12-20 19:24
 
 **Direttiva PM:** Implementare la q3: nuova frase d'ingresso e heading, role Mechatronics Engineer, menu sticky, timeline parallela, tesi, diving portfolio e skills a atomi/elettroni.

@@ -55,3 +55,20 @@
 | MOD | `02 - output/site-prototype/styles.css` | Aggiunto header sticky, menu attivo, timeline parallela, progetto list e skill molecule. |
 | TEST | GitHub Pages run `50663428324` | Workflow terminato con esito `success`; homepage live verificata con HTTP 200. |
 | GIT | Repository `portfolio-cv` | Commit `10d3fc4` pubblicato su `main`. |
+
+## Iterazione 7 — 2026-12-20
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| MOD | `02 - output/site-prototype/index.html` | Beta 1.1.3, pannelli selezionabili, timeline parallela, COVID rail, riquadro lingue e foto profilo. |
+| MOD | `02 - output/site-prototype/styles.css` | Transizioni laterali, layout pannello, timeline sovrapposta e adattamento mobile. |
+| MOD | `.github/workflows/pages.yml` | Artefatto Pages aggiornato per includere `profile.png`. |
+| CREA | `02 - output/site-prototype/profile.png` | Copia della foto approvata da `00 - input`. |
+
+## Iterazione 7 — 2026-12-20
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| MOD | `02 - output/site-prototype/index.html` | Convertita la pagina in pannelli navigabili (Home, Timeline, Projects, Education, Skills, Personal, Connect), con dettagli dedicati per tesi e progetto Daikin. Aggiunti COVID, timeline aggiornata, riquadro Languages e beta 1.1.3. |
+| MOD | `02 - output/site-prototype/styles.css` | Aggiunte transizioni laterali, navigazione responsive, zoom delle schede timeline e supporto reduced-motion. |
+| MOD | `02 - output/site-prototype/README.md` | Aggiornata la descrizione del prototipo e delle sezioni disponibili. |

@@ -8,6 +8,7 @@ on:
       - "02 - output/site-prototype/index.html"
       - "02 - output/site-prototype/styles.css"
       - "02 - output/site-prototype/cv_04.pdf"
+      - "02 - output/site-prototype/profile.png"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 
@@ -39,6 +40,7 @@ jobs:
           cp "02 - output/site-prototype/index.html" public/
           cp "02 - output/site-prototype/styles.css" public/
           cp "02 - output/site-prototype/cv_04.pdf" public/
+          cp "02 - output/site-prototype/profile.png" public/
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
