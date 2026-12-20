@@ -37,3 +37,12 @@
 | DEPLOY | GitHub Pages | Pages attivato con `build_type: workflow` e sorgente GitHub Actions. |
 | TEST | Run `50660207718` | Workflow terminato con esito `success`; pagina principale e CV 04 rispondono HTTP 200. |
 | MOD | `README.md`, `02 - output/site-prototype/README.md`, `01 - NewCVStructure prompt_261220.md` | Inserito l'URL pubblico verificato e chiusa la quest con esito completato. |
+
+## Iterazione 5 — 2026-12-20
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| MOD | `02 - output/site-prototype/index.html` | Header aggiornato con il wordmark `M.A.` e punti mint separati tramite `span`. |
+| MOD | `02 - output/site-prototype/styles.css` | Aggiunto il colore mint ai punti del wordmark. |
+| TEST | GitHub Pages run `50662239043` | Workflow terminato con esito `success`; homepage live verificata con HTTP 200. |
+| GIT | Repository `portfolio-cv` | Commit `b88698b` pubblicato su `main`. |
