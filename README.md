@@ -1,6 +1,6 @@
 # Portfolio web del Curriculum Vitae (CV)
 
-Repository privata del lavoro `01 - NewCVStructure`.
+Repository pubblica del lavoro `01 - NewCVStructure`.
 
 ## Prototipo beta
 
@@ -8,6 +8,8 @@ Repository privata del lavoro `01 - NewCVStructure`.
 
 Per l'anteprima locale, aprire `02 - output\site-prototype\index.html` nel browser.
 
-**Stato:** beta pubblicata su [mattiaalverdi.github.io/portfolio-cv](https://mattiaalverdi.github.io/portfolio-cv/). Il sito è stato attivato con GitHub Pages tramite GitHub Actions dopo l'approvazione esplicita della pubblicazione della repository. Il workflow più recente `50660207718` è terminato con esito `success`.
+**Stato:** beta 1.1.5 pubblicata su [mattiaalverdi.github.io/portfolio-cv](https://mattiaalverdi.github.io/portfolio-cv/). Il sito usa pannelli navigabili, tema chiaro/scuro, timeline a rami Git, foto trasparente e contenuti modificabili da `source/content/content.json`.
 
-La repo sorgente resta privata. Il workflow pubblica esclusivamente `index.html`, `styles.css` e `cv_04.pdf`; questionari, prompt, log e altri documenti non fanno parte dell'artefatto pubblico. Il prototipo locale 1.1.3 aggiunge pannelli navigabili, transizioni e timeline aggiornata; questa revisione non è stata pubblicata. L'uso della foto profilo resta in attesa della compilazione del questionario di approfondimento.
+Il workflow pubblica soltanto `index.html`, `styles.css`, `cv_04.pdf`, `profile.png`, `lnl-legnaro.png` e `source/content/content.json`; questionari, prompt, log e altri documenti interni non fanno parte dell'artefatto pubblico.
+
+Per modificare i testi del prototipo e provarli in locale, seguire le istruzioni tecniche in `02 - output\site-prototype\README.md`.

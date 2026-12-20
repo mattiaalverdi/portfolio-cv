@@ -169,5 +169,65 @@ dove metti annno mese e giorno (01 se 1 ) quando lo scarichi.
 
 **ESITO:** Completata con un elemento documentato come aperto: beta 1.1.4 pubblicata con foto trasparente, tema chiaro/scuro persistente, timeline decrescente, COVID integrato nella linea principale, titoli a larghezza completa, rimozione dell’ingrandimento delle card e download CV datato. Il dettaglio master contiene il riassunto tecnico verificato dal PDF ufficiale. Il bachelor segnala chiaramente che il testo completo non è presente in `00 - input` e non viene inventato. Run Pages `50673735809` riuscito; homepage e `profile.png` rispondono `200`.
 
+
+### q6
+occhio che hai tagliato il taschino della foto
+![alt text](image-11.png)
+
+elimina la scritta qui e affiancala alla timeline
+![alt text](image-12.png)
+i due eventi dal 2024 sono:
+- la kick da settembre 2024
+- il lavoro in daikin da novembre 2024
+![alt text](image-13.png)
+vorrei che la main branch si aprisse in due avesse i dua affiancati tipo come sotto
+![alt text](image-14.png)
+pure qui sotto fai una diramazione che dopo confluisce
+![alt text](image-15.png)
+in modo simile a come si vedono le branch su github. confluisce al master solo quando si chiude.
+teniamo quindi l'educazione e il lavoro in daikin come master branch e il lavoro come rider e il lavoro come istruttore come branch parallela
+pure sport promotion è una branch
+quindi nel 2022 dovrei avere 3 branch aperte.
+
+c'`e un sacco di spazio vuoto
+![alt text](image-16.png)
+impeganlo opportunamente se visualizzabile, metti i blocchi dei progetti
+
+![alt text](image-17.png)
+nella sezione education nel diploma ricordati di inserire anche la tesina delle superiori sull'ascensore lego comandato in ladder plc.
+
+poi nelle due sezioni di laurea triennale e maggistrale inserisci le principali materie fatte da analisi a fisica a segnali e sistemi
+infine scrivi il titolo della tesi.
+
+![alt text](image-18.png)
+allarga il titolo per tutta la larghezza, poi non voglio che le skills dentro i riquadri vadano a capo, quindi allarga i riquadri in modo che stiano belli larghi.
+
+utilizza lo stesso riquadro con l'atomo anche per le lingue.
+
+estendi fino a 50 parole il concetto che ho definito qui, che quindi queste sono le basi su cui mi costruisco in modo atomico
+![alt text](image-19.png)
+
+la sezione personal con la mia descrizione la voglio completamente integrata nella home e non come sezione a parte.
+
+prepara un readme tecnico per farmi capire come hai strutturato il progetto.
+da questo devo capire che scelte tecniche hai fatto e perchè
+inoltre vorrei che attraverso dei files io possa modificare il testo senza dover andare a caccia in giro.
+
+quindi vorrei che nel file di source mi fascessi una directory apposta per dei blocchi di testo che il sito web prende.
+se io cambio una virgola da quelli lo vedo nel web.
+
+
+### q7
+allunga la descrizione di questa tesi
+![alt text](image-20.png)
+
+poi vedo solo l'abstract tecnico non anche quello che ti ho dato in input, quello in input deve essere integrato interamente. poi inserireri i riferimenti dell'INFN di legnaro.
+un indirizzo
+un link alla pagina di istituto e qualche immagine.
+
+**ESITO:** Completata: la tesi master presenta il riassunto tecnico esteso, l’abstract completo rivisto dall’input, immagine ufficiale INFN-LNL, indirizzo e link istituzionale. La bachelor resta segnalata come incompleta fino alla fonte completa.
+
+### q6
+**ESITO:** Implementazione completata e pubblicazione in corso: beta 1.1.5 integra descrizione personale in Home, timeline a rami Git, COVID sulla linea principale, 2024 allineato con kickboxing settembre e Daikin novembre, education dettagliata, skills senza ritorni a capo, languages con concept atomico, README tecnico e `source/content/content.json` come directory editabile. Foto aggiornata con padding trasparente senza taglio del taschino.
 ---
 

@@ -341,6 +341,30 @@ h1 span {
   font-size: 0.85rem;
 }
 
+.home-personal {
+  grid-column: 1 / -1;
+  max-width: 68rem;
+  margin-top: 0.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+}
+
+.home-personal p:not(.eyebrow) {
+  max-width: 58rem;
+  margin-bottom: 0.8rem;
+  font-size: 1.02rem;
+}
+
+.text-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--mint);
+  font: inherit;
+  cursor: pointer;
+}
+
 .profile-portrait {
   position: relative;
   width: min(100%, 390px);
@@ -554,6 +578,88 @@ body[data-theme="light"] .site-header {
   letter-spacing: 0.05em;
 }
 
+.git-timeline {
+  position: relative;
+  grid-column: 1 / -1;
+  display: grid;
+  gap: 1.1rem;
+  width: 100%;
+  padding: 0.25rem 0 0.5rem;
+}
+
+.git-master-line {
+  position: absolute;
+  top: 1.5rem;
+  bottom: 1.5rem;
+  left: 9.1rem;
+  width: 3px;
+  background: linear-gradient(to bottom, var(--mint) 0 45%, #d85b69 45% 68%, var(--lilac) 68%);
+  box-shadow: 0 0 10px rgba(137, 240, 208, 0.18);
+}
+
+.git-covid {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: auto auto minmax(5rem, 1fr) auto;
+  gap: 0.75rem;
+  align-items: center;
+  margin-left: 9.1rem;
+  color: #d85b69;
+  font-size: 0.75rem;
+  font-weight: 800;
+}
+
+.git-covid i {
+  height: 3px;
+  background: #d85b69;
+  box-shadow: 0 0 10px rgba(216, 91, 105, 0.35);
+}
+
+.git-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: 8rem minmax(18rem, 1fr) minmax(16rem, 0.8fr);
+  gap: 1.25rem;
+  align-items: center;
+}
+
+.git-row time {
+  color: var(--mint);
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.git-master {
+  grid-column: 2;
+}
+
+.git-side {
+  grid-column: 3;
+  margin-left: 1.8rem;
+}
+
+.git-row::before {
+  position: absolute;
+  left: 8.9rem;
+  width: 0.7rem;
+  height: 0.7rem;
+  border: 3px solid var(--base);
+  border-radius: 50%;
+  background: var(--mint);
+  box-shadow: 0 0 0 1px var(--mint);
+  content: "";
+}
+
+.git-kick,
+.git-rider,
+.git-sports {
+  border-left-width: 2px;
+}
+
+.git-kick { border-left-color: var(--lilac); }
+.git-rider { border-left-color: var(--mint); }
+.git-sports { border-left-color: #ffae57; }
+
 .timeline-item {
   position: relative;
   display: grid;
@@ -668,7 +774,7 @@ body[data-theme="light"] .site-header {
 
 .project-list {
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem;
 }
 
@@ -725,6 +831,17 @@ body[data-theme="light"] .site-header {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.8rem;
+}
+
+.skills-section {
+  grid-template-columns: 1fr;
+}
+
+.skills-section .section-heading,
+.skills-section .skill-groups,
+.skills-section .language-card,
+.skills-section .language-note {
+  grid-column: 1;
 }
 
 .skill-group {
@@ -793,6 +910,7 @@ body[data-theme="light"] .site-header {
   color: var(--muted);
   font-size: 0.78rem;
   line-height: 1.4;
+  white-space: nowrap;
 }
 
 .skill-electrons li::before {
@@ -806,7 +924,10 @@ body[data-theme="light"] .site-header {
 }
 
 .language-card {
-  grid-column: 2;
+  grid-column: 1;
+  position: relative;
+  min-height: 12rem;
+  overflow: hidden;
   padding: 1.4rem;
   border: 1px solid rgba(137, 240, 208, 0.32);
   border-radius: 6px;
@@ -877,8 +998,23 @@ body[data-theme="light"] .site-header {
 
 .education-cards {
   display: grid;
-  grid-column: 2;
+  grid-column: 1 / -1;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem;
+}
+
+.education-card {
+  min-width: 0;
+}
+
+.subject-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.35rem 0.8rem;
+  margin: 0.8rem 0;
+  padding: 0 0 0 1rem;
+  color: var(--muted);
+  font-size: 0.82rem;
 }
 
 .education-cards > .button {
@@ -897,6 +1033,53 @@ body[data-theme="light"] .site-header {
 
 .detail-content > p:not(.eyebrow) {
   color: var(--muted);
+}
+
+.institution-figure {
+  margin: 1.25rem 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--panel);
+}
+
+.institution-figure img {
+  width: 100%;
+  max-height: 22rem;
+  display: block;
+  object-fit: cover;
+}
+
+.institution-figure figcaption {
+  padding: 0.65rem 0.8rem;
+  color: var(--subtle);
+  font-size: 0.75rem;
+}
+
+.thesis-abstract {
+  margin: 1.25rem 0;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.018);
+}
+
+.thesis-abstract summary {
+  color: var(--mint);
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.thesis-abstract p {
+  margin: 0.8rem 0 0;
+  color: var(--muted);
+}
+
+.institution-address {
+  margin: 1.25rem 0;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  color: var(--muted);
+  font-style: normal;
 }
 
 .connect-section {
@@ -1007,6 +1190,24 @@ body[data-theme="light"] .site-header {
     grid-template-columns: 1fr;
     gap: 2rem;
     padding-block: 4.5rem;
+  }
+
+  .project-list,
+  .education-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .git-row {
+    grid-template-columns: 7.5rem 1fr;
+  }
+
+  .git-side {
+    grid-column: 2;
+    margin: 0;
+  }
+
+  .git-covid {
+    grid-template-columns: auto auto 1fr auto;
   }
 
   .career-tracks {

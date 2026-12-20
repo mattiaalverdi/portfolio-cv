@@ -65,6 +65,17 @@
 | MOD | `02 - output/site-prototype/profile.png` | Sfondo bianco reso trasparente e foto adattata al pannello senza ritaglio della testa. |
 | MOD | `02 - output/site-prototype/index.html` | Aggiunta panoramica del percorso meccatronico e riassunto tecnico verificato della tesi master; bachelor lasciato esplicitamente incompleto fino alla fonte. |
 
+## Iterazione 9 — 2026-12-20
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| MOD | `02 - output/site-prototype/index.html` | Beta 1.1.5, Personal integrato in Home, timeline a rami, education dettagliata e dettagli master estesi. |
+| MOD | `02 - output/site-prototype/styles.css` | Layout Git, progetti in griglia, skill senza wrap, language atom e dettaglio istituzionale. |
+| MOD | `02 - output/site-prototype/source/content/content.json` | Aggiornato beta 1.1.5 e concept atomico di 50 parole. |
+| CREA | `02 - output/site-prototype/lnl-legnaro.png` | Immagine ufficiale scaricata dal sito INFN-LNL. |
+| MOD | `02 - output/site-prototype/profile.png` | Trasparenza e padding protettivo mantenuti senza taglio del taschino. |
+| MOD | `02 - output/site-prototype/README.md` | Preparata guida tecnica e istruzioni di modifica dei testi. |
+
 ## Iterazione 7 — 2026-12-20
 
 | Azione | File / Percorso | Note |

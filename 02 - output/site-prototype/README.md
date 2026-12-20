@@ -1,18 +1,51 @@
-# Portfolio beta — anteprima e pubblicazione
+# Technical README — portfolio beta 1.1.5
 
-Prototipo statico in inglese, compatibile con GitHub Pages, preparato sulla base delle quattro edizioni del Curriculum Vitae (CV) in Portable Document Format (PDF) (01–04). Beta 1.1.4. La versione 1.1.3 organizza il portfolio in pannelli navigabili, con timeline, istruzione, progetti, competenze, profilo personale e collegamenti. Include il download del CV 04 originale, secondo autorizzazione del PM.
+## Purpose
 
-## Contenuti e cautele
+Static portfolio for Mattia Alverdi, published with GitHub Pages. The source is framework-free so it can be reviewed and maintained without a build toolchain.
 
-- Pagina responsive, senza framework, moduli, analitiche o dipendenze esterne.
-- La timeline rappresenta gli eventi una sola volta, evidenzia i periodi paralleli e indica la pandemia COVID-19 da marzo 2020 a settembre 2022.
-- Le informazioni su Daikin e sul progetto del drive sono sintetizzate; le nuove descrizioni tecniche restano da raccogliere e approvare.
-- Il collegamento al diario Scuba Schools International (SSI) è riportato dalla scheda QR; l'accesso pubblico non è stato verificato.
-- La copia pubblica del CV 04 è quella originale scelta dal PM. Il documento contiene dati personali.
-- La repository sorgente `mattiaalverdi/portfolio-cv` è pubblica. Il workflow di Pages copia nell'artefatto soltanto `index.html`, `styles.css` e `cv_04.pdf`, non i README, questionari, prompt o log.
+## Architecture
 
-## Anteprima e beta
+- `index.html`: semantic structure, panel navigation, theme state, CV filename and runtime text loader.
+- `styles.css`: dark/light themes, responsive layout, Git-style timeline, lateral panel transitions and the atom-style skills/languages cards.
+- `source/content/content.json`: editable public text blocks.
+- `profile.png`: approved transparent portrait.
+- `lnl-legnaro.png`: image served from the official INFN-LNL website.
+- `cv_04.pdf`: public CV approved by the PM.
 
-Aprire `index.html` nel browser per l'anteprima locale o visitare il sito pubblicato su <https://mattiaalverdi.github.io/portfolio-cv/>. Il workflow `50660207718` è terminato con esito `success`.
+## Technical choices
 
-La beta non è la versione finale; contenuti e descrizioni tecniche restano soggetti a revisione.
+- Plain HTML, CSS and JavaScript keep the site portable and GitHub Pages-compatible.
+- Pannelli keep the portfolio compact instead of using one continuously scrolling page.
+- CSS variables implement the dark/light theme consistently across panels.
+- `localStorage` remembers the selected theme.
+- `fetch("source/content/content.json")` loads editable text blocks through `data-content-key`.
+- Inline HTML text is fallback content for direct-file preview or unavailable JSON.
+- No backend, analytics, secrets or external runtime framework is used.
+- `prefers-reduced-motion` disables non-essential movement.
+
+## Editing text
+
+Open `source/content/content.json` and change a value while preserving the key and JSON syntax:
+
+```json
+"hero.lede": "Your new hero paragraph."
+```
+
+The key must match an existing `data-content-key` attribute in `index.html`. Keep double quotes, comma separation and no trailing comma. Update the HTML fallback too if local `file://` preview must reflect the same text.
+
+## Local preview
+
+From `02 - output/site-prototype`:
+
+```powershell
+py -m http.server 8000
+```
+
+Open `http://localhost:8000/`. Use HTTP rather than `file://` so `fetch()` can load the JSON.
+
+## Deployment
+
+GitHub Actions publishes only the public HTML, CSS, profile, INFN-LNL image, CV PDF and content JSON. Internal prompts, logs and questionnaires are excluded.
+
+Commit and push `main` to rerun Pages. Increment the beta label in `index.html` and `content.json` for every revision.

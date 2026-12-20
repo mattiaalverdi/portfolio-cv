@@ -9,18 +9,17 @@
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to content</a>
+    <a class="skip-link" href="#main" data-content-key="accessibility.skip">Skip to content</a>
 
     <header class="site-header">
       <a class="wordmark" href="#home" data-panel="home" aria-label="Mattia Alverdi, home">M<span>.</span>A<span>.</span></a>
       <nav aria-label="Main navigation">
-        <button type="button" data-panel="home" aria-current="page">Home</button>
-        <button type="button" data-panel="timeline">Timeline</button>
-        <button type="button" data-panel="projects">Projects</button>
-        <button type="button" data-panel="education">Education</button>
-        <button type="button" data-panel="skills">Skills</button>
-        <button type="button" data-panel="personal">Personal</button>
-        <button type="button" data-panel="connect">Connect</button>
+        <button type="button" data-panel="home" aria-current="page" data-content-key="nav.home">Home</button>
+        <button type="button" data-panel="timeline" data-content-key="nav.timeline">Timeline</button>
+        <button type="button" data-panel="projects" data-content-key="nav.projects">Projects</button>
+        <button type="button" data-panel="education" data-content-key="nav.education">Education</button>
+        <button type="button" data-panel="skills" data-content-key="nav.skills">Skills</button>
+        <button type="button" data-panel="connect" data-content-key="nav.connect">Connect</button>
         <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch to light theme" aria-pressed="false">
           <span aria-hidden="true">☀</span>
         </button>
@@ -30,299 +29,252 @@
     <main id="main" class="panel-stack" tabindex="-1">
       <section class="hero section-shell panel is-active" id="home" data-panel-view="home" aria-labelledby="hero-title">
         <aside class="beta-banner" role="note" aria-label="Beta preview notice">
-          <span class="beta-label">BETA 1.1.4</span>
-          <p>This portfolio is a beta preview and is still being reviewed.</p>
+          <span class="beta-label" data-content-key="beta.label">BETA 1.1.5</span>
+          <p data-content-key="beta.notice">This portfolio is a beta preview and is still being reviewed.</p>
         </aside>
         <div class="hero-copy">
-          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> MECHATRONICS ENGINEER</p>
-          <h1 id="hero-title">Driven by challenges<br><span>and committed to continuous growth.</span></h1>
-          <p class="hero-lede">
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> <span data-content-key="hero.role">MECHATRONICS ENGINEER</span></p>
+          <h1 id="hero-title"><span data-content-key="hero.title.first">Driven by challenges</span><br><span data-content-key="hero.title.second">and committed to continuous growth.</span></h1>
+          <p class="hero-lede" data-content-key="hero.lede">
             I enjoy tackling practical engineering challenges, learning through testing, and growing through
             hands-on work across design, validation and technical delivery.
           </p>
           <div class="hero-actions">
-            <button class="button button-primary" type="button" data-panel="timeline">Explore my journey <span aria-hidden="true">↓</span></button>
-            <a class="button button-quiet" href="https://www.linkedin.com/in/mattia-alverdi-13dec1999/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+            <button class="button button-primary" type="button" data-panel="timeline"><span data-content-key="hero.explore">Explore my journey</span> <span aria-hidden="true">↓</span></button>
+            <a class="button button-quiet" href="https://www.linkedin.com/in/mattia-alverdi-13dec1999/" target="_blank" rel="noopener noreferrer"><span data-content-key="hero.linkedin">Connect on LinkedIn</span> <span aria-hidden="true">↗</span></a>
           </div>
-          <p class="hero-note">Based in Italy · Open to hybrid work and business travel</p>
+          <p class="hero-note" data-content-key="hero.note">Based in Italy · Open to hybrid work and business travel</p>
         </div>
         <figure class="profile-portrait">
           <img src="profile.png" alt="Mattia Alverdi in a professional profile portrait">
         </figure>
-      </section>
-
-      <section class="section-shell section-block panel" id="personal" data-panel-view="personal" aria-labelledby="about-title" hidden>
-        <button class="panel-back" type="button" data-back="home">← Home</button>
-        <div class="section-heading">
-          <p class="eyebrow">01 / Profile</p>
-          <h2 id="about-title">Engineering through<br>testing and iteration.</h2>
-        </div>
-        <div class="about-copy">
-          <p>
-            I’m a Mechatronics Engineer and Hardware Test Engineer at Daikin Applied Europe. My work spans
-            hardware validation, power-electronic systems for Heating, Ventilation, and Air Conditioning (HVAC),
-            requirements analysis, design reviews and technical project delivery.
-            Alongside my official role, I take on design-lead and project-lead responsibilities.
-          </p>
-          <p>
-            I value clear collaboration across disciplines and enjoy contributing from early design decisions
-            to repeatable testing. My complementary interests include automation, controls and data-informed
-            problem solving.
-          </p>
-          <div class="focus-grid" role="group" aria-label="Areas of focus">
-            <div><span class="focus-index">A</span><span>Design &amp; validation</span></div>
-            <div><span class="focus-index">B</span><span>Power electronics</span></div>
-            <div><span class="focus-index">C</span><span>Technical delivery</span></div>
-          </div>
+        <div class="home-personal" aria-label="Personal profile">
+          <p class="eyebrow">Personal profile</p>
+          <p>I’m a Mechatronics Engineer and Hardware Test Engineer who enjoys turning complex engineering challenges into tested, practical solutions. I combine hardware, controls and project leadership with a continuous-learning mindset.</p>
+          <button type="button" class="text-link" data-panel="timeline">See my career path <span aria-hidden="true">→</span></button>
         </div>
       </section>
 
       <section class="section-shell section-block timeline-section panel" id="timeline" data-panel-view="timeline" aria-labelledby="timeline-title" hidden>
-        <button class="panel-back" type="button" data-back="home">← Home</button>
+        <button class="panel-back" type="button" data-back="home" data-content-key="back.home.timeline">← Home</button>
         <div class="section-heading">
-          <p class="eyebrow">02 / Career history</p>
-          <h2 id="timeline-title">A timeline of learning by doing.</h2>
+          <p class="eyebrow" data-content-key="timeline.eyebrow">02 / Career history</p>
+          <h2 id="timeline-title" data-content-key="timeline.title">A timeline of learning by doing.</h2>
         </div>
-        <div class="timeline-covid-label" role="note" aria-label="COVID-19 period, March 2020 to September 2022">COVID-19 · Mar 2020 — Sep 2022</div>
-        <ol class="timeline">
-          <li class="timeline-item">
-            <time class="timeline-date" datetime="2024">2024 — Present</time>
-            <div class="timeline-card">
-              <p class="timeline-type">Career · Daikin Applied Europe</p>
-              <h3>Hardware Test Engineer</h3>
-              <p>Design and validation activities for power-electronic VFD systems, project coordination and automated testing.</p>
-            </div>
-          </li>
-          <li class="timeline-item">
-            <time class="timeline-date" datetime="2024">Since 2024</time>
-            <div class="timeline-card">
-              <p class="timeline-type">Community coaching</p>
-              <h3>Amateur kickboxing instructor</h3>
-              <p>Coaching teenagers in amateur kickboxing alongside the engineering career.</p>
-            </div>
-          </li>
-          <li class="timeline-item">
-            <time class="timeline-date" datetime="2024-03">Mar — Sep 2024</time>
-            <div class="timeline-card">
-              <p class="timeline-type">Master’s thesis · Legnaro National Laboratories</p>
-              <h3>Real-time control for a helium cryostat test station</h3>
-              <p>Control and safety automation for experimental characterization.</p>
-            </div>
-          </li>
-          <li class="timeline-item timeline-overlap">
-            <time class="timeline-date" datetime="2021-09">2021 — 2024</time>
-            <div class="timeline-overlap-grid">
-              <div class="timeline-card">
-                <p class="timeline-type">Education · University of Padua</p>
-                <h3>Master’s degree in Mechatronics Engineering</h3>
-                <p>Thesis project: control system for a cryogenic characterization station.</p>
-              </div>
-              <div class="timeline-card">
-                <p class="timeline-type">Parallel work · 2021 — Sep 2024</p>
-                <h3>Rider, customer service &amp; food operations</h3>
-                <p>Pizzeria del Corso · Delivery, customer care, order management and cash handling.</p>
-              </div>
-            </div>
-          </li>
-          <li class="timeline-item timeline-overlap">
-            <time class="timeline-date" datetime="2018-09">2018 — 2021</time>
-            <div class="timeline-overlap-grid">
-              <div class="timeline-card">
-                <p class="timeline-type">Education · University of Padua</p>
-                <h3>Bachelor’s degree in Mechatronics Engineering</h3>
-                <p>Thesis project: experimental characterization of a drone thruster.</p>
-              </div>
-              <div class="timeline-card">
-                <p class="timeline-type">Parallel work · May 2019 — 2021</p>
-                <h3>Rider, customer service &amp; food operations</h3>
-                <p>Pizzeria del Corso · Delivery, customer care, order management and cash handling.</p>
-              </div>
-            </div>
-          </li>
-          <li class="timeline-item">
-            <span class="timeline-date"><time datetime="2022">2022</time></span>
-            <div class="timeline-card">
-              <p class="timeline-type">Community sports · 2022</p>
-              <h3>Sports promotion in schools</h3>
-              <p>Abano Terme schools · Coaching, communication and teamwork.</p>
-            </div>
-          </li>
-          <li class="timeline-item">
-            <time class="timeline-date" datetime="2013-09">2013 — 2018</time>
-            <div class="timeline-card">
-              <p class="timeline-type">Education</p>
-              <h3>Electronics and Electrotechnology</h3>
-              <p>High school diploma in Electronics and Electrotechnology, G. Marconi Technical Institute, Padua.</p>
-            </div>
-          </li>
-        </ol>
+        <div class="git-timeline" aria-label="Career and education history">
+          <div class="git-master-line" aria-hidden="true"></div>
+          <div class="git-covid" aria-label="COVID-19 period March 2020 to September 2022"><span>COVID-19</span><time datetime="2020-03">Mar 2020</time><i aria-hidden="true"></i><time datetime="2022-09">Sep 2022</time></div>
+          <div class="git-row git-row-now">
+            <time>2024 — Present</time>
+            <article class="timeline-card git-master"><p class="timeline-type">Career · Daikin Applied Europe</p><h3>Hardware Test Engineer</h3><p>Hardware testing, VFD design and validation, project coordination and automated testing.</p></article>
+            <article class="timeline-card git-side git-kick"><p class="timeline-type">Community coaching · Sep 2024</p><h3>Amateur kickboxing instructor</h3><p>Coaching teenagers in amateur kickboxing.</p></article>
+          </div>
+          <div class="git-row git-row-thesis">
+            <time>Mar — Sep 2024</time>
+            <article class="timeline-card git-master"><p class="timeline-type">Master’s thesis · INFN-LNL</p><h3>TWPA cryostat control system</h3><p>PLC-based real-time control, safety and experimental automation.</p></article>
+          </div>
+          <div class="git-row git-row-master">
+            <time>2021 — 2024</time>
+            <article class="timeline-card git-master"><p class="timeline-type">Education · University of Padua</p><h3>Master’s degree in Mechatronics Engineering</h3></article>
+            <article class="timeline-card git-side git-rider"><p class="timeline-type">Parallel work · 2021 — Sep 2024</p><h3>Rider and food operations</h3></article>
+          </div>
+          <div class="git-row git-row-sports">
+            <time>2022 — 2022</time>
+            <article class="timeline-card git-side git-sports"><p class="timeline-type">Community sports</p><h3>Sports promotion in schools</h3><p>Coaching, communication and teamwork.</p></article>
+          </div>
+          <div class="git-row git-row-bachelor">
+            <time>2018 — 2021</time>
+            <article class="timeline-card git-master"><p class="timeline-type">Education · University of Padua</p><h3>Bachelor’s degree in Mechatronics Engineering</h3></article>
+            <article class="timeline-card git-side git-rider"><p class="timeline-type">Parallel work · May 2019 — 2021</p><h3>Rider, customer service and food operations</h3></article>
+          </div>
+          <div class="git-row git-row-diploma">
+            <time>2013 — 2018</time>
+            <article class="timeline-card git-master"><p class="timeline-type">Education</p><h3>Electronics and Electrotechnology</h3><p>G. Marconi Technical Institute, Padua.</p></article>
+          </div>
+        </div>
       </section>
 
       <section class="section-shell section-block projects-section panel" id="projects" data-panel-view="projects" aria-labelledby="projects-title" hidden>
-        <button class="panel-back" type="button" data-back="home">← Home</button>
+        <button class="panel-back" type="button" data-back="home" data-content-key="back.home.projects">← Home</button>
         <div class="section-heading">
-          <p class="eyebrow">03 / Selected projects</p>
-          <h2 id="projects-title">From concept<br>to validation.</h2>
+          <p class="eyebrow" data-content-key="projects.eyebrow">03 / Selected projects</p>
+          <h2 id="projects-title"><span data-content-key="projects.title.first">From concept</span><br><span data-content-key="projects.title.second">to validation.</span></h2>
         </div>
         <div class="project-list">
           <a class="project-card thesis-card project-trigger" href="#detail-1" data-panel="detail-1" aria-label="Open bachelor thesis details">
             <div class="project-topline">
               <span class="project-number">01</span>
-              <span class="project-date">Bachelor’s thesis</span>
+              <span class="project-date" data-content-key="projects.bachelor.date">Bachelor’s thesis</span>
             </div>
-            <h3>Characterization of a drone’s Thruster.</h3>
-            <p class="project-subtitle">University of Padua · UNIPD - DTG</p>
-            <p>
+            <h3 data-content-key="projects.bachelor.title">Characterization of a drone’s Thruster.</h3>
+            <p class="project-subtitle" data-content-key="projects.bachelor.subtitle">University of Padua · UNIPD - DTG</p>
+            <p data-content-key="projects.bachelor.description">
               An experimental bench was built to measure brushless-motor thrust against RPM, using PWM control,
               2-DOF force sensors, RPM sensors and soft startup. The work produced an accurate thrust–RPM
               correlation and contributed to a full drone project.
             </p>
             <div class="tag-row" aria-label="Project themes">
-              <span>Experimental testing</span><span>Brushless motors</span><span>PWM control</span>
+              <span data-content-key="projects.bachelor.tag1">Experimental testing</span><span data-content-key="projects.bachelor.tag2">Brushless motors</span><span data-content-key="projects.bachelor.tag3">PWM control</span>
             </div>
           </a>
           <a class="project-card thesis-card project-trigger" href="#detail-2" data-panel="detail-2" aria-label="Open master thesis details">
             <div class="project-topline">
               <span class="project-number">02</span>
-              <span class="project-date">Master’s thesis</span>
+              <span class="project-date" data-content-key="projects.master.date">Master’s thesis</span>
             </div>
-            <h3>Design, development, and testing of the control system of a characterization station for TWPA amplifiers.</h3>
-            <p class="project-subtitle">Legnaro National Laboratories · INFN</p>
-            <p>
+            <h3 data-content-key="projects.master.title">Design, development, and testing of the control system of a characterization station for TWPA amplifiers.</h3>
+            <p class="project-subtitle" data-content-key="projects.master.subtitle">Legnaro National Laboratories · INFN</p>
+            <p data-content-key="projects.master.description">
               Designed and implemented PLC-based real-time control for a helium dilution cryostat test station,
               using a PLC, WinCC HMI, C/Python, safety relays and serial communications. The work automated
               safety, supported faster experimental campaigns and included leading commissioning.
             </p>
             <div class="tag-row" aria-label="Project themes">
-              <span>Real-time control</span><span>Cryostat</span><span>PLC</span>
+              <span data-content-key="projects.master.tag1">Real-time control</span><span data-content-key="projects.master.tag2">Cryostat</span><span data-content-key="projects.master.tag3">PLC</span>
             </div>
           </a>
           <a class="project-card thesis-card project-trigger" href="#detail-3" data-panel="detail-3" aria-label="Open Daikin project details">
             <div class="project-topline">
               <span class="project-number">03</span>
-              <span class="project-date"><time datetime="2024-11">Nov 2024</time> — <time datetime="2026-03">Mar 2026</time></span>
+              <span class="project-date"><time datetime="2024-11" data-content-key="projects.daikin.start">Nov 2024</time> — <time datetime="2026-03" data-content-key="projects.daikin.end">Mar 2026</time></span>
             </div>
-            <h3>VFD Design &amp; Testing: 3-Motor Drive for Heat Pumps</h3>
-            <p class="project-subtitle">Daikin Applied Europe</p>
-            <p>
+            <h3 data-content-key="projects.daikin.title">VFD Design &amp; Testing: 3-Motor Drive for Heat Pumps</h3>
+            <p class="project-subtitle" data-content-key="projects.daikin.subtitle">Daikin Applied Europe</p>
+            <p data-content-key="projects.daikin.description">
               Contributed to an innovative three-motor PCB design, with thermal and performance validation,
               weekly visual-board updates and R&amp;D reviews.
             </p>
             <div class="tag-row" aria-label="Project themes">
-              <span>Power electronics</span><span>Hardware validation</span><span>Thermal testing</span>
+              <span data-content-key="projects.daikin.tag1">Power electronics</span><span data-content-key="projects.daikin.tag2">Hardware validation</span><span data-content-key="projects.daikin.tag3">Thermal testing</span>
             </div>
           </a>
         </div>
       </section>
 
       <section class="section-shell section-block panel education-section" id="education" data-panel-view="education" aria-labelledby="education-title" hidden>
-        <button class="panel-back" type="button" data-back="home">← Home</button>
+        <button class="panel-back" type="button" data-back="home" data-content-key="back.home.education">← Home</button>
         <div class="section-heading">
-          <p class="eyebrow">04 / Education</p>
-          <h2 id="education-title">A foundation in mechatronics.</h2>
+          <p class="eyebrow" data-content-key="education.eyebrow">04 / Education</p>
+          <h2 id="education-title" data-content-key="education.title">A foundation in mechatronics.</h2>
         </div>
-        <p class="education-overview">The bachelor’s and master’s curricula form a continuous system: core mathematics, physics and computing support mechanics, electronics, electrical systems, sensors, actuators, drives and automation controls. Laboratory work develops the ability to integrate mechanical, electronic and software components. The master’s degree deepens mechatronic and industrial system design through modelling, optimisation, robotics, power electronics and real-time control. Independent projects and experimental validation prepare students to design and commission complete automated systems.</p>
+        <p class="education-overview" data-content-key="education.overview">The bachelor’s and master’s curricula form a continuous system: core mathematics, physics and computing support mechanics, electronics, electrical systems, sensors, actuators, drives and automation controls. Laboratory work develops the ability to integrate mechanical, electronic and software components. The master’s degree deepens mechatronic and industrial system design through modelling, optimisation, robotics, power electronics and real-time control. Independent projects and experimental validation prepare students to design and commission complete automated systems.</p>
         <div class="education-cards">
-          <article class="timeline-card"><p class="timeline-type">2013 — 2018 · Diploma</p><h3>Electronics and Electrotechnology</h3><p>G. Marconi Technical Institute, Padua.</p></article>
-          <article class="timeline-card"><p class="timeline-type">2018 — 2021 · Bachelor’s degree</p><h3>Mechatronics Engineering</h3><p>University of Padua. Thesis: experimental characterization of a drone thruster.</p></article>
-          <article class="timeline-card"><p class="timeline-type">2021 — 2024 · Master’s degree</p><h3>Mechatronics Engineering</h3><p>University of Padua. Thesis: control system for a cryogenic characterization station.</p></article>
-          <button class="button button-quiet" type="button" data-panel="projects">View selected projects <span aria-hidden="true">→</span></button>
+          <article class="timeline-card education-card"><p class="timeline-type" data-content-key="education.diploma.type">2013 — 2018 · Diploma</p><h3 data-content-key="education.diploma.title">Electronics and Electrotechnology</h3><p data-content-key="education.diploma.description">G. Marconi Technical Institute, Padua.</p><p><strong>Thesis:</strong> LEGO elevator model controlled by Ladder programmable logic.</p></article>
+          <article class="timeline-card education-card"><p class="timeline-type" data-content-key="education.bachelor.type">2018 — 2021 · Bachelor’s degree</p><h3 data-content-key="education.bachelor.title">Mechatronics Engineering</h3><p>University of Padua.</p><ul class="subject-list"><li>Mathematics</li><li>Physics</li><li>Signals &amp; systems</li><li>Mechanics</li><li>Electronics</li><li>Control systems</li></ul><p><strong>Thesis:</strong> Characterization of a drone’s thruster.</p></article>
+          <article class="timeline-card education-card"><p class="timeline-type" data-content-key="education.master.type">2021 — 2024 · Master’s degree</p><h3 data-content-key="education.master.title">Mechatronics Engineering</h3><p>University of Padua.</p><ul class="subject-list"><li>Advanced analysis</li><li>Mechatronic systems</li><li>Industrial automation</li><li>Power electronics</li><li>Real-time control</li><li>Experimental methods</li></ul><p><strong>Thesis:</strong> Design, development and testing of the control system for a TWPA amplifier characterisation station.</p></article>
+          <button class="button button-quiet" type="button" data-panel="projects"><span data-content-key="education.projects">View selected projects</span> <span aria-hidden="true">→</span></button>
         </div>
       </section>
 
       <section class="section-shell section-block panel detail-panel" id="detail-1" data-panel-view="detail-1" aria-labelledby="detail-1-title" hidden>
-        <button class="panel-back" type="button" data-back="projects">← Projects</button>
-        <div class="detail-content"><p class="eyebrow">Bachelor’s thesis · University of Padua</p><h2 id="detail-1-title">Characterization of a drone’s thruster</h2><p>An experimental bench was developed to measure brushless-motor thrust against RPM using PWM control, force and RPM sensors, and a soft-start procedure. The study produced an experimental thrust–RPM correlation for the drone project.</p><p class="abstract-status">Technical abstract: the complete bachelor thesis has not yet been located. This summary will be replaced with the approved thesis abstract when the source is available.</p><div class="tag-row"><span>Experimental testing</span><span>Brushless motors</span><span>PWM control</span></div></div>
+        <button class="panel-back" type="button" data-back="projects" data-content-key="back.projects.bachelor">← Projects</button>
+        <div class="detail-content"><p class="eyebrow" data-content-key="detail.bachelor.eyebrow">Bachelor’s thesis · University of Padua</p><h2 id="detail-1-title" data-content-key="detail.bachelor.title">Characterization of a drone’s thruster</h2><p data-content-key="detail.bachelor.description">An experimental bench was developed to measure brushless-motor thrust against RPM using PWM control, force and RPM sensors, and a soft-start procedure. The study produced an experimental thrust–RPM correlation for the drone project.</p><p class="abstract-status" data-content-key="detail.bachelor.status">Technical abstract: the complete bachelor thesis has not yet been located. This summary will be replaced with the approved thesis abstract when the source is available.</p><div class="tag-row"><span data-content-key="detail.bachelor.tag1">Experimental testing</span><span data-content-key="detail.bachelor.tag2">Brushless motors</span><span data-content-key="detail.bachelor.tag3">PWM control</span></div></div>
       </section>
 
       <section class="section-shell section-block panel detail-panel" id="detail-2" data-panel-view="detail-2" aria-labelledby="detail-2-title" hidden>
-        <button class="panel-back" type="button" data-back="projects">← Projects</button>
-        <div class="detail-content"><p class="eyebrow">Master’s thesis · Legnaro National Laboratories · INFN</p><h2 id="detail-2-title">Control system for a TWPA characterization station</h2><p>At INFN–LNL, the axion-search experimental station required reliable control of vacuum, cryogenic circulation, magnetic and radio-frequency subsystems. This work analyzed instruments and process states, defined I/O and safety requirements, and translated them into an electrical panel and PLC implementation. A Machine Protection System managed safety interlocks and automatic sequences; RS-232, digital and automation signals connected pumps, controllers and relays. C/Python and TIA Portal supported machine logic and equipment communication, while WinCC HMI enabled manual/automatic operation, logging, alarms and parameter monitoring. Hardware, software and process states were validated through commissioning and experimental campaigns, with spare signals and rack capacity retained for future expansion.</p><div class="tag-row"><span>PLC</span><span>TIA Portal</span><span>WinCC HMI</span><span>C/Python</span><span>RS-232</span><span>Safety</span><span>Logging</span></div></div>
+        <button class="panel-back" type="button" data-back="projects" data-content-key="back.projects.master">← Projects</button>
+        <div class="detail-content thesis-detail">
+          <p class="eyebrow" data-content-key="detail.master.eyebrow">Master’s thesis · Legnaro National Laboratories · INFN</p>
+          <h2 id="detail-2-title" data-content-key="detail.master.title">Control system for a TWPA characterization station</h2>
+          <p>At INFN–LNL, the axion-search experimental station required reliable control of vacuum, cryogenic circulation, magnetic and radio-frequency subsystems. This work analyzed instruments and process states, defined I/O and safety requirements, and translated them into an electrical panel and PLC implementation.</p>
+          <figure class="institution-figure"><img src="lnl-legnaro.png" alt="Inside the INFN National Laboratories of Legnaro"><figcaption>INFN National Laboratories of Legnaro</figcaption></figure>
+          <p><strong>Technical work.</strong> A Machine Protection System managed safety interlocks and automatic sequences; RS-232, digital and automation signals connected pumps, controllers and relays. C/Python and TIA Portal supported machine logic and equipment communication, while WinCC HMI enabled manual/automatic operation, logging, alarms and parameter monitoring. Hardware, software and process states were validated through commissioning and experimental campaigns, with spare signals and rack capacity retained for future expansion.</p>
+          <details class="thesis-abstract" open>
+            <summary>Full technical abstract</summary>
+            <p>Cosmological axions are theorised elementary particles whose existence has not yet been verified. They were formulated in 1978 as a possible solution to the strong CP problem, but have not yet been detected. If their existence were confirmed, their very low mass could make them candidates for dark matter.</p>
+            <p>Detection requires a resonant cavity, a variable-gain Traveling Wave Parametric Amplifier (TWPA), intense static magnetic fields, ultra-cryogenic operation and ultra-high vacuum. At the INFN National Laboratories of Legnaro, an apparatus dedicated to the search for cosmological axions combines a cryostat, a dilution refrigerator and a microwave cavity immersed in a magnetic field. The cavity is where axions may convert into photons under the required experimental conditions.</p>
+            <p>The experimental system needs reliable, repeatable control for long-running campaigns. This master’s thesis developed a Programmable Logic Controller (PLC) control system for a TWPA amplifier characterisation station. Instrument signals were classified as RS-232 serial communication, automation signals or safety-related digital signals. Starting from the I/O list, the required components were selected and the electrical control panel was designed; mechanical layout was developed in parallel.</p>
+            <p>The PLC software implemented a Machine Protection System for protection and automatic control, including safety states and process sequences. A Human-Machine Interface (HMI) was developed to monitor operating parameters, manual and automatic modes, alarms and logged operating conditions. Hardware and software were validated through testing and commissioning.</p>
+            <p>The final system provides remote monitoring, intervention when anomalies occur, data logging and adequate spare I/O and rack capacity for future expansions. It enables faster and safer experimental campaigns by making the test station repeatable and operable through controlled process sequences.</p>
+          </details>
+          <address class="institution-address"><strong>INFN — Laboratori Nazionali di Legnaro</strong><br>Viale dell’Università 2, 35020 Legnaro (Padua), Italy<br><a href="https://www.lnl.infn.it/" target="_blank" rel="noopener noreferrer">Visit the official institute website ↗</a></address>
+          <div class="tag-row"><span>PLC</span><span>TIA Portal</span><span>WinCC HMI</span><span>C/Python</span><span>RS-232</span><span>Safety</span><span>Logging</span></div>
+        </div>
       </section>
 
       <section class="section-shell section-block panel detail-panel" id="detail-3" data-panel-view="detail-3" aria-labelledby="detail-3-title" hidden>
-        <button class="panel-back" type="button" data-back="projects">← Projects</button>
-        <div class="detail-content"><p class="eyebrow">Daikin Applied Europe · 2024 — present</p><h2 id="detail-3-title">VFD design &amp; testing: 3-motor drive for heat pumps</h2><p>Contributed to an innovative three-motor PCB design, with thermal and performance validation, weekly visual-board updates and R&amp;D reviews.</p><div class="tag-row"><span>Power electronics</span><span>Hardware validation</span><span>Thermal testing</span></div></div>
+        <button class="panel-back" type="button" data-back="projects" data-content-key="back.projects.daikin">← Projects</button>
+        <div class="detail-content"><p class="eyebrow" data-content-key="detail.daikin.eyebrow">Daikin Applied Europe · 2024 — present</p><h2 id="detail-3-title" data-content-key="detail.daikin.title">VFD design &amp; testing: 3-motor drive for heat pumps</h2><p data-content-key="detail.daikin.description">Contributed to an innovative three-motor PCB design, with thermal and performance validation, weekly visual-board updates and R&amp;D reviews.</p><div class="tag-row"><span data-content-key="detail.daikin.tag1">Power electronics</span><span data-content-key="detail.daikin.tag2">Hardware validation</span><span data-content-key="detail.daikin.tag3">Thermal testing</span></div></div>
       </section>
 
       <section class="section-shell section-block skills-section panel" id="skills" data-panel-view="skills" aria-labelledby="skills-title" hidden>
-        <button class="panel-back" type="button" data-back="home">← Home</button>
+        <button class="panel-back" type="button" data-back="home" data-content-key="back.home.skills">← Home</button>
         <div class="section-heading">
-          <p class="eyebrow">05 / Toolkit</p>
-          <h2 id="skills-title">Tools for making<br>systems work.</h2>
-          <p class="section-intro">Each category is an atom; its skills are the electrons that combine into a broader capability.</p>
+          <p class="eyebrow" data-content-key="skills.eyebrow">05 / Toolkit</p>
+          <h2 id="skills-title"><span data-content-key="skills.title.first">Tools for making</span><br><span data-content-key="skills.title.second">systems work.</span></h2>
+          <p class="section-intro" data-content-key="skills.intro">Skills are the foundations of my engineering profile. Each category acts like an atom; individual skills are electrons, connected by tools, methods and real experience. Together they form a coherent capability that grows through study, experimentation and project responsibility.</p>
         </div>
         <div class="skill-groups" role="group" aria-label="Skills molecule: each category is an atom and each listed skill is an electron">
           <section class="skill-group">
-            <h3>Engineering</h3>
+            <h3 data-content-key="skills.engineering.title">Engineering</h3>
             <ul class="skill-electrons">
-              <li>Power electronics</li>
-              <li>Variable Frequency Drive (VFD) systems</li>
-              <li>Hardware design</li>
-              <li>Test benches</li>
-              <li>Electrical drives</li>
+              <li data-content-key="skills.engineering.1">Power electronics</li>
+              <li data-content-key="skills.engineering.2">Variable Frequency Drive (VFD) systems</li>
+              <li data-content-key="skills.engineering.3">Hardware design</li>
+              <li data-content-key="skills.engineering.4">Test benches</li>
+              <li data-content-key="skills.engineering.5">Electrical drives</li>
             </ul>
           </section>
           <section class="skill-group">
-            <h3>Validation &amp; control</h3>
+            <h3 data-content-key="skills.validation.title">Validation &amp; control</h3>
             <ul class="skill-electrons">
-              <li>Instrumentation</li>
-              <li>Functional testing</li>
-              <li>Thermal performance</li>
-              <li>Programmable Logic Controller (PLC)</li>
-              <li>Real-time control</li>
+              <li data-content-key="skills.validation.1">Instrumentation</li>
+              <li data-content-key="skills.validation.2">Functional testing</li>
+              <li data-content-key="skills.validation.3">Thermal performance</li>
+              <li data-content-key="skills.validation.4">Programmable Logic Controller (PLC)</li>
+              <li data-content-key="skills.validation.5">Real-time control</li>
             </ul>
           </section>
           <section class="skill-group">
-            <h3>Software &amp; data</h3>
+            <h3 data-content-key="skills.software.title">Software &amp; data</h3>
             <ul class="skill-electrons">
-              <li>Python</li>
-              <li>C++</li>
-              <li>MATLAB</li>
-              <li>Simulink</li>
-              <li>TIA Portal</li>
-              <li>WinCC</li>
-              <li>GitHub</li>
+              <li data-content-key="skills.software.1">Python</li>
+              <li data-content-key="skills.software.2">C++</li>
+              <li data-content-key="skills.software.3">MATLAB</li>
+              <li data-content-key="skills.software.4">Simulink</li>
+              <li data-content-key="skills.software.5">TIA Portal</li>
+              <li data-content-key="skills.software.6">WinCC</li>
+              <li data-content-key="skills.software.7">GitHub</li>
             </ul>
           </section>
           <section class="skill-group">
-            <h3>Project delivery</h3>
+            <h3 data-content-key="skills.delivery.title">Project delivery</h3>
             <ul class="skill-electrons">
-              <li>Requirements analysis</li>
-              <li>Design reviews</li>
-              <li>Planning</li>
-              <li>Cross-functional coordination</li>
-              <li>Technical communication</li>
+              <li data-content-key="skills.delivery.1">Requirements analysis</li>
+              <li data-content-key="skills.delivery.2">Design reviews</li>
+              <li data-content-key="skills.delivery.3">Planning</li>
+              <li data-content-key="skills.delivery.4">Cross-functional coordination</li>
+              <li data-content-key="skills.delivery.5">Technical communication</li>
             </ul>
           </section>
         </div>
-        <aside class="language-card" aria-labelledby="languages-title">
-          <p class="eyebrow">Languages</p><h3 id="languages-title">Communicate across teams.</h3>
-          <ul class="language-list"><li><span>Italian</span><strong>C1</strong></li><li><span>English</span><strong>B2</strong></li><li><span>French</span><strong>A1</strong></li></ul>
-          <p class="language-caption">Levels as reported in the CV; Common European Framework of Reference for Languages (CEFR).</p>
+        <aside class="language-card atom-card" aria-labelledby="languages-title">
+          <p class="eyebrow" data-content-key="languages.eyebrow">Languages</p><h3 id="languages-title" data-content-key="languages.title">Communicate across teams.</h3>
+          <ul class="language-list"><li><span data-content-key="languages.italian">Italian</span><strong>C1</strong></li><li><span data-content-key="languages.english">English</span><strong>B2</strong></li><li><span data-content-key="languages.french">French</span><strong>A1</strong></li></ul>
+          <p class="language-caption" data-content-key="languages.caption">Levels as reported in the CV; Common European Framework of Reference for Languages (CEFR).</p>
         </aside>
       </section>
 
       <section class="section-shell section-block connect-section panel" id="connect" data-panel-view="connect" aria-labelledby="connect-title" hidden>
-        <button class="panel-back" type="button" data-back="home">← Home</button>
+        <button class="panel-back" type="button" data-back="home" data-content-key="back.home.connect">← Home</button>
         <div class="connect-panel">
-          <p class="eyebrow">06 / Connect</p>
-          <h2 id="connect-title">Let’s keep<br>the conversation going.</h2>
-          <p>Find me on professional and personal platforms.</p>
+          <p class="eyebrow" data-content-key="connect.eyebrow">06 / Connect</p>
+          <h2 id="connect-title"><span data-content-key="connect.title.first">Let’s keep</span><br><span data-content-key="connect.title.second">the conversation going.</span></h2>
+          <p data-content-key="connect.intro">Find me on professional and personal platforms.</p>
           <div class="social-links">
             <a href="https://www.linkedin.com/in/mattia-alverdi-13dec1999/" target="_blank" rel="noopener noreferrer">
-              <span>LinkedIn</span><span aria-hidden="true">↗</span>
+              <span data-content-key="connect.linkedin">LinkedIn</span><span aria-hidden="true">↗</span>
             </a>
             <a href="https://github.com/mattiaalverdi" target="_blank" rel="noopener noreferrer">
-              <span>GitHub</span><span aria-hidden="true">↗</span>
+              <span data-content-key="connect.github">GitHub</span><span aria-hidden="true">↗</span>
             </a>
             <a href="https://mattiaalverdi.github.io/diving-portfolio/" target="_blank" rel="noopener noreferrer">
-              <span>Diving portfolio</span><span aria-hidden="true">↗</span>
+              <span data-content-key="connect.diving">Diving portfolio</span><span aria-hidden="true">↗</span>
             </a>
           </div>
           <a class="button button-primary cv-download" id="cv-download" href="cv_04.pdf" download="CV_20261220_AlverdiMattia.pdf"
              aria-label="Download the selected original CV as a dated PDF">
-            Download selected CV (PDF) <span aria-hidden="true">↓</span>
+            <span data-content-key="connect.download">Download selected CV (PDF)</span> <span aria-hidden="true">↓</span>
           </a>
         </div>
       </section>
@@ -330,8 +282,8 @@
 
     <footer class="site-footer section-shell">
       <span>© <span>2026</span> Mattia Alverdi</span>
-      <span>Engineering portfolio · Draft preview</span>
-      <button class="footer-home" type="button" data-panel="home">Back to Home ↑</button>
+      <span data-content-key="footer.caption">Engineering portfolio · Draft preview</span>
+      <button class="footer-home" type="button" data-panel="home"><span data-content-key="footer.home">Back to Home</span> ↑</button>
     </footer>
     <script>
       const savedTheme = localStorage.getItem("portfolio-theme");
@@ -427,6 +379,22 @@
           showPanel(destination, "back", false);
         });
       });
+
+      async function loadContent() {
+        try {
+          const response = await fetch("source/content/content.json");
+          if (!response.ok) return;
+          const content = await response.json();
+          document.querySelectorAll("[data-content-key]").forEach((element) => {
+            const value = content[element.dataset.contentKey];
+            if (typeof value === "string") element.textContent = value;
+          });
+        } catch {
+          // Keep the HTML copy visible when fetch is unavailable, including file:// previews.
+        }
+      }
+
+      loadContent();
     </script>
   </body>
 </html>

@@ -234,3 +234,22 @@ La beta 1.1.3 è pronta per il deploy. Il prototipo conserva una sola pagina pri
 ### Risultato
 
 La q3 è stata implementata nel prototipo live. Le descrizioni delle tesi restano limitate ai dati presenti nel CV 04 locale; non sono stati inseriti abstract ufficiali non verificabili.
+
+## Sessione 2026-12-20 21:25
+
+**Direttiva PM:** Implementare q6 e q7: timeline Git, personal in Home, education dettagliata, 1.1.5, README tecnico, blocchi testuali JSON e dettaglio completo della tesi master.
+
+### Operazioni eseguite
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| MOD | `02 - output/site-prototype/index.html` | Personal integrato in Home, timeline a rami, education ampliata e abstract master esteso. |
+| MOD | `02 - output/site-prototype/styles.css` | Layout Git, progetti in griglia, atom skills/languages e responsiveness. |
+| MOD | `source/content/content.json` | Testi pubblici centralizzati con fallback HTML. |
+| CREA | `lnl-legnaro.png` | Immagine ufficiale aggiunta al dettaglio INFN-LNL. |
+| MOD | `profile.png` | Padding trasparente protettivo mantenendo taschino e testa visibili. |
+| MOD | `README.md` | Documentate architettura, scelte tecniche e workflow di modifica testi. |
+
+### Risultato
+
+La beta 1.1.5 è pronta per il deploy finale. La fonte bachelor resta aperta; la master usa abstract, strumenti e riferimenti verificati dal PDF e dal sito INFN-LNL.
