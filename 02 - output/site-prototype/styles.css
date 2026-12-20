@@ -81,10 +81,6 @@ a:focus-visible {
   text-decoration: none;
 }
 
-.wordmark span {
-  color: var(--mint);
-}
-
 .site-header nav {
   display: flex;
   gap: clamp(1rem, 3vw, 2.4rem);
