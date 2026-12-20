@@ -17,6 +17,7 @@
         <a href="#about">Profile</a>
         <a href="#timeline">Timeline</a>
         <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
         <a href="#connect">Connect</a>
       </nav>
     </header>
@@ -29,11 +30,11 @@
     <main id="main">
       <section class="hero section-shell" id="top" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Mechatronics engineer · Hardware Test Engineer</p>
-          <h1 id="hero-title">Curious about complex systems.<br><span>Ready for what’s next.</span></h1>
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> MECHATRONICS ENGINEER</p>
+          <h1 id="hero-title">Driven by challenges<br><span>and committed to continuous growth.</span></h1>
           <p class="hero-lede">
-            I enjoy turning engineering challenges into tested, practical solutions — from design and validation
-            through production. I’m motivated by continuous learning, new technologies and hands-on work.
+            I enjoy tackling practical engineering challenges, learning through testing, and growing through
+            hands-on work across design, validation and technical delivery.
           </p>
           <div class="hero-actions">
             <a class="button button-primary" href="#timeline">Explore my journey <span aria-hidden="true">↓</span></a>
@@ -55,20 +56,21 @@
       <section class="section-shell section-block" id="about" aria-labelledby="about-title">
         <div class="section-heading">
           <p class="eyebrow">01 / Profile</p>
-          <h2 id="about-title">Engineering with a<br>build–test–learn mindset.</h2>
+          <h2 id="about-title">Engineering through<br>testing and iteration.</h2>
         </div>
         <div class="about-copy">
           <p>
             I’m a Mechatronics Engineer and Hardware Test Engineer at Daikin Applied Europe. My work spans
             hardware validation, power-electronic systems for Heating, Ventilation, and Air Conditioning (HVAC),
             requirements analysis, design reviews and technical project delivery.
+            Alongside my official role, I take on design-lead and project-lead responsibilities.
           </p>
           <p>
             I value clear collaboration across disciplines and enjoy contributing from early design decisions
             to repeatable testing. My complementary interests include automation, controls and data-informed
             problem solving.
           </p>
-          <div class="focus-grid" aria-label="Areas of focus">
+          <div class="focus-grid" role="group" aria-label="Areas of focus">
             <div><span class="focus-index">A</span><span>Design &amp; validation</span></div>
             <div><span class="focus-index">B</span><span>Power electronics</span></div>
             <div><span class="focus-index">C</span><span>Technical delivery</span></div>
@@ -80,7 +82,7 @@
         <div class="section-heading">
           <p class="eyebrow">02 / Career history</p>
           <h2 id="timeline-title">A timeline of<br>learning by doing.</h2>
-          <p class="section-intro">Education, work and projects shown in chronological order.</p>
+          <p class="section-intro">Earlier education and experience in sequence; current careers shown side by side.</p>
         </div>
         <ol class="timeline">
           <li class="timeline-item">
@@ -139,62 +141,128 @@
               <p>Control and safety automation for experimental characterization.</p>
             </div>
           </li>
-          <li class="timeline-item timeline-current">
-            <time class="timeline-date" datetime="2024-11">2024 — Present</time>
-            <div class="timeline-card">
-              <p class="timeline-type">Current role · Daikin Applied Europe</p>
-              <h3>Hardware Test Engineer</h3>
-              <p>Design and validation activities for power-electronic systems, cross-functional coordination and automated testing. The current CV also reports design-lead and project-lead responsibilities; specific engagements are omitted pending confirmation.</p>
-            </div>
-          </li>
         </ol>
+        <div class="career-tracks" role="group" aria-label="Parallel careers since 2024">
+          <article class="career-track timeline-card timeline-current">
+            <p class="timeline-type">Career 1 · Daikin Applied Europe</p>
+            <p class="timeline-date"><time datetime="2024-11">Nov 2024</time> — Present</p>
+            <h3>Hardware Test Engineer</h3>
+            <p>Lead design and validation activities for power-electronic VFD systems for HVAC applications. Responsible for requirements analysis, project coordination and automated testing, after closing a project as design leader and leading two projects as project leader.</p>
+          </article>
+          <article class="career-track timeline-card">
+            <p class="timeline-type">Career 2 · Community coaching</p>
+            <p class="timeline-date"><time datetime="2024">Since 2024</time></p>
+            <h3>Amateur kickboxing instructor</h3>
+            <p>Coaching teenagers in amateur kickboxing.</p>
+          </article>
+        </div>
       </section>
 
       <section class="section-shell section-block projects-section" id="projects" aria-labelledby="projects-title">
         <div class="section-heading">
-          <p class="eyebrow">03 / Selected project</p>
+          <p class="eyebrow">03 / Selected projects</p>
           <h2 id="projects-title">From concept<br>to validation.</h2>
         </div>
-        <article class="project-card">
-          <div class="project-topline">
-            <span class="project-number">01</span>
-            <span class="project-date"><time datetime="2024-11">Nov 2024</time> — <time datetime="2026-03">Mar 2026</time></span>
-          </div>
-          <h3>Three-motor drive<br>for heat pumps</h3>
-          <p class="project-subtitle">Variable Frequency Drive (VFD) design &amp; testing · Daikin Applied Europe</p>
-          <p>
-            Contributed to the design and testing of a multi-motor drive for heat-pump applications,
-            including performance and thermal validation. Detailed technical and company information
-            is intentionally omitted from this preview pending publication approval.
-          </p>
-          <div class="tag-row" aria-label="Project themes">
-            <span>Power electronics</span><span>Hardware validation</span><span>Thermal testing</span>
-          </div>
-        </article>
+        <div class="project-list">
+          <article class="project-card thesis-card">
+            <div class="project-topline">
+              <span class="project-number">01</span>
+              <span class="project-date">Bachelor’s thesis</span>
+            </div>
+            <h3>Characterization of a drone’s Thruster.</h3>
+            <p class="project-subtitle">University of Padua · UNIPD - DTG</p>
+            <p>
+              An experimental bench was built to measure brushless-motor thrust against RPM, using PWM control,
+              2-DOF force sensors, RPM sensors and soft startup. The work produced an accurate thrust–RPM
+              correlation and contributed to a full drone project.
+            </p>
+            <div class="tag-row" aria-label="Project themes">
+              <span>Experimental testing</span><span>Brushless motors</span><span>PWM control</span>
+            </div>
+          </article>
+          <article class="project-card thesis-card">
+            <div class="project-topline">
+              <span class="project-number">02</span>
+              <span class="project-date">Master’s thesis</span>
+            </div>
+            <h3>Design, development, and testing of the control system of a characterization station for TWPA amplifiers.</h3>
+            <p class="project-subtitle">Legnaro National Laboratories · INFN</p>
+            <p>
+              Designed and implemented PLC-based real-time control for a helium dilution cryostat test station,
+              using a PLC, WinCC HMI, C/Python, safety relays and serial communications. The work automated
+              safety, supported faster experimental campaigns and included leading commissioning.
+            </p>
+            <div class="tag-row" aria-label="Project themes">
+              <span>Real-time control</span><span>Cryostat</span><span>PLC</span>
+            </div>
+          </article>
+          <article class="project-card thesis-card">
+            <div class="project-topline">
+              <span class="project-number">03</span>
+              <span class="project-date"><time datetime="2024-11">Nov 2024</time> — <time datetime="2026-03">Mar 2026</time></span>
+            </div>
+            <h3>VFD Design &amp; Testing: 3-Motor Drive for Heat Pumps</h3>
+            <p class="project-subtitle">Daikin Applied Europe</p>
+            <p>
+              Contributed to an innovative three-motor PCB design, with thermal and performance validation,
+              weekly visual-board updates and R&amp;D reviews.
+            </p>
+            <div class="tag-row" aria-label="Project themes">
+              <span>Power electronics</span><span>Hardware validation</span><span>Thermal testing</span>
+            </div>
+          </article>
+        </div>
       </section>
 
-      <section class="section-shell section-block skills-section" aria-labelledby="skills-title">
+      <section class="section-shell section-block skills-section" id="skills" aria-labelledby="skills-title">
         <div class="section-heading">
           <p class="eyebrow">04 / Toolkit</p>
           <h2 id="skills-title">Tools for making<br>systems work.</h2>
+          <p class="section-intro">Each category is an atom; its skills are the electrons that combine into a broader capability.</p>
         </div>
-        <div class="skill-groups">
-          <div class="skill-group">
+        <div class="skill-groups" role="group" aria-label="Skills molecule: each category is an atom and each listed skill is an electron">
+          <section class="skill-group">
             <h3>Engineering</h3>
-            <p>Power electronics · Variable Frequency Drive (VFD) systems · Hardware design · Test benches · Electrical drives</p>
-          </div>
-          <div class="skill-group">
+            <ul class="skill-electrons">
+              <li>Power electronics</li>
+              <li>Variable Frequency Drive (VFD) systems</li>
+              <li>Hardware design</li>
+              <li>Test benches</li>
+              <li>Electrical drives</li>
+            </ul>
+          </section>
+          <section class="skill-group">
             <h3>Validation &amp; control</h3>
-            <p>Instrumentation · Functional testing · Thermal performance · Programmable Logic Controller (PLC) · Real-time control</p>
-          </div>
-          <div class="skill-group">
+            <ul class="skill-electrons">
+              <li>Instrumentation</li>
+              <li>Functional testing</li>
+              <li>Thermal performance</li>
+              <li>Programmable Logic Controller (PLC)</li>
+              <li>Real-time control</li>
+            </ul>
+          </section>
+          <section class="skill-group">
             <h3>Software &amp; data</h3>
-            <p>Python · C++ · MATLAB · Simulink · TIA Portal · WinCC · GitHub</p>
-          </div>
-          <div class="skill-group">
+            <ul class="skill-electrons">
+              <li>Python</li>
+              <li>C++</li>
+              <li>MATLAB</li>
+              <li>Simulink</li>
+              <li>TIA Portal</li>
+              <li>WinCC</li>
+              <li>GitHub</li>
+            </ul>
+          </section>
+          <section class="skill-group">
             <h3>Project delivery</h3>
-            <p>Requirements analysis · Design reviews · Planning · Cross-functional coordination · Technical communication</p>
-          </div>
+            <ul class="skill-electrons">
+              <li>Requirements analysis</li>
+              <li>Design reviews</li>
+              <li>Planning</li>
+              <li>Cross-functional coordination</li>
+              <li>Technical communication</li>
+            </ul>
+          </section>
         </div>
         <p class="language-note">
           Languages · Italian C1 · English B2 · French A1
@@ -214,8 +282,8 @@
             <a href="https://github.com/mattiaalverdi" target="_blank" rel="noopener noreferrer">
               <span>GitHub</span><span aria-hidden="true">↗</span>
             </a>
-            <a href="https://my.divessi.com/mydivelog" target="_blank" rel="noopener noreferrer">
-              <span>Scuba Schools International (SSI) dive log</span><span aria-hidden="true">↗</span>
+            <a href="https://mattiaalverdi.github.io/diving-portfolio/" target="_blank" rel="noopener noreferrer">
+              <span>Diving portfolio</span><span aria-hidden="true">↗</span>
             </a>
           </div>
           <a class="button button-primary cv-download" href="cv_04.pdf" download="cv_04.pdf"
@@ -231,5 +299,53 @@
       <span>Engineering portfolio · Draft preview</span>
       <a href="#top">Back to top ↑</a>
     </footer>
+    <script>
+      const navigationLinks = [...document.querySelectorAll('.site-header nav a[href^="#"]')];
+      const observedSections = navigationLinks
+        .map((link) => document.querySelector(link.getAttribute("href")))
+        .filter(Boolean);
+
+      if ("IntersectionObserver" in window && observedSections.length) {
+        const visibleSections = new Set();
+        const header = document.querySelector(".site-header");
+        const headerHeight = header.offsetHeight;
+        const bottomMargin = Math.round(window.innerHeight * 0.65);
+
+        const updateActiveLink = () => {
+          const activationLine = header.offsetHeight;
+          const activeSection = [...visibleSections].sort(
+            (first, second) =>
+              Math.abs(first.getBoundingClientRect().top - activationLine) -
+              Math.abs(second.getBoundingClientRect().top - activationLine)
+          )[0];
+
+          if (!activeSection) return;
+
+          navigationLinks.forEach((link) => {
+            if (link.hash === `#${activeSection.id}`) {
+              link.setAttribute("aria-current", "location");
+            } else {
+              link.removeAttribute("aria-current");
+            }
+          });
+        };
+
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                visibleSections.add(entry.target);
+              } else {
+                visibleSections.delete(entry.target);
+              }
+            });
+            updateActiveLink();
+          },
+          { rootMargin: `-${headerHeight}px 0px -${bottomMargin}px 0px`, threshold: 0 }
+        );
+
+        observedSections.forEach((section) => observer.observe(section));
+      }
+    </script>
   </body>
 </html>
