@@ -1,5 +1,16 @@
 # CHANGE LOG — NewCVStructure
 
+## Iterazione 13 — 2026-12-24
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| MOD | `02 - output/site-prototype/index.html`, `styles.css`, `source/content/content.json` | Timeline test 2 (metro SVG) pubblicata con date dal CV ottobre 2024; rimosse regole `.git-*` e chiavi obsolete; testo bachelor aggiornato dalla presentazione. |
+| CREA | `03 - skills/` | Tre skill da awesome-copilot (72b50b3). |
+| MOD | `.gitignore` | Esclusi CV PDF e `out_text*.txt` (dati personali). |
+| GIT | `master -> main` | Commit `9e9c498`; deploy Pages verificato (timeline nuova online). |
+| CREA | `02 - output/bachelor-test/test1/` | Pagina test tesi bachelor dalla presentazione (non pubblicata). |
+| MOD | `README.md` | Stato e struttura aggiornati. |
+
 ## Iterazione 12 — 2026-12-24
 
 | Azione | File / Percorso | Note |
@@ -104,7 +115,7 @@
 | MOD/DEL | `README.md`, `02 - output/site-prototype/README.md`, `02 - output/site-prototype/lnl-legnaro.png` | Aggiornati i riferimenti; immagine eliminata. |
 | TEST | Verifiche locali | HTML/JSON, riferimenti all'immagine, ordine della timeline e configurazione del workflow verificati. Deploy non eseguito su richiesta (nessun commit/push). |
 
-## Iterazione 7 — 2026-12-20
+## Iterazione 7a — 2026-12-20
 
 | Azione | File / Percorso | Note |
 |--------|-----------------|------|
@@ -113,7 +124,7 @@
 | MOD | `.github/workflows/pages.yml` | Artefatto Pages aggiornato per includere `profile.png`. |
 | CREA | `02 - output/site-prototype/profile.png` | Copia della foto approvata da `00 - input`. |
 
-## Iterazione 7 — 2026-12-20
+## Iterazione 7b — 2026-12-20
 
 | Azione | File / Percorso | Note |
 |--------|-----------------|------|

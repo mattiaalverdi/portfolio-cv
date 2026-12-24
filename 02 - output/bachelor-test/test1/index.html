@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bachelor thesis · Drone thruster characterization — Test 1</title>
+<style>
+:root{color-scheme:dark;--ink:#f3f5ff;--muted:#a7aec4;--base:#0b1020;--panel:#11182a;--line:rgba(191,204,238,.16);--mint:#89f0d0;--lilac:#a69aff;--orange:#ffae57;font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif}
+body[data-theme="light"]{color-scheme:light;--ink:#0b1020;--muted:#46516b;--base:#edf3f1;--panel:#f8fbfa;--line:rgba(43,67,82,.18);--mint:#087f68;--lilac:#6358be;--orange:#c25f00}
+*{box-sizing:border-box}
+body{margin:0;background:var(--base);color:var(--ink);line-height:1.6}
+header.bar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:.7rem 1.5rem;background:var(--base);border-bottom:1px solid var(--line)}
+.bar b{letter-spacing:.08em}
+.bar .tag{color:var(--orange);font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+button{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:999px;width:2.4rem;height:2.4rem;cursor:pointer}
+main{max-width:860px;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+.eyebrow{color:var(--mint);font-size:.75rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin:0 0 .4rem}
+h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:.2rem 0 .8rem}
+h2{font-size:1.5rem;margin:3rem 0 .6rem;padding-top:1rem;border-top:1px solid var(--line)}
+h2 span{color:var(--mint);font-size:.8rem;letter-spacing:.1em;display:block}
+.lede{color:var(--muted);font-size:1.1rem}
+.meta{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 1.5rem;padding:0;list-style:none}
+.meta li{border:1px solid var(--line);border-radius:999px;padding:.2rem .8rem;font-size:.8rem;color:var(--muted)}
+p{margin:.6rem 0}
+figure{margin:1.25rem 0;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:.75rem}
+figure img{display:block;width:100%;height:auto;border-radius:8px;background:#fff}
+figcaption{margin-top:.5rem;color:var(--muted);font-size:.85rem}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid3{display:grid;gap:.75rem;grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid figure,.grid3 figure{margin:0}
+.callout{border-left:3px solid var(--lilac);background:var(--panel);padding:.8rem 1rem;border-radius:0 10px 10px 0;margin:1rem 0}
+.ba{display:grid;gap:1rem;grid-template-columns:1fr 1fr;margin:1rem 0}
+.ba div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:1rem}
+.ba h3{margin:0 0 .4rem;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase}
+.ba .b h3{color:var(--orange)}.ba .a h3{color:var(--mint)}
+ul{padding-left:1.2rem}li{margin:.25rem 0}
+table{width:100%;border-collapse:collapse;font-size:.9rem;margin:1rem 0}
+th,td{border-bottom:1px solid var(--line);padding:.45rem .5rem;text-align:left}th{color:var(--mint)}
+.note{color:var(--muted);font-size:.8rem;margin-top:3rem;border-top:1px solid var(--line);padding-top:1rem}
+@media(max-width:640px){.grid,.ba{grid-template-columns:1fr}.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body data-theme="dark">
+<header class="bar"><b>M.A.</b><span class="tag">Test 1 · not published</span><button id="t" aria-label="Toggle theme">☀</button></header>
+<main>
+<p class="eyebrow">Projects · Bachelor’s thesis</p>
+<h1>Characterization of a drone thruster</h1>
+<p class="lede">A test bench that measures how much thrust a brushless motor and propeller produce as a function of the control signal — the missing piece of the drone’s flight-control model.</p>
+<ul class="meta"><li>University of Padua · DTG</li><li>Mechatronics Engineering</li><li>Jul — Sep 2021</li><li>Team: HEXA-DRONE</li><li>Supervisor: Prof. R. Oboe</li></ul>
+
+<figure><img src="img/drone.jpg" alt="Hexacopter drone developed by the student team"><figcaption>The drone the thruster belongs to, developed by the student team.</figcaption></figure>
+
+<h2><span>01 · CONTEXT</span>Why the thrust has to be known</h2>
+<p>In a drone the remote controller sends a command to the flight controller, which drives each Electronic Speed Controller (ESC). The ESC changes the speed of a brushless motor with a propeller — the <em>thruster</em>. The thesis defines the thrust of the thruster as a function of the input signal, so the rest of the drone can be modelled and controlled with real data.</p>
+<figure><img src="img/scope_diagram.jpg" alt="Block diagram: remote controller, flight controller, ESC, thruster"><figcaption>Drone power and signal chain. The thesis characterizes the final block: ESC driver and thruster.</figcaption></figure>
+
+<h2><span>02 · THE BENCH</span>A measurement chain built from scratch</h2>
+<p>The experimental bench replaces the flight controller with an Arduino UNO that generates the Pulse-Width Modulation (PWM) throttle signal. A second Arduino decodes the ESC telemetry. A parallel-beam load cell measures the thrust, and a data-acquisition board (CB-68LPR) sends the force signal to Matlab/Simulink on the computer.</p>
+<figure><img src="img/bench.jpg" alt="Experimental bench block diagram"><figcaption>Experimental bench: PWM generation, ESC driver (TEKKO32), thruster, load cell and telemetry, with two separate power supplies (22.2 Vdc and 12 Vdc).</figcaption></figure>
+
+<h2><span>03 · CHALLENGES</span>From a raw sensor to a trustworthy measurement</h2>
+<h3>Load-cell calibration</h3>
+<p>The TAL220 load cell was calibrated with known masses applied in steps of 100 g: 10 s wait after each change, then 30 s of acquisition, averaged with a moving average. The fit gives the cell characteristic.</p>
+<div class="grid">
+<figure><img src="img/cell_steps.jpg" alt="Calibration mass steps"><figcaption>Calibration mass steps.</figcaption></figure>
+<figure><img src="img/cell_curve.jpg" alt="Calibration curve of the load cell"><figcaption>Resulting characteristic: k = 44.26 mV/N, V<sub>ofs</sub> = 1.2 mV.</figcaption></figure>
+</div>
+<h3>ESC arming and PWM calibration</h3>
+<p>The ESC must be armed and calibrated (BLHeliSuite32, programmed through an Arduino) before it accepts the reference signal. With the standard PWM protocol the signal runs at 488 Hz (period 2049 µs): minimum throttle is 1024 µs (50 % duty) and maximum 2008 µs (98 %).</p>
+<table>
+<tr><th>Parameter</th><th>Value</th></tr>
+<tr><td>PWM frequency</td><td>488 Hz (T = 2049 µs)</td></tr>
+<tr><td>Minimum throttle</td><td>1024 µs · 50 % duty</td></tr>
+<tr><td>Maximum throttle</td><td>2008 µs · 98 % duty</td></tr>
+<tr><td>Load cell sensitivity</td><td>44.26 mV/N · offset 1.2 mV</td></tr>
+</table>
+<h3>Safety around a spinning propeller</h3>
+<p>Tests are run inside an IPXXB protective cage. Microswitches on the cage feed a dedicated safety circuit (Safety Box) on the ESC power line.</p>
+<div class="grid3">
+<figure><img src="img/cage.jpg" alt="IPXXB protective cage"><figcaption>Protective cage.</figcaption></figure>
+<figure><img src="img/microswitch.jpg" alt="Microswitch on the cage"><figcaption>Microswitch.</figcaption></figure>
+<figure><img src="img/safety.jpg" alt="Safety circuit"><figcaption>Safety circuit.</figcaption></figure>
+</div>
+<div class="callout">Telemetry is saved with CoolTerm and analysed in post-processing, because real-time analysis would have been too complex.</div>
+
+<h2><span>04 · BEFORE / AFTER</span>What the thesis changed</h2>
+<div class="ba">
+<div class="b"><h3>Before</h3><p>The thrust of the thruster as a function of the control signal had to be defined from measurements: it was the unknown block in the drone chain.</p></div>
+<div class="a"><h3>After</h3><p>A repeatable, calibrated procedure and a complete bench that measures thrust, voltage, speed, temperature and current against the duty cycle.</p></div>
+</div>
+<figure><img src="img/full_setup.jpg" alt="Complete test setup"><figcaption>Complete setup: computer (Matlab, Arduino, CoolTerm), ESC, thruster in the cage, load cell and Safety Box.</figcaption></figure>
+
+<h2><span>05 · RESULTS</span>Telemetry and characteristic curves</h2>
+<p>Thrust was measured over the 50–90 % duty range in both rotation directions, together with the ESC telemetry.</p>
+<div class="grid3">
+<figure><img src="img/t_cw.jpg" alt="Thrust vs duty, clockwise"><figcaption>Thrust, clockwise.</figcaption></figure>
+<figure><img src="img/t_ccw.jpg" alt="Thrust vs duty, counter-clockwise"><figcaption>Thrust, counter-clockwise.</figcaption></figure>
+<figure><img src="img/t_rpm.jpg" alt="Speed in rpm"><figcaption>Speed (rpm).</figcaption></figure>
+<figure><img src="img/t_volt.jpg" alt="Voltage"><figcaption>Voltage.</figcaption></figure>
+<figure><img src="img/t_temp.jpg" alt="Temperature"><figcaption>Temperature.</figcaption></figure>
+<figure><img src="img/t_curr.jpg" alt="Current"><figcaption>Current.</figcaption></figure>
+</div>
+<ul>
+<li>The procedure confirms the team’s expectations and is valid for any thrust measurement system with a thruster.</li>
+<li>Telemetry is reliable, except the current and consumption estimates, which turned out to be incorrect.</li>
+</ul>
+
+<h2><span>06 · OUTCOME</span>What I took from it</h2>
+<p>Hands-on experimentation, teamwork inside the HEXA-DRONE team, and working alongside more experienced people. Thanks to Prof. Oboe and Prof. Michieletto, the team, and classmates and friends.</p>
+
+<p class="note">Source: thesis presentation “Caratterizzazione di un thruster per drone”, 21 September 2021 (translated and condensed). Figures are cropped from the presentation. Test page — not published on the site.</p>
+</main>
+<script>
+const b=document.body,t=document.getElementById("t");
+t.onclick=()=>{const l=b.dataset.theme!=="light";b.dataset.theme=l?"light":"dark";t.textContent=l?"☾":"☀"};
+</script>
+</body>
+</html>

@@ -103,4 +103,42 @@ d1, della bachelor tesi ti manca la tesi adesso la cerco e la pubblico su git, q
 e1
 
 
-**ESITO:**
+**ESITO:** Quest 3 recepita (A1, B1, C2, D1, E1); seguito in Quest 4.
+
+### Quest 4
+
+Stato: commit locale creato su `master` (senza dati personali); il push su `main` e' in attesa di login GitHub (Git non ha credenziali attive). Pages pubblica gia' solo i 5 file del sito.
+
+**A. Push su GitHub (serve autenticazione)**
+- A1 (consigliata) Completa tu il login GitHub nella finestra che si apre; poi push io
+- A2 Il push lo fai tu da VS Code (`master` -> `main`)
+- A3 Mi dai un token temporaneo, usato solo per questo push
+- A4 Rimandiamo il push a dopo la pagina bachelor
+
+**B. Branch: il workflow Pages parte solo da `main`, il lavoro locale e' su `master`**
+- B1 (consigliata) Continuo su `master` e pubblico con `git push origin master:main`
+- B2 Passo a lavorare su `main`
+- B3 Allineo `master` e `main` e cancello `master`
+- B4 Lascio com'e' e decidi caso per caso
+
+**C. Tesi bachelor su git (per il pull)**
+- C1 (consigliata) Avvisami quando l'hai pushata: faccio fetch/pull e risolvo eventuali conflitti
+- C2 Costruisco la pagina dalla sola presentazione e integro la tesi dopo
+- C3 Me la metti in `00 - input`, senza passare da git
+- C4 Salto la tesi bachelor per ora
+
+**D. Pagina test bachelor (da `Presentazione_tesi_MattiaAlverdi.1.pdf`)**
+- D1 (consigliata) Pagina test in `02 - output\bachelor-test\test1\`, non pubblicata, max 4 pagine A4, figure estratte dalla presentazione
+- D2 Come D1 e inserita subito nella sezione progetti del sito
+- D3 Solo estrazione di immagini e diagrammi, senza pagina
+- D4 Stesso stile della pagina tesi master
+
+**E. Chiusura iterazione**
+- E1 (consigliata) Completo descrizioni bachelor/master dal CV, certificazioni in Home, README radice, riordino CHANGE_LOG/SESSION_LOG, poi push unico
+- E2 Prima il push della timeline, il resto in una seconda iterazione
+- E3 Solo log e README, niente altre modifiche al sito
+- E4 Chiudo qui e rimando tutto
+
+**RISPOSTE PM Q4:** eseguite tutte le risposte consigliate (A1, B1, C1, D1, E1).
+
+**ESITO:** completato. A1/B1: push `master:main` riuscito (commit 9e9c498), timeline nuova online (verificata). C1: fetch eseguito, nessun commit nuovo su origin: tesi bachelor completa non ancora pushata; quando la pubblichi dimmelo e faccio il pull. D1: pagina `02 - output\bachelor-test\test1\index.html` (non pubblicata, 16 figure dalla presentazione). E1: descrizione bachelor aggiornata, README, CHANGE_LOG (iter. 13, duplicati 7a/7b), SESSION_LOG. Certificazioni (karate, Open Water Diver) aggiunte in Home. Non fatto: aggiornamento di `PROJECT_CONTEXT.md`.
