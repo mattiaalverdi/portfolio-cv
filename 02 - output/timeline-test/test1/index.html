@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Timeline TEST — metro / Tron (non pubblicato)</title>
+<style>
+:root {
+  color-scheme: dark;
+  --ink: #f3f5ff; --muted: #a7aec4; --base: #0b1020; --panel: #11182a;
+  --line: rgba(191,204,238,.16);
+  --main: #89f0d0; --b1: #a69aff; --b2: #ffae57; --covid: #ff554d;
+  --glow: 1;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+body[data-theme="light"] {
+  color-scheme: light;
+  --ink: #0b1020; --muted: #46516b; --base: #edf3f1; --panel: #f8fbfa;
+  --line: rgba(43,67,82,.18);
+  --main: #087f68; --b1: #6358be; --b2: #c25f00; --covid: #d4332b;
+  --glow: .35;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--base); color: var(--ink); }
+header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; max-width: 1100px; margin: 0 auto; padding: 1.2rem 1.2rem 0; }
+header p { margin: 0; color: var(--muted); font-size: .8rem; }
+button { font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 999px; padding: .4rem .9rem; cursor: pointer; }
+h1 { max-width: 1100px; margin: 1rem auto .5rem; padding: 0 1.2rem; font-size: 1.8rem; }
+
+.metro { position: relative; max-width: 1100px; margin: 0 auto; padding: 1rem 1.2rem 3rem; }
+.rows { position: relative; z-index: 2; display: grid; row-gap: 2.2rem; }
+.row { display: grid; grid-template-columns: minmax(0,1fr) var(--rail) minmax(0,1fr); align-items: center; }
+.metro { --rail: 180px; }
+.card { position: relative; padding: .8rem 1rem; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
+.card[data-lane="0"] { grid-column: 3; border-left: 3px solid var(--main); }
+.card[data-lane="1"] { grid-column: 1; grid-row: 1; border-right: 3px solid var(--b1); text-align: right; }
+.card[data-lane="2"] { grid-column: 1; grid-row: 1; border-right: 3px solid var(--b2); text-align: right; }
+.card .kind { margin: 0 0 .2rem; font-size: .7rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+.card[data-lane="0"] .kind { color: var(--main); }
+.card[data-lane="1"] .kind { color: var(--b1); }
+.card[data-lane="2"] .kind { color: var(--b2); }
+.card h3 { margin: 0; font-size: 1rem; }
+.card p.d { margin: .35rem 0 0; font-size: .85rem; color: var(--muted); }
+.card time { display: block; margin-top: .35rem; font-size: .75rem; font-weight: 700; color: var(--muted); }
+.row.two-left { }
+
+svg.lines { position: absolute; z-index: 1; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+svg path, svg line { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.glow { filter: drop-shadow(0 0 calc(5px * var(--glow)) currentColor) drop-shadow(0 0 calc(12px * var(--glow)) currentColor); }
+.covid-label { fill: var(--covid); font-size: 11px; font-weight: 800; letter-spacing: .08em; }
+
+@media (max-width: 760px) {
+  .metro { --rail: 110px; }
+  .row { grid-template-columns: var(--rail) minmax(0,1fr); row-gap: .7rem; }
+  .card[data-lane] { grid-column: 2; grid-row: auto; text-align: left; border-right: 1px solid var(--line); border-left: 3px solid var(--main); }
+  .card[data-lane="1"] { border-left-color: var(--b1); }
+  .card[data-lane="2"] { border-left-color: var(--b2); }
+}
+</style>
+</head>
+<body data-theme="dark">
+<header>
+  <p>Banco di prova grafico · NON pubblicato · stessa palette del sito</p>
+  <button id="theme" type="button">Tema chiaro / scuro</button>
+</header>
+<h1>A timeline of learning by doing</h1>
+
+<div class="metro" id="metro">
+  <svg class="lines" id="svg" aria-hidden="true"></svg>
+  <div class="rows" id="rows"></div>
+</div>
+
+<script>
+// lane 0 = main (destra), 1 = seconda branch (sinistra), 2 = terza branch (ancora a sinistra)
+const rows = [
+  { id: 'now', cards: [
+    { lane: 0, kind: 'Career · Daikin Applied Europe', title: 'Hardware Test Engineer', date: '2024 — Present', text: 'Hardware testing, VFD design and validation, project coordination and automated testing.' },
+    { lane: 1, kind: 'Community coaching', title: 'Amateur kickboxing instructor', date: 'Since Sep 2024', text: 'Coaching teenagers in amateur kickboxing.' } ] },
+  { id: 'thesis', cards: [
+    { lane: 0, kind: 'Master’s thesis · INFN-LNL', title: 'TWPA cryostat control system', date: 'Mar — Sep 2024', text: 'PLC-based real-time control, safety and experimental automation.' } ] },
+  { id: 'sports', cards: [
+    { lane: 2, kind: 'Community sports', title: 'Sports promotion in schools', date: '2022', text: 'Coaching, communication and teamwork.' } ] },
+  { id: 'master', cards: [
+    { lane: 0, kind: 'Education · University of Padua', title: 'Master’s degree in Mechatronics Engineering', date: '2021 — 2024' },
+    { lane: 1, kind: 'Parallel work', title: 'Rider and food operations', date: '2021 — Sep 2024' } ] },
+  { id: 'bachelor', cards: [
+    { lane: 0, kind: 'Education · University of Padua', title: 'Bachelor’s degree in Mechatronics Engineering', date: '2018 — 2021' },
+    { lane: 1, kind: 'Parallel work', title: 'Rider, customer service and food operations', date: 'May 2019 — 2021' } ] },
+  { id: 'diploma', cards: [
+    { lane: 0, kind: 'Education', title: 'Electronics and Electrotechnology', date: '2013 — 2018', text: 'G. Marconi Technical Institute, Padua.' } ] }
+];
+// branch: dalla riga più vecchia (from) a quella più recente (to); merge = rientra nella main
+const branches = [
+  { lane: 1, color: 'var(--b1)', from: 'now', to: 'now', merge: false },
+  { lane: 2, color: 'var(--b2)', from: 'sports', to: 'sports', merge: true },
+  { lane: 1, color: 'var(--b1)', from: 'bachelor', to: 'master', merge: true }
+];
+const covid = { from: 'sports', to: 'bachelor' };
+
+const rowsEl = document.getElementById('rows');
+const rowById = {};
+rows.forEach(r => {
+  const el = document.createElement('div');
+  el.className = 'row';
+  el.dataset.id = r.id;
+  // il segnaposto centrale garantisce che la colonna rail esista anche senza card
+  el.innerHTML = r.cards.map(c => `<article class="card" data-lane="${c.lane}"><p class="kind">${c.kind}</p><h3>${c.title}</h3>${c.text ? `<p class="d">${c.text}</p>` : ''}<time>${c.date}</time></article>`).join('');
+  rowsEl.appendChild(el);
+  rowById[r.id] = el;
+});
+
+const NS = 'http://www.w3.org/2000/svg';
+function mk(tag, attrs, parent) {
+  const e = document.createElementNS(NS, tag);
+  Object.entries(attrs).forEach(([k, v]) => e.setAttribute(k, v));
+  parent.appendChild(e);
+  return e;
+}
+
+function draw() {
+  const metro = document.getElementById('metro');
+  const svg = document.getElementById('svg');
+  svg.innerHTML = '';
+  const mobile = matchMedia('(max-width: 760px)').matches;
+  const m = metro.getBoundingClientRect();
+  const first = rowsEl.firstElementChild.getBoundingClientRect();
+  const rail = parseFloat(getComputedStyle(metro).getPropertyValue('--rail'));
+  const railLeft = mobile ? first.left - m.left : (first.left - m.left) + (first.width - rail) / 2;
+  const step = 44;
+  const x = mobile ? [railLeft + 18, railLeft + 18 + 28, railLeft + 18 + 56]
+                   : [railLeft + rail / 2 + step / 2, railLeft + rail / 2 - step / 2, railLeft + rail / 2 - step / 2 - step];
+  const y = {};
+  rows.forEach(r => {
+    const b = rowById[r.id].getBoundingClientRect();
+    y[r.id] = b.top - m.top + b.height / 2;
+  });
+  const top = 0, bottom = Math.max(...Object.values(y)) + 50;
+
+  const defs = mk('defs', {}, svg);
+  const g = mk('g', {}, svg);
+  const col = ['var(--main)', 'var(--b1)', 'var(--b2)'];
+
+  // main: sfuma verso il basso (passato), brillante in alto (presente)
+  const mainLine = mk('path', { d: `M${x[0]} ${top} V${y[rows[rows.length - 1].id]}`, stroke: col[0], 'stroke-width': 7, class: 'glow', style: 'color:var(--main)' }, g);
+  // covid: segmento rosso sopra la main
+  const yc0 = y[covid.from], yc1 = y[covid.to];
+  mk('path', { d: `M${x[0]} ${yc0} V${yc1}`, stroke: 'var(--covid)', 'stroke-width': 7, class: 'glow', style: 'color:var(--covid)' }, g);
+  const mid = (y.master + y.bachelor) / 2;
+  const lbl = mk('text', { x: x[0] + 16, y: mid, class: 'covid-label', transform: `rotate(-90 ${x[0] + 16} ${mid})`, 'text-anchor': 'middle' }, g);
+  lbl.textContent = 'COVID-19';
+  const lblT = mk('title', {}, lbl);
+  lblT.textContent = 'COVID-19 · Mar 2020 — Sep 2022';
+
+  branches.forEach(b => {
+    const bx = x[b.lane], dx = Math.abs(x[0] - bx);
+    const yb = y[b.from], yt = y[b.to];
+    let d = `M${x[0]} ${yb + dx} L${bx} ${yb} V${yt}`;
+    if (b.merge) d += ` L${x[0]} ${yt - dx}`;
+    mk('path', { d, stroke: b.color, 'stroke-width': 7, class: 'glow', style: `color:${b.color}` }, g);
+  });
+
+  // fermate (milestone) + raccordi alle card
+  rows.forEach(r => {
+    const rowEl = rowById[r.id];
+    r.cards.forEach((c, i) => {
+      const cardEl = rowEl.querySelectorAll('.card')[i].getBoundingClientRect();
+      const cy = cardEl.top - m.top + cardEl.height / 2;
+      const lx = x[c.lane];
+      const edge = (c.lane === 0 || mobile) ? cardEl.left - m.left : cardEl.right - m.left;
+      const colr = col[c.lane];
+      mk('path', { d: `M${lx} ${cy} H${edge}`, stroke: colr, 'stroke-width': 3, opacity: .75 }, g);
+      mk('circle', { cx: lx, cy, r: 11, fill: 'var(--base)', stroke: colr, 'stroke-width': 4, class: 'glow', style: `color:${colr}` }, g);
+      mk('circle', { cx: lx, cy, r: 4, fill: colr }, g);
+    });
+  });
+
+  // terminale "adesso" in cima alla main
+  mk('circle', { cx: x[0], cy: top + 4, r: 5, fill: col[0], class: 'glow', style: 'color:var(--main)' }, g);
+  svg.setAttribute('viewBox', `0 0 ${m.width} ${m.height}`);
+}
+
+addEventListener('load', draw);
+addEventListener('resize', draw);
+document.fonts && document.fonts.ready.then(draw);
+document.getElementById('theme').addEventListener('click', () => {
+  const b = document.body;
+  b.dataset.theme = b.dataset.theme === 'dark' ? 'light' : 'dark';
+  draw();
+});
+</script>
+</body>
+</html>

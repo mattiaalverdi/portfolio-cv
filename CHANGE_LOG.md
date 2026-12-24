@@ -1,5 +1,22 @@
 # CHANGE LOG — NewCVStructure
 
+## Iterazione 12 — 2026-12-24
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| CREA | `04 - prompts/01 - NewCVStructure prompt_261224.md` | Prompt log di oggi con i problemi emersi dall'analisi del progetto. |
+| MOV | `04 - prompts/archivio/` | Spostati prompt 261219, 261220, 261222, cartella `image/` e `image.png`; nel 261220 i link agli screenshot puntano a `../../00 - input/screenshots/`. |
+| CREA | `01 - log/PROMPT_SINTESI.md` | Sintesi dei prompt archiviati. |
+| MOV | `out_text.txt` → `00 - input/out_text_tesi.txt` | File temporaneo, non da committare. |
+| MOD | `PROJECT_CONTEXT.md` | Percorsi aggiornati alla nuova struttura. |
+
+## Iterazione 11 — 2026-12-24
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| CREA | `PROJECT_CONTEXT.md` | Contesto operativo ricostruito da codice, log e prompt per la ripresa del lavoro in nuove sessioni. |
+| CREA | `out_text.txt` | File temporaneo (estratto testo della tesi master) non destinato al commit. |
+
 ## Iterazione 1 — 2026-12-19
 
 | Azione | File / Percorso | Note |

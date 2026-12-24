@@ -576,144 +576,120 @@ body[data-theme="light"] .site-header {
   letter-spacing: 0.05em;
 }
 
-.git-timeline {
+.metro {
+  --rail: 180px;
+  max-width: 1200px;
+  margin-inline: auto;
+  --orange: #ffae57;
+  --covid: #ff554d;
   position: relative;
   grid-column: 1 / -1;
-  display: grid;
-  gap: 1.25rem;
   width: 100%;
-  padding: 0.5rem 0 1rem;
+  padding: 1rem 0 2rem;
 }
 
-.git-master-line {
-  position: absolute;
-  z-index: 0;
-  top: 0;
-  bottom: 0;
-  left: 8.6rem;
-  width: 3px;
-  background: var(--mint);
-  box-shadow: 0 0 10px rgba(137, 240, 208, 0.18);
+body[data-theme="light"] .metro {
+  --orange: #c25f00;
+  --covid: #d4332b;
 }
 
-.git-covid {
-  position: absolute;
-  z-index: 2;
-  top: 56%;
-  left: 8.55rem;
-  display: block;
-  width: 5px;
-  height: 20%;
-  min-height: 5rem;
-  color: #ff6b62;
-  background: #ff554d;
-  box-shadow: 0 0 12px rgba(255, 85, 77, 0.5);
-}
-
-.git-covid span,
-.git-covid time {
-  position: absolute;
-  left: 1rem;
-  white-space: nowrap;
-  font-size: 0.75rem;
-  font-weight: 800;
-}
-
-.git-covid span {
-  top: 0;
-  color: #ff6b62;
-}
-
-.git-covid time:first-of-type {
-  top: 1.4rem;
-}
-
-.git-covid time:last-of-type {
-  bottom: 0;
-}
-
-.git-covid i {
-  display: none;
-}
-
-.git-row {
+.metro-rows {
   position: relative;
+  z-index: 2;
   display: grid;
-  grid-template-columns: 8rem minmax(0, 1.35fr) minmax(0, 1fr);
-  gap: 1.25rem;
+  row-gap: 2.2rem;
+}
+
+.metro-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) var(--rail) minmax(0, 1fr);
   align-items: center;
 }
 
-.git-row > time,
-.git-row > .timeline-card {
-  z-index: 1;
+.metro-card {
+  position: relative;
+  padding: 0.8rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--panel);
 }
 
-.git-row time {
-  color: var(--mint);
-  font-size: 0.78rem;
+.metro-card[data-lane="0"] { grid-column: 3; border-left: 3px solid var(--mint); }
+.metro-card[data-lane="1"] { grid-column: 1; grid-row: 1; border-right: 3px solid var(--lilac); text-align: right; }
+.metro-card[data-lane="2"] { grid-column: 1; grid-row: 1; border-right: 3px solid var(--orange); text-align: right; }
+
+.metro-card .kind {
+  margin: 0 0 0.2rem;
+  font-size: 0.7rem;
   font-weight: 800;
-  white-space: nowrap;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
 }
 
-.git-master {
-  grid-column: 2;
+.metro-card[data-lane="0"] .kind { color: var(--mint); }
+.metro-card[data-lane="1"] .kind { color: var(--lilac); }
+.metro-card[data-lane="2"] .kind { color: var(--orange); }
+
+.metro-card h3 {
+  margin: 0;
+  font-size: 1rem;
 }
 
-.git-side {
-  grid-column: 3;
-  margin-left: 0;
+.metro-card .d {
+  margin: 0.35rem 0 0;
+  color: var(--muted);
+  font-size: 0.85rem;
 }
 
-.git-row::before {
+.metro-card time {
+  display: block;
+  margin-top: 0.35rem;
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.metro-lines {
   position: absolute;
   z-index: 1;
-  left: 8.35rem;
-  width: 0.7rem;
-  height: 0.7rem;
-  border: 3px solid var(--base);
-  border-radius: 50%;
-  background: var(--mint);
-  box-shadow: 0 0 0 1px var(--mint);
-  content: "";
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
 }
 
-.git-master::before,
-.git-side::before {
-  position: absolute;
-  top: 50%;
-  left: -1.25rem;
-  width: 1.25rem;
-  border-top: 2px solid var(--mint);
-  content: "";
+.metro-lines path {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
-.git-kick,
-.git-rider,
-.git-sports {
-  border-left-width: 2px;
+.metro-covid-label {
+  fill: var(--covid);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
 }
 
-.git-kick { --branch-color: var(--lilac); border-left-color: var(--branch-color); }
-.git-rider { --branch-color: var(--mint); border-left-color: var(--branch-color); }
-.git-sports { --branch-color: #ffae57; border-left-color: var(--branch-color); }
+@media (max-width: 760px) {
+  .metro { --rail: 110px; }
 
-.git-side::before {
-  border-top-color: var(--branch-color, var(--mint));
-}
+  .metro-row {
+    grid-template-columns: var(--rail) minmax(0, 1fr);
+    row-gap: 0.7rem;
+  }
 
-.git-row-sports .git-side {
-  grid-column: 2;
-}
+  .metro-card[data-lane] {
+    grid-column: 2;
+    grid-row: auto;
+    border-right: 1px solid var(--line);
+    border-left: 3px solid var(--mint);
+    text-align: left;
+  }
 
-.git-rider::after,
-.git-sports::after {
-  position: absolute;
-  bottom: 0.65rem;
-  left: -1.25rem;
-  width: 1.25rem;
-  border-top: 2px solid var(--branch-color);
-  content: "";
+  .metro-card[data-lane="1"] { border-left-color: var(--lilac); }
+  .metro-card[data-lane="2"] { border-left-color: var(--orange); }
 }
 
 .timeline-item {
@@ -1232,31 +1208,6 @@ body[data-theme="light"] .site-header {
   .project-list,
   .education-cards {
     grid-template-columns: 1fr;
-  }
-
-  .git-row {
-    grid-template-columns: 6.5rem minmax(0, 1fr);
-  }
-
-  .git-master-line {
-    left: 7.1rem;
-  }
-
-  .git-row::before {
-    left: 6.85rem;
-  }
-
-  .git-covid {
-    left: 7.05rem;
-  }
-
-  .git-master {
-    grid-column: 2;
-  }
-
-  .git-side {
-    grid-column: 2;
-    margin: 0;
   }
 
   .career-tracks {

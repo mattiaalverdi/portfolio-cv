@@ -1,4 +1,4 @@
-﻿# 01 - NewCVStructure prompt_261222
+# 01 - NewCVStructure prompt_261222
 
 ## Utilizzo (PM)
 Un file = un giorno. Scrivi qui sotto le tue richieste come "quest N"
@@ -43,8 +43,17 @@ se ce ne fosse una terza la aggiungerei a sinistra ancora.
 
 la linea come forma me la aspetto come la visualizzazione delle linee metro, le fermate sono le milestone e le linee sono i percorsi.
 
+**ESITO:** prototipo creato in `02 - output\timeline-test\index.html` (HTML singolo, non pubblicato, sito invariato). Linea centrale stile Tron/metro con glow neon, main a destra, seconda branch a sinistra (viola), terza ancora a sinistra (arancio), fermate = milestone, diagonali a 45° per apertura/rientro delle branch, segmento COVID rosso, toggle tema chiaro/scuro, layout mobile a una colonna. Verificato con screenshot Edge headless (desktop e mobile, tema scuro); tema chiaro non ancora controllato visivamente.
 
+### q2
+ottimo lavoro, salva questo come test 1, poi facciamo il test 2 con la stessa palette ma senza fosforescenza, meno neon e i seguenti commenti.
+![1798119389597](image/01-NewCVStructureprompt_261222/1798119389597.png)
+sports promotion dovrebbe essere una terza diramazione.
+il parallel work deve finire nel 2024 e fare il merge con la main quando c'è l'evento della tesi.
+![1798119461158](image/01-NewCVStructureprompt_261222/1798119461158.png)
+kickboxing instructor fallo continuare quindi fai un'altra linea dritta a valle dell'evento di diramazione.
 
-**ESITO:** <da compilare a fine lavoro>
+**ESITO:** test 1 salvato in `02 - output\timeline-test\test1\index.html` (versione precedente invariata). Test 2 in `...\test2\index.html`: stessa palette, senza glow, tratti più sottili; sports promotion come terza diramazione (lane più a sinistra, incrocia la seconda); parallel work termina nel 2024 con merge sulla main all'altezza dell'evento tesi; kickboxing prosegue con una linea dritta fino in cima dopo la diramazione. Verificato con screenshot Edge headless (tema scuro).
 
 ---
+

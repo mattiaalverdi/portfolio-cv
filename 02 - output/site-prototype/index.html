@@ -61,35 +61,33 @@
           <p class="eyebrow" data-content-key="timeline.eyebrow">02 / Career history</p>
           <h2 id="timeline-title" data-content-key="timeline.title">A timeline of learning by doing.</h2>
         </div>
-        <div class="git-timeline" aria-label="Career and education history">
-          <div class="git-master-line" aria-hidden="true"></div>
-          <div class="git-covid" aria-label="COVID-19 period March 2020 to September 2022"><span>COVID-19</span><time datetime="2020-03">Mar 2020</time><i aria-hidden="true"></i><time datetime="2022-09">Sep 2022</time></div>
-          <div class="git-row git-row-now">
-            <time>2024 — Present</time>
-            <article class="timeline-card git-master"><p class="timeline-type">Career · Daikin Applied Europe</p><h3>Hardware Test Engineer</h3><p>Hardware testing, VFD design and validation, project coordination and automated testing.</p></article>
-            <article class="timeline-card git-side git-kick"><p class="timeline-type">Community coaching · Sep 2024</p><h3>Amateur kickboxing instructor</h3><p>Coaching teenagers in amateur kickboxing.</p></article>
-          </div>
-          <div class="git-row git-row-thesis">
-            <time>Mar — Sep 2024</time>
-            <article class="timeline-card git-master"><p class="timeline-type">Master’s thesis · INFN-LNL</p><h3>TWPA cryostat control system</h3><p>PLC-based real-time control, safety and experimental automation.</p></article>
-          </div>
-          <div class="git-row git-row-sports">
-            <time>2022 — 2022</time>
-            <article class="timeline-card git-side git-sports"><p class="timeline-type">Community sports</p><h3>Sports promotion in schools</h3><p>Coaching, communication and teamwork.</p></article>
-          </div>
-          <div class="git-row git-row-master">
-            <time>2021 — 2024</time>
-            <article class="timeline-card git-master"><p class="timeline-type">Education · University of Padua</p><h3>Master’s degree in Mechatronics Engineering</h3></article>
-            <article class="timeline-card git-side git-rider"><p class="timeline-type">Parallel work · 2021 — Sep 2024</p><h3>Rider and food operations</h3></article>
-          </div>
-          <div class="git-row git-row-bachelor">
-            <time>2018 — 2021</time>
-            <article class="timeline-card git-master"><p class="timeline-type">Education · University of Padua</p><h3>Bachelor’s degree in Mechatronics Engineering</h3></article>
-            <article class="timeline-card git-side git-rider"><p class="timeline-type">Parallel work · May 2019 — 2021</p><h3>Rider, customer service and food operations</h3></article>
-          </div>
-          <div class="git-row git-row-diploma">
-            <time>2013 — 2018</time>
-            <article class="timeline-card git-master"><p class="timeline-type">Education</p><h3>Electronics and Electrotechnology</h3><p>G. Marconi Technical Institute, Padua.</p></article>
+        <div class="metro" id="metro" aria-label="Career and education history">
+          <svg class="metro-lines" id="metro-svg" aria-hidden="true"></svg>
+          <div class="metro-rows" id="metro-rows">
+            <div class="metro-row" data-row="now">
+              <article class="metro-card" data-lane="0"><p class="kind" data-content-key="timeline.now.main.kind">Career · Daikin Applied Europe</p><h3 data-content-key="timeline.now.main.title">Hardware Test Engineer</h3><p class="d" data-content-key="timeline.now.main.text">Hardware testing, VFD design and validation, project coordination and automated testing.</p><time data-content-key="timeline.now.main.date">Nov 2024 — Present</time></article>
+              <article class="metro-card" data-lane="1"><p class="kind" data-content-key="timeline.now.kick.kind">Community coaching</p><h3 data-content-key="timeline.now.kick.title">Amateur kickboxing instructor</h3><p class="d" data-content-key="timeline.now.kick.text">Coaching teenagers in amateur kickboxing.</p><time data-content-key="timeline.now.kick.date">Since Sep 2024</time></article>
+            </div>
+            <div class="metro-row" data-row="thesis">
+              <article class="metro-card" data-lane="0"><p class="kind" data-content-key="timeline.thesis.main.kind">Master’s thesis · INFN-LNL</p><h3 data-content-key="timeline.thesis.main.title">TWPA cryostat control system</h3><p class="d" data-content-key="timeline.thesis.main.text">PLC-based real-time control, safety and experimental automation.</p><time data-content-key="timeline.thesis.main.date">Mar — Sep 2024</time></article>
+            </div>
+            <div class="metro-row" data-row="leas">
+              <article class="metro-card" data-lane="2"><p class="kind" data-content-key="timeline.leas.stage.kind">Internship · L.E.A.S.</p><h3 data-content-key="timeline.leas.stage.title">Junior Engineer</h3><p class="d" data-content-key="timeline.leas.stage.text">Electrical and mechanical design of robotic islands for Industry 4.0, and robot programming.</p><time data-content-key="timeline.leas.stage.date">Oct — Dec 2023</time></article>
+            </div>
+            <div class="metro-row" data-row="sports">
+              <article class="metro-card" data-lane="2"><p class="kind" data-content-key="timeline.sports.main.kind">Community sports · Abano Terme schools</p><h3 data-content-key="timeline.sports.main.title">Sports promotion in schools</h3><p class="d" data-content-key="timeline.sports.main.text">Karate instructor in primary schools: motor coordination, discipline and classroom management alongside the teaching team.</p><time data-content-key="timeline.sports.main.date">Jan — Jun 2022</time></article>
+            </div>
+            <div class="metro-row" data-row="master">
+              <article class="metro-card" data-lane="0"><p class="kind" data-content-key="timeline.master.main.kind">Education · University of Padua</p><h3 data-content-key="timeline.master.main.title">Master’s degree in Mechatronics Engineering</h3><time data-content-key="timeline.master.main.date">Sep 2021 — Sep 2024</time></article>
+              <article class="metro-card" data-lane="1"><p class="kind" data-content-key="timeline.master.rider.kind">Parallel work · Pizzeria del Corso</p><h3 data-content-key="timeline.master.rider.title">Customer and food management</h3><p class="d" data-content-key="timeline.master.rider.text">Promoted from rider to customer and food manager.</p><time data-content-key="timeline.master.rider.date">Until Sep 2024</time></article>
+            </div>
+            <div class="metro-row" data-row="bachelor">
+              <article class="metro-card" data-lane="0"><p class="kind" data-content-key="timeline.bachelor.main.kind">Education · University of Padua</p><h3 data-content-key="timeline.bachelor.main.title">Bachelor’s degree in Mechatronics Engineering</h3><time data-content-key="timeline.bachelor.main.date">Sep 2018 — Sep 2021</time></article>
+              <article class="metro-card" data-lane="1"><p class="kind" data-content-key="timeline.bachelor.rider.kind">Parallel work · Pizzeria del Corso</p><h3 data-content-key="timeline.bachelor.rider.title">Rider</h3><p class="d" data-content-key="timeline.bachelor.rider.text">First work experience, as a rider.</p><time data-content-key="timeline.bachelor.rider.date">From May 2019</time></article>
+            </div>
+            <div class="metro-row" data-row="diploma">
+              <article class="metro-card" data-lane="0"><p class="kind" data-content-key="timeline.diploma.main.kind">Education</p><h3 data-content-key="timeline.diploma.main.title">Electronics and Electrotechnology</h3><p class="d" data-content-key="timeline.diploma.main.text">I.T.I.S. G. Marconi, Padua.</p><time data-content-key="timeline.diploma.main.date">Sep 2013 — Jun 2018</time></article>
+            </div>
           </div>
         </div>
       </section>
@@ -333,6 +331,7 @@
         void nextPanel.offsetWidth;
         nextPanel.classList.add(direction === "back" ? "enter-from-left" : "enter-from-right", "is-active");
         activePanel = id;
+        if (id === "timeline") window.requestAnimationFrame(() => drawMetro());
 
         navigation.forEach((button) => {
           const selected = button.dataset.panel === id || (id.startsWith("detail-") && button.dataset.panel === "projects");
@@ -393,7 +392,90 @@
         }
       }
 
-      loadContent();
+      const metro = document.getElementById("metro");
+      const metroSvg = document.getElementById("metro-svg");
+      const metroRows = document.getElementById("metro-rows");
+      const SVG_NS = "http://www.w3.org/2000/svg";
+      // lane 0 = main, 1 = second branch (left), 2 = third branch (further left)
+      const metroLanes = ["var(--mint)", "var(--lilac)", "var(--orange)"];
+      const metroBranches = [
+        { lane: 1, from: "now", toTop: true },
+        { lane: 2, from: "leas", to: "leas", merge: true },
+        { lane: 2, from: "sports", to: "sports", merge: true },
+        { lane: 1, from: "bachelor", to: "master", mergeRow: "thesis" }
+      ];
+      const metroCovid = { from: "sports", to: "bachelor" };
+
+      function svgNode(tag, attrs, parent) {
+        const node = document.createElementNS(SVG_NS, tag);
+        Object.entries(attrs).forEach(([key, value]) => node.setAttribute(key, value));
+        parent.appendChild(node);
+        return node;
+      }
+
+      function drawMetro() {
+        if (!metro || metro.offsetParent === null) return;
+        metroSvg.replaceChildren();
+        const mobile = window.matchMedia("(max-width: 760px)").matches;
+        const box = metro.getBoundingClientRect();
+        const rowEls = [...metroRows.querySelectorAll(".metro-row")];
+        const first = rowEls[0].getBoundingClientRect();
+        const rail = parseFloat(getComputedStyle(metro).getPropertyValue("--rail"));
+        const railLeft = mobile ? first.left - box.left : first.left - box.left + (first.width - rail) / 2;
+        const step = mobile ? 28 : 44;
+        const x0 = mobile ? railLeft + 18 : railLeft + rail / 2 + step / 2;
+        const x = [x0, x0 - step, x0 - 2 * step];
+        const y = {};
+        rowEls.forEach((row) => {
+          const rect = row.getBoundingClientRect();
+          y[row.dataset.row] = rect.top - box.top + rect.height / 2;
+        });
+        const top = 0;
+        const g = svgNode("g", {}, metroSvg);
+        const lastRow = rowEls[rowEls.length - 1].dataset.row;
+        svgNode("path", { d: `M${x[0]} ${top} V${y[lastRow]}`, stroke: metroLanes[0], "stroke-width": 5 }, g);
+        svgNode("path", { d: `M${x[0]} ${y[metroCovid.from]} V${y[metroCovid.to]}`, stroke: "var(--covid)", "stroke-width": 5 }, g);
+        const mid = (y[metroCovid.from] + y[metroCovid.to]) / 2;
+        const label = svgNode("text", { x: x[0] + 16, y: mid, class: "metro-covid-label", transform: `rotate(-90 ${x[0] + 16} ${mid})`, "text-anchor": "middle" }, g);
+        label.textContent = "COVID-19";
+        svgNode("title", {}, label).textContent = "COVID-19 · Mar 2020 — Sep 2022";
+
+        metroBranches.forEach((branch) => {
+          const bx = x[branch.lane];
+          const dx = Math.abs(x[0] - bx);
+          const yb = y[branch.from];
+          let d = `M${x[0]} ${yb + dx} L${bx} ${yb}`;
+          if (branch.toTop) {
+            d += ` V${top + 4}`;
+            svgNode("circle", { cx: bx, cy: top + 4, r: 4, fill: metroLanes[branch.lane] }, g);
+          } else if (branch.mergeRow) {
+            d += ` V${y[branch.mergeRow] + dx} L${x[0]} ${y[branch.mergeRow]}`;
+          } else {
+            d += ` V${y[branch.to]}`;
+            if (branch.merge) d += ` L${x[0]} ${y[branch.to] - dx}`;
+          }
+          svgNode("path", { d, stroke: metroLanes[branch.lane], "stroke-width": 5 }, g);
+        });
+
+        rowEls.forEach((row) => {
+          row.querySelectorAll(".metro-card").forEach((card) => {
+            const rect = card.getBoundingClientRect();
+            const lane = Number(card.dataset.lane);
+            const cy = rect.top - box.top + rect.height / 2;
+            const edge = lane === 0 || mobile ? rect.left - box.left : rect.right - box.left;
+            svgNode("path", { d: `M${x[lane]} ${cy} H${edge}`, stroke: metroLanes[lane], "stroke-width": 3, opacity: 0.75 }, g);
+            svgNode("circle", { cx: x[lane], cy, r: 9, fill: "var(--base)", stroke: metroLanes[lane], "stroke-width": 3 }, g);
+            svgNode("circle", { cx: x[lane], cy, r: 3, fill: metroLanes[lane] }, g);
+          });
+        });
+        svgNode("circle", { cx: x[0], cy: top + 4, r: 5, fill: metroLanes[0] }, g);
+        metroSvg.setAttribute("viewBox", `0 0 ${box.width} ${box.height}`);
+      }
+
+      window.addEventListener("resize", drawMetro);
+      if (document.fonts) document.fonts.ready.then(drawMetro);
+
+      loadContent().then(drawMetro);
     </script>
   </body>
 </html>

@@ -1,5 +1,21 @@
 # SESSION LOG — NewCVStructure
 
+## Sessione 2026-12-24 15:05
+
+**Direttiva PM:** riordinare la directory, archiviare le immagini dei prompt, sintetizzare in un log i prompt obsoleti.
+
+modifica1:
+sintesi: prompt vecchi (261219, 261220, 261222) e relative immagini spostati in `04 - prompts/archivio/`.
+extended: `image/` e `image.png` affiancati ai prompt per mantenere validi i link relativi; nel 261220 i link a `00 - input/screenshots/` riscritti come `../../00 - input/screenshots/`. Nessuna riga di testo dei prompt modificata.
+
+modifica2:
+sintesi: creato `01 - log/PROMPT_SINTESI.md` con la sintesi dei tre prompt archiviati.
+extended: tabelle per quest (richiesta, esito dichiarato dai prompt, non ri-verificato) e elenco di decisioni e punti aperti. Annotata l'anomalia della doppia «q6» nel 261220.
+
+modifica3:
+sintesi: `out_text.txt` spostato in `00 - input/out_text_tesi.txt`; aggiornati i percorsi in `PROJECT_CONTEXT.md`.
+extended: il file resta temporaneo e non da committare. Nessun commit/push eseguito. Il prompt di oggi è `04 - prompts/01 - NewCVStructure prompt_261224.md`.
+
 ## Sessione 2026-12-19 18:42
 
 **Direttiva PM:** Eseguire la quest 1 del prompt `01 - NewCVStructure prompt_261219.md`: raccogliere requisiti per un portfolio web-CV tramite Q&A e questionari, quindi predisporre un piano preliminare; non implementare né pubblicare il sito.
@@ -253,3 +269,25 @@ La q3 è stata implementata nel prototipo live. Le descrizioni delle tesi restan
 ### Risultato
 
 La beta 1.1.5 è pronta per il deploy finale. La fonte bachelor resta aperta; la master usa abstract, strumenti e riferimenti verificati dal PDF e dal sito INFN-LNL.
+
+## Sessione 2026-12-24 14:30
+
+**Direttiva PM:** esegui in -orch il prompt 01 - NewCVStructure prompt_261222.md (Quest 1: nuova timeline grafica)
+
+- modifica1: sintesi: creato prototipo timeline metro/Tron in 02 - output\timeline-test (non pubblicato). extended: index.html autonomo (CSS+JS+SVG); lane 0 main a destra, lane 1 e 2 branch a sinistra; fermate come milestone, diagonali 45° per branch, segmento COVID, tema chiaro/scuro, mobile. Verifica: screenshot Edge headless desktop/mobile. Orchestrazione eseguita direttamente (task piccolo, un solo file): nessun sub-agente lanciato.
+
+
+## Sessione 2026-12-24 14:45
+
+**Direttiva PM:** esegui prompt 261222 (Quest 2)
+
+- modifica2: sintesi: salvato test1, creato test2 (senza glow, merge rider alla tesi, kickboxing continua). extended: 	imeline-test\index.html spostato in 	est1\; 	est2\index.html con stroke 5px, filtro glow rimosso, branch con mergeRow:'thesis' e 	oTop:true; verifica screenshot Edge.
+
+## Sessione 2026-12-24 (prompt_261224, Quest 2 e 3)
+
+**Direttiva PM:** risolvi i problemi della Quest 1, domande aperte in Quest 3; pubblica timeline test 2.
+
+- modifica1: sintesi: timeline test 2 integrata nel sito (non ancora pubblicata). extended: `index.html` blocco `#metro` + JS `drawMetro`; `styles.css` rimosse regole `.git-*`, aggiunte `.metro*` (--rail, --orange, --covid, mobile ≤760px); `content.json` nuove chiavi `timeline.<riga>.<ruolo>.*` con date da CV ott. 2024 (Daikin da Nov 2024, sport Gen—Giu 2022, L.E.A.S. Ott—Dic 2023), rimosse chiavi obsolete `profile.*`, `nav.personal`, `back.home.profile`; verifica Edge headless desktop/mobile, scuro/chiaro; file di test temporanei eliminati.
+- modifica2: sintesi: skill progetto e protezione dati. extended: `03 - skills\` (premium-frontend-ui, documentation-writer, web-design-reviewer da awesome-copilot 72b50b3); `.gitignore` ora esclude `00 - input/AlverdiMattia_CV.pdf` e `out_text*.txt`.
+- modifica3: sintesi: Quest 3 con 5 domande chiuse. extended: aggiunte in `04 - prompts\01 - NewCVStructure prompt_261224.md`; ESITO Quest 2 parziale. Residui: README radice, riordino CHANGE_LOG/SESSION_LOG, descrizioni bachelor/master dal CV, pagina tesi Test 1.
+
