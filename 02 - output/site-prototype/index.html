@@ -30,7 +30,7 @@
     <main id="main" class="panel-stack" tabindex="-1">
       <section class="hero section-shell panel is-active" id="home" data-panel-view="home" aria-labelledby="hero-title">
         <aside class="beta-banner" role="note" aria-label="Beta preview notice">
-          <span class="beta-label" data-content-key="beta.label">BETA 1.1.7</span>
+          <span class="beta-label" data-content-key="beta.label">BETA 1.1.8</span>
           <p data-content-key="beta.notice">This portfolio is a beta preview and is still being reviewed.</p>
         </aside>
         <div class="hero-copy">
@@ -574,8 +574,8 @@
         const first = rowEls[0].getBoundingClientRect();
         const rail = parseFloat(getComputedStyle(metro).getPropertyValue("--rail"));
         const railLeft = mobile ? first.left - box.left : first.left - box.left + (first.width - rail) / 2;
-        const step = mobile ? 28 : 44;
-        const x0 = mobile ? railLeft + 18 : railLeft + rail / 2 + step / 2;
+        const step = mobile ? 24 : 44;
+        const x0 = mobile ? railLeft + 2 * step + 14 : railLeft + rail / 2 + step / 2;
         const x = [x0, x0 - step, x0 - 2 * step];
         const y = {};
         rowEls.forEach((row) => {
@@ -586,9 +586,19 @@
         const g = svgNode("g", {}, metroSvg);
         const lastRow = rowEls[rowEls.length - 1].dataset.row;
         svgNode("path", { d: `M${x[0]} ${top} V${y[lastRow]}`, stroke: metroLanes[0], "stroke-width": 5 }, g);
-        // Stato di emergenza: 31 gen 2020 - 31 mar 2022, posizionato per data tra le righe
-        const covidTop = y.sports;
-        const covidBottom = (y.bthesis + y.rider) / 2;
+        // Scala temporale: ogni riga puntuale ha una data (anno decimale); la linea COVID si interpola su questa scala
+        const dateAnchors = [["now", 2024.85], ["thesis", 2024.4], ["leas", 2023.85], ["sports", 2022.25], ["bthesis", 2021.5], ["diploma", 2016]];
+        const yAtDate = (date) => {
+          for (let i = 0; i < dateAnchors.length - 1; i++) {
+            const [ra, da] = dateAnchors[i];
+            const [rb, db] = dateAnchors[i + 1];
+            if (date <= da && date >= db) return y[ra] + ((da - date) / (da - db)) * (y[rb] - y[ra]);
+          }
+          return y.diploma;
+        };
+        // Stato di emergenza in Italia: 31 gen 2020 - 31 mar 2022
+        const covidTop = yAtDate(2022.25);
+        const covidBottom = yAtDate(2020.08);
         svgNode("path", { d: `M${x[0]} ${covidTop} V${covidBottom}`, stroke: "var(--covid)", "stroke-width": 5 }, g);
         const mid = (covidTop + covidBottom) / 2;
         const label = svgNode("text", { x: x[0] + 16, y: mid, class: "metro-covid-label", transform: `rotate(-90 ${x[0] + 16} ${mid})`, "text-anchor": "middle" }, g);

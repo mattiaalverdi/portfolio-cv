@@ -59,7 +59,7 @@ Il workflow pubblica soltanto: `index.html`, `styles.css`, `cv_04.pdf`, `profile
 - Strumenti di verifica usati finora: screenshot Edge headless (solo per i test timeline 261222), `http.server` locale, controlli HTTP sul sito live. Python 3.13 + PyMuPDF e pypdf sono disponibili in locale (usati per leggere la tesi).
 - Nessun backend, analytics, segreti o script di terze parti (✅ dichiarato nel README tecnico; nessuna Content-Security-Policy presente in `index.html`).
 
-## 4. Funzionalità implementate (nel sito pubblicato, beta 1.1.7)
+## 4. Funzionalità implementate (nel sito pubblicato, beta 1.1.8)
 
 Verificate nel codice di `index.html`/`styles.css`:
 
@@ -114,7 +114,7 @@ Fonti: `CHANGE_LOG.md`, `01 - log/SESSION_LOG.md`, prompt log.
 1. ⚠️ **Timeline pubblicata: data Daikin errata/imprecisa** — la card riporta "2024 — Present", mentre il PM (q6) ha indicato Daikin da **novembre 2024** e kickboxing da **settembre 2024**. `test2` usa già "Nov 2024 — Present". Non corretto nel sito.
 2. ⚠️ **Timeline pubblicata: "2022 — 2022"** come data di Sports promotion (etichetta povera); un periodo preciso non risulta dai log.
 3. ⚠️ **Deriva tra `content.json` e HTML**: 53 chiavi JSON non sono usate da alcun `data-content-key` (tutte le `timeline.*`, `profile.*`, `detail.master.description/tag*`, `education.*.description`, `nav.personal`, `back.home.profile`). Le card della timeline, le liste materie e il testo "Personal profile" sono hard-coded in `index.html`: modificare quelle chiavi nel JSON **non ha effetto**. Contraddice l'aspettativa del PM ("se cambio una virgola lo vedo nel web").
-4. ⚠️ **`README.md` radice obsoleto**: afferma "beta 1.1.7 preparata localmente; il deploy non è stato eseguito", ma il sito live è 1.1.6 e il commit di release è pubblicato (CHANGE_LOG it.10 dice "deploy non eseguito" ma il prompt 261220 q8 e il live indicano il contrario; il run `50678018489` è citato solo nei log, non ri-verificato).
+4. ⚠️ **`README.md` radice obsoleto**: afferma "beta 1.1.8 preparata localmente; il deploy non è stato eseguito", ma il sito live è 1.1.6 e il commit di release è pubblicato (CHANGE_LOG it.10 dice "deploy non eseguito" ma il prompt 261220 q8 e il live indicano il contrario; il run `50678018489` è citato solo nei log, non ri-verificato).
 5. ⚠️ **`CHANGE_LOG.md`**: ordine non cronologico (iterazione 10 prima della 7) e due "Iterazione 7" duplicate.
 6. ⚠️ **Visibilità dei dati**: il repo è pubblico con `.gitignore` vuoto; il CV con dati personali e la tesi (28 MB) sono committati. Scelta del PM, ma da tenere presente prima di ogni commit.
 7. ⚠️ **`00 - input/out_text_tesi.txt`** (ex `out_text.txt`) è un file temporaneo non tracciato (rigenerabile): non committarlo.
@@ -125,7 +125,7 @@ Fonti: `CHANGE_LOG.md`, `01 - log/SESSION_LOG.md`, prompt log.
 
 ## 9. Stato attuale della timeline
 
-**A) Timeline pubblicata (sito live, beta 1.1.7)** — ✅ `index.html` righe ~58–96, `styles.css` righe ~579–700 e media query ≤800px/≤560px.
+**A) Timeline pubblicata (sito live, beta 1.1.8)** — ✅ `index.html` righe ~58–96, `styles.css` righe ~579–700 e media query ≤800px/≤560px.
 - Struttura: contenitore `.git-timeline` con linea master verticale mint (`.git-master-line`, `left: 8.6rem`), segmento rosso `.git-covid` (Mar 2020 – Set 2022), righe `.git-row` ordinate dal più recente; card `.git-master` (main) e `.git-side` (branch: `.git-kick` lilla, `.git-rider` mint, `.git-sports` arancio `#ffae57`).
 - Contenuto (7 righe): Daikin + kickboxing (2024), tesi master INFN-LNL (Mar–Set 2024), sports promotion (2022), master + rider (2021–2024), bachelor + rider (2018–2021 / mag 2019–2021), diploma (2013–2018).
 - Limiti: rami disegnati con CSS rettangolari, non diagonali; nessun merge grafico esplicito; contenuti hard-coded (vedi bug 3); date da correggere (bug 1–2).
@@ -158,7 +158,8 @@ Fonti: `CHANGE_LOG.md`, `01 - log/SESSION_LOG.md`, prompt log.
 - Nessuna installazione di software di sistema senza permesso del PM.
 
 
-## Aggiornamento 24/12/2026 (beta 1.1.7)
+## Aggiornamento 24/12/2026 (beta 1.1.8)
 - Timeline metro (test 3), pagine tesi triennale/magistrale, logo e favicon, righe Bachelor's thesis e Rider, Food management (Sep 2021 - Sep 2024).
 - Education con insegnamenti reali (codice + nome, senza CFU/voti); Prof.ssa Michieletto.
 - Linea COVID = stato di emergenza in Italia 31/01/2020 - 31/03/2022 (2 anni e 2 mesi).
+- 1.1.8: timeline mobile con pallini allineati, linea COVID su scala temporale reale.

@@ -1,5 +1,13 @@
 # CHANGE LOG — NewCVStructure
 
+## Iterazione 20 — 2026-12-25
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| CREA | `02 - output/timeline-test/test4` | Test 4 timeline mobile (copia del sito). |
+| MOD | `index.html` (drawMetro) | Mobile: x pallini/linee (passo 24, x0 = rail+62); COVID su scala temporale interpolata per date. |
+| MOD | `styles.css` | Rail mobile 100 px; abstract tesi allineato a sinistra sotto 640 px. |
+
 ## Iterazione 19 — 2026-12-24
 
 | Azione | File / Percorso | Note |

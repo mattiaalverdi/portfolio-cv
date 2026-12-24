@@ -673,7 +673,7 @@ body[data-theme="light"] .metro {
 }
 
 @media (max-width: 760px) {
-  .metro { --rail: 110px; }
+  .metro { --rail: 100px; }
 
   .metro-row {
     grid-template-columns: var(--rail) minmax(0, 1fr);
@@ -1338,6 +1338,7 @@ body[data-theme="light"] .metro {
 .thesis-page details { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 0.2rem 1.1rem; margin: 1.2rem 0; }
 .thesis-page summary { cursor: pointer; font-weight: 700; padding: 0.7rem 0; color: var(--mint); letter-spacing: 0.04em; }
 .thesis-page details p { text-align: justify; hyphens: auto; }
+@media (max-width: 640px) { .thesis-page details p { text-align: left; } }
 .thesis-page nav.toc { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 1.2rem 0; }
 .thesis-page nav.toc a { border: 1px solid var(--line); border-radius: 999px; padding: 0.2rem 0.8rem; font-size: 0.8rem; color: var(--muted); text-decoration: none; }
 .thesis-page nav.toc a:hover { color: var(--mint); border-color: var(--mint); }

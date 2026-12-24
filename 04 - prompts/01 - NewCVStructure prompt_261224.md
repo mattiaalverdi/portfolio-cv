@@ -268,3 +268,19 @@ cerca di rispettare l'ordine cronologico corretto nella timeline, sia destra che
    Risposta:a
 
 **ESITO:** completato e pubblicato come BETA 1.1.7. Education: insegnamenti reali di triennale e magistrale (codice + nome, senza CFU né voti) da tue schermate, per anno di corso. Tesi bachelor: `Prof.ssa Michieletto`. Controllo mobile a 400 px: timeline, Education e pannello tesi leggibili; corretto il testo giustificato con spazi larghi nell'abstract. Limite: sul mobile i pallini del ramo viola sono tagliati al bordo sinistro (comportamento del layout esistente, non toccato). README e PROJECT_CONTEXT aggiornati.
+
+
+### q11
+si da smartphone la visualizzazione della timeline, dei pannelli tesi e Education deve essere corretta.
+![1798152955626](image/01-NewCVStructureprompt_261224/1798152955626.png)
+mi va anche bene che sia tutto a destra e la linea a sinistra.
+tuttavia fai i riporti ai pallini giusti, quello viola punta nel nulla non sulla linea, quelli arancioni nemmeno si vedono.
+fai un test smartphone per verificare che i pallini siano correttamente allineati alla linea.
+quindi prendi i parametri di visualizzazione nello screen e fai il test 4 su timeline per smarphone prima di pubblicare.
+
+occhio che da pc mi sembra che la linea covid parata prima del 2019... ma è possibile che non riesci a parametrizzare una linea con le date giuste?
+le linee parallele alla linea principale hanno la stessa dimensione temporale non diversa.
+quindi se il covid parte nel 2020 la linea rossa non può partire prima del 2019!
+
+
+**ESITO:** test 4 pronto in `02 - output\timeline-test\test4` (NON pubblicato, in attesa di approvazione). Mobile: linee e pallini ora allineati (rail 100 px, passo 24 px, x minimo dei pallini 14 px: viola e arancioni visibili e sulla linea). Linea COVID ora calcolata su scala temporale reale (interpolazione tra le righe con data: 31/01/2020 - 31/03/2022): finisce sulla riga Sports (2022) e inizia dopo l'inizio del Rider (mag 2019), non prima. Verificati a 400 px: timeline, Education, pannello tesi magistrale (abstract allineato a sinistra su mobile). Limite: il ramo viola Rider/Food management copre un periodo diverso dalle righe, quindi la scala temporale e' per ancore, non lineare.
