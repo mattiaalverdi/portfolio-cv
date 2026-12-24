@@ -233,32 +233,38 @@ cerca di rispettare l'ordine cronologico corretto nella timeline, sia destra che
    - B) Pubblica così con la nota "piano ufficiale del corso"
    - C) Pubblica solo i nomi di insegnamenti di cui sono certo (anni 1 e 2 triennale)
    - D) Non pubblicare gli insegnamenti
-   Risposta:
+   Risposta: 
+   triennale:
+   ![1798152328169](image/01-NewCVStructureprompt_261224/1798152328169.png)
+   magistrale: 
+   ![1798152411107](image/01-NewCVStructureprompt_261224/1798152411107.png)
 
 2. **Voti e CFU** — vuoi mostrarli accanto agli insegnamenti?
    - A) ★ No, solo i nomi
    - B) Solo CFU
    - C) CFU e voti
    - D) Solo i 5 insegnamenti più rilevanti con una riga di descrizione
-   Risposta:
+   Risposta:solo i nomi e i codici delle materie
 
 3. **Tesi bachelor — nome del relatore** — il testo cita "Prof. Oboe e Prof. Michieletto" senza ruolo.
    - A) ★ Lascia così
    - B) Indico i ruoli (relatrice / correlatore) che mi scrivi qui
    - C) Cita solo la Prof. Michieletto
    - D) Togli i nomi
-   Risposta:
+   Risposta:a (Prof.ssa Michieletto)
 
 4. **Controllo mobile** — non ho ancora verificato timeline, pannelli tesi e Education su schermo stretto.
    - A) ★ Fai tu un controllo a 420 px e correggi
    - B) Lo verifico io da telefono e ti scrivo i problemi
    - C) Solo la timeline
    - D) Rimanda
-   Risposta:
+   Risposta:a
 
 5. **PROJECT_CONTEXT.md e README** — non riportano le modifiche dal 24/12.
    - A) ★ Aggiornali ora
    - B) Aggiornali alla fine della prossima iterazione
    - C) Solo PROJECT_CONTEXT.md
    - D) Lascia come sono
-   Risposta:
+   Risposta:a
+
+**ESITO:** completato e pubblicato come BETA 1.1.7. Education: insegnamenti reali di triennale e magistrale (codice + nome, senza CFU né voti) da tue schermate, per anno di corso. Tesi bachelor: `Prof.ssa Michieletto`. Controllo mobile a 400 px: timeline, Education e pannello tesi leggibili; corretto il testo giustificato con spazi larghi nell'abstract. Limite: sul mobile i pallini del ramo viola sono tagliati al bordo sinistro (comportamento del layout esistente, non toccato). README e PROJECT_CONTEXT aggiornati.

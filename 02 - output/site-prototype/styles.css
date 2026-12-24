@@ -1376,3 +1376,10 @@ body[data-theme="light"] .metro {
 .detail-content.thesis-page h2 > span { margin-bottom: 0.2rem; }
 /* Toolkit: introduzione a tutta larghezza */
 .skills-section .section-intro { max-width: none; width: 100%; font-size: 1.04rem; }
+
+/* Education: insegnamenti con codice, una colonna */
+.course-year{margin:1rem 0 .2rem;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mint)}
+.education-card .subject-list{grid-template-columns:1fr;gap:.4rem}
+.education-card .subject-list .code{display:block;font-size:.68rem;letter-spacing:.04em;color:var(--lilac);opacity:.85}
+
+.thesis-page p { text-align: left; hyphens: auto; }

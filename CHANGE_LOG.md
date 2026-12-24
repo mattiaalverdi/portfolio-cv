@@ -1,5 +1,13 @@
 # CHANGE LOG — NewCVStructure
 
+## Iterazione 19 — 2026-12-24
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| MOD | `02 - output/site-prototype/index.html` | Education con insegnamenti reali (codice + nome) per anno; Prof.ssa Michieletto; BETA 1.1.7. |
+| MOD | `index.html` (timeline) | Linea COVID sulle date dello stato di emergenza (31/01/2020 - 31/03/2022, 2 anni e 2 mesi); tooltip aggiornato. |
+| MOD | `styles.css`, `content.json`, `README.md` | Stile elenchi corsi, testo tesi allineato a sinistra, versione beta 1.1.7. |
+
 ## Iterazione 18 — 2026-12-24
 
 | Azione | File / Percorso | Note |
@@ -11,6 +19,7 @@
 | Azione | File / Percorso | Note |
 |--------|-----------------|------|
 | MOD | `02 - output/site-prototype/index.html`, `content.json` | Milestone Bachelor's thesis (Jun-Sep 2021); Rider May 2019-Sep 2021; Food management Sep 2021-Sep 2024; ringraziamenti agli amici rimossi. |
+| MOD | `index.html` (timeline) | Linea COVID sulle date dello stato di emergenza (31/01/2020 - 31/03/2022, 2 anni e 2 mesi); tooltip aggiornato. |
 | MOD | `styles.css` | Introduzione Toolkit a tutta larghezza. |
 | CREA | `02 - output/education-test/test1` | Test insegnamenti triennale/magistrale (non pubblicato). |
 

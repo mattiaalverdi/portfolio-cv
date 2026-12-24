@@ -301,3 +301,5 @@ La beta 1.1.5 è pronta per il deploy finale. La fonte bachelor resta aperta; la
 - modifica8: sintesi: timeline con tesi triennale, Rider e Food management aggiornati, Toolkit allargato; education in test. extended: nuova riga metro `bthesis` tra laurea magistrale e triennale; date lavoro parallelo in index e content.json; rimosso il ringraziamento ad amici/compagni in site e bachelor-test; `.skills-section .section-intro` senza max-width; test education con `<base>` verso site-prototype e piani ufficiali UniPD/DTG (anni correnti, da verificare con libretto).
 
 - modifica9: sintesi: timeline in ordine cronologico, Rider dopo la triennale. extended: nuova riga `rider` prima di `bachelor`; metroBranches usa from `rider`; `mid` dell'etichetta COVID calcolato tra `master` e `bthesis`; verificato con screenshot Edge scuro desktop.
+
+- modifica10: sintesi: Education con esami reali, beta 1.1.7 pubblicata. extended: elenchi da screenshot carriera UniPD (IN… codici, anno di corso, senza CFU/voti; 'Other' per prova finale e inglese); beta.label in index e content.json; verifica mobile con iframe 400 px; abstract con text-align left.
