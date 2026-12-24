@@ -1,5 +1,13 @@
 # CHANGE LOG — NewCVStructure
 
+## Iterazione 17 — 2026-12-24
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| MOD | `02 - output/site-prototype/index.html`, `content.json` | Milestone Bachelor's thesis (Jun-Sep 2021); Rider May 2019-Sep 2021; Food management Sep 2021-Sep 2024; ringraziamenti agli amici rimossi. |
+| MOD | `styles.css` | Introduzione Toolkit a tutta larghezza. |
+| CREA | `02 - output/education-test/test1` | Test insegnamenti triennale/magistrale (non pubblicato). |
+
 ## Iterazione 16 — 2026-12-24
 
 | Azione | File / Percorso | Note |

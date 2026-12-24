@@ -1374,3 +1374,5 @@ body[data-theme="light"] .metro {
 .detail-content.thesis-page h2 { margin: 3rem 0 0.6rem; padding-top: 1rem; border-top: 1px solid var(--line); font-size: 1.5rem; line-height: 1.2; }
 .detail-content.thesis-page h2#detail-1-title, .detail-content.thesis-page h2#detail-2-title { margin: 0 0 0.8rem; padding-top: 0; border-top: 0; font-size: clamp(1.8rem, 3.8vw, 2.7rem); line-height: 1.12; }
 .detail-content.thesis-page h2 > span { margin-bottom: 0.2rem; }
+/* Toolkit: introduzione a tutta larghezza */
+.skills-section .section-intro { max-width: none; width: 100%; font-size: 1.04rem; }

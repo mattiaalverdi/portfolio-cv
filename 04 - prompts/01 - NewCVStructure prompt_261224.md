@@ -192,3 +192,24 @@ teniamo il logo sotto però togli la metà in viola a destra.
 integra i test approvati + logo e pubblica la nuova versione
 
 **ESITO:** completato e pubblicato. Immagini Fig. 2.10 e 2.13 ruotate di 90° a destra (verificato a schermo). Pagine bachelor e master (approvate) integrate nel sito come pannelli `detail-1` e `detail-2` (testo, figure e abstract a tendina, link alla tesi integrale), con immagini in `site-prototype\img\` (aggiunta al workflow Pages). Logo: variante C senza la metà viola di destra (M sinistra in lilla, A in menta, pallino giallo) nella testata e come favicon SVG. Generatore: `02 - output\build_theses.py`.
+
+### q8
+nella timeline
+![1798142819443](image/01-NewCVStructureprompt_261224/1798142819443.png)
+manca la milestone della bachelor thesis. inseriscila con inizio giugno 2021 e fine settembre 2021.
+
+poi rider da maggio 19 a settembre 2021.
+food managment da settembre 2021 a settembre 2024.
+
+in bachelor thesis elimina i rigranziamenti agli amici.
+la prof michieletto è donna.
+
+in education cerca online nel sito di unipd e dtg i corsi che ho frequentato nella triennale e magistrale, aggiugili nella sezione education del CV. (fai un test prima di pubblicare)
+
+![1798143347789](image/01-NewCVStructureprompt_261224/1798143347789.png)
+in questa sezione sistema e allarga il testo in modo da coprire l'intera larghezza disponibile.
+
+
+
+
+**ESITO:** completato (education in test). Pubblicati: milestone Bachelor's thesis (giu — set 2021) in timeline; Rider mag 2019 — set 2021; Food management set 2021 — set 2024; rimossi i ringraziamenti agli amici nella tesi bachelor; testo Toolkit a tutta larghezza. In TEST (non pubblicato): elenco insegnamenti triennale e magistrale in  2 - output\education-test\test1\index.html. Limite: gli elenchi vengono dai piani ufficiali UniPD/DTG degli anni correnti (orientamentodtg.gest.unipd.it, pianodistudi.it), non dalle coorti 2018 e 2021: vanno verificati con il libretto. Michieletto: nel testo compare solo come `Prof.`, nessun pronome da correggere.
