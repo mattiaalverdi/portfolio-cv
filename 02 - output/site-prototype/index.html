@@ -401,8 +401,8 @@
       const metroLanes = ["var(--mint)", "var(--lilac)", "var(--orange)"];
       const metroBranches = [
         { lane: 1, from: "now", toTop: true },
-        { lane: 2, from: "leas", to: "leas", merge: true },
-        { lane: 2, from: "sports", to: "sports", merge: true },
+        { lane: 2, from: "leas", to: "leas", merge: true, slope: 0.5 },
+        { lane: 2, from: "sports", to: "sports", merge: true, slope: 0.5 },
         { lane: 1, from: "bachelor", to: "master", mergeRow: "thesis" }
       ];
       const metroCovid = { from: "sports", to: "bachelor" };
@@ -444,16 +444,17 @@
         metroBranches.forEach((branch) => {
           const bx = x[branch.lane];
           const dx = Math.abs(x[0] - bx);
+          const dy = dx * (branch.slope || 1);
           const yb = y[branch.from];
-          let d = `M${x[0]} ${yb + dx} L${bx} ${yb}`;
+          let d = `M${x[0]} ${yb + dy} L${bx} ${yb}`;
           if (branch.toTop) {
             d += ` V${top + 4}`;
             svgNode("circle", { cx: bx, cy: top + 4, r: 4, fill: metroLanes[branch.lane] }, g);
           } else if (branch.mergeRow) {
-            d += ` V${y[branch.mergeRow] + dx} L${x[0]} ${y[branch.mergeRow]}`;
+            d += ` V${y[branch.mergeRow] + dy} L${x[0]} ${y[branch.mergeRow]}`;
           } else {
             d += ` V${y[branch.to]}`;
-            if (branch.merge) d += ` L${x[0]} ${y[branch.to] - dx}`;
+            if (branch.merge) d += ` L${x[0]} ${y[branch.to] - dy}`;
           }
           svgNode("path", { d, stroke: metroLanes[branch.lane], "stroke-width": 5 }, g);
         });

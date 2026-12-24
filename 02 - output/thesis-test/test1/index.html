@@ -27,6 +27,8 @@ p{margin:.6rem 0}
 details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;margin:1.2rem 0}
 summary{cursor:pointer;font-weight:700;padding:.7rem 0;color:var(--mint);letter-spacing:.04em}
 details p{color:var(--ink);text-align:justify;hyphens:auto}
+a.full{display:inline-block;border:1px solid var(--mint);color:var(--mint);border-radius:999px;padding:.35rem 1rem;font-weight:700;text-decoration:none}
+a.full:hover{background:var(--mint);color:var(--base)}
 nav.toc{display:flex;flex-wrap:wrap;gap:.4rem;margin:1.2rem 0}
 nav.toc a{border:1px solid var(--line);border-radius:999px;padding:.2rem .8rem;font-size:.8rem;color:var(--muted);text-decoration:none}
 nav.toc a:hover{color:var(--mint);border-color:var(--mint)}
@@ -66,6 +68,8 @@ th,td{border-bottom:1px solid var(--line);padding:.45rem .5rem;text-align:left;v
 <p>The aim of this master’s thesis is to design and realise a control system for a test station for TWPA amplifiers developed on a Programmable Logic Controller (PLC). The first phase consists of the study of the theoretical background necessary to understand the operation of the process and the instruments used, such as measurement controllers or vacuum pumps. The exchange signals with these instruments were divided into serial communication via RS-232 protocol, automation signals, or digital signals from internal relays of the instrument, of safety. From the Input/Output list, the necessary components were chosen and started the electrical design of the automation panel. The mechanical design was carried out in parallel to define the layout of the components.</p>
 <p>We proceeded with the development of Machine Protection System (MPS) software for the protection and automatic control of the test station. The graphic interface was programmed on a Human Machine Interface (HMI) through which it is possible to monitor operating parameters and save them in logs together with alarms relating to safety conditions. The implemented functionalities were successfully tested and validated. The design of the system took into account possible future expansions by ensuring an adequate number of spare signals and rack space. On the software side, a logging system was implemented for monitoring of operations and working conditions. The design, development and installation of the new control system for the TWPA amplifier characterisation station made it possible to carry out experimental campaigns more quickly and safely, as well as allow monitoring of parameters and intervention in the event of anomalies.</p>
 </details>
+
+<p><a class="full" href="https://thesis.unipd.it/handle/20.500.12608/69315" target="_blank" rel="noopener">Read the full master’s thesis (University of Padua thesis archive) →</a></p>
 
 <nav class="toc" aria-label="Sections"><a href="#s1">1 Context</a><a href="#s2">2 Apparatus</a><a href="#s3">3 Hardware</a><a href="#s4">4 Software</a><a href="#s5">5 HMI &amp; supervision</a><a href="#s6">6 Results &amp; limits</a></nav>
 

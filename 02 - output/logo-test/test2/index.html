@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logo proposals, series 2 — signal M with hidden A</title>
+<style>
+:root{--ink:#f3f5ff;--muted:#a7aec4;--base:#0b1020;--panel:#11182a;--line:rgba(191,204,238,.16);--mint:#89f0d0;--lilac:#a69aff;--yellow:#ffd24a;font-family:"Segoe UI",Arial,sans-serif}
+body[data-theme="light"]{--ink:#0b1020;--muted:#46516b;--base:#edf3f1;--panel:#f8fbfa;--line:rgba(43,67,82,.18);--mint:#087f68;--lilac:#6358be;--yellow:#d99a00}
+body{margin:0;background:var(--base);color:var(--ink)}
+header{display:flex;justify-content:space-between;align-items:center;padding:.8rem 1.5rem;border-bottom:1px solid var(--line)}
+header span{color:#ffae57;font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+button{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:999px;width:2.4rem;height:2.4rem;cursor:pointer}
+main{max-width:1000px;margin:0 auto;padding:2rem 1.25rem}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1rem;text-align:center}
+.card h2{font-size:.8rem;letter-spacing:.1em;color:var(--mint);margin:.2rem 0 .8rem}
+.big{height:150px;display:grid;place-items:center}
+.big svg{width:130px;height:130px}
+.row{display:flex;align-items:center;justify-content:center;gap:1.2rem;border-top:1px solid var(--line);padding-top:.8rem;margin-top:.8rem}
+.nav{display:flex;align-items:center;gap:.5rem;font-weight:800;letter-spacing:.08em}
+.nav svg{width:32px;height:32px}
+.fav svg{width:16px;height:16px}
+p.d{color:var(--muted);font-size:.82rem;margin:.6rem 0 0}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body data-theme="dark">
+<header><b>Logo proposals · series 2</b><span>Test loghi 2 · not published</span><button id="t" aria-label="Toggle theme">☀</button></header>
+<main>
+<p style="color:var(--muted)">Starting from proposal 4 (signal wave). The central peak of the M and its two inner legs form an <b>A without crossbar</b>; the yellow dot is the crossbar. Variants change dot size/position, how much the A is highlighted and the frame.</p>
+<div class="grid" id="g"></div>
+</main>
+<script>
+// M: (16,70) (16,34) (34,62) (50,30) (66,62) (84,34) ; A interna = apice (50,30) con gambe verso (34,62) e (66,62)
+const S='fill="none" stroke-linecap="round" stroke-linejoin="round"';
+const M='<path d="M16 72V34L34 62L50 30L66 62L84 34V72" stroke="var(--mint)" stroke-width="7"/>';
+const frame='<rect x="6" y="6" width="88" height="88" rx="18" stroke="var(--line)" stroke-width="3"/>';
+const dot=(y,r)=>`<circle cx="50" cy="${y}" r="${r}" fill="var(--yellow)" stroke="none"/>`;
+const V=[
+ ["A · Dot as crossbar","Dot at the height of the A crossbar (y 50), frame and base line as in proposal 4.",
+  `${frame}${M}<path d="M16 82H84" stroke="var(--lilac)" stroke-width="4"/>${dot(50,5)}`],
+ ["B · Clean","No frame, no base line: only the signal M and the dot.",
+  `${M}${dot(50,5)}`],
+ ["C · A highlighted","Outer strokes lilac, inner A legs mint: the A is contained in the M and the dot closes it.",
+  `<path d="M16 72V34L34 62" stroke="var(--lilac)" stroke-width="7"/><path d="M84 72V34L66 62" stroke="var(--lilac)" stroke-width="7"/><path d="M34 62L50 30L66 62" stroke="var(--mint)" stroke-width="7"/>${dot(50,5)}`],
+ ["D · Higher crossbar","Dot nearer the apex (y 44), like a classic A crossbar placed high; slightly larger.",
+  `${frame}${M}${dot(44,5.5)}`],
+ ["E · Ghost crossbar","Dot plus a faint dashed bar showing the missing crossbar of the A.",
+  `${frame}${M}<path d="M41 50H59" stroke="var(--yellow)" stroke-width="2" stroke-dasharray="2 4" opacity=".7"/>${dot(50,4.5)}`],
+ ["F · Solid tile","Filled gradient tile, M in the base colour so the logo reads on any background; white dot (yellow would vanish on the mint-lilac gradient).",
+  `<defs><linearGradient id="gt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--mint)"/><stop offset="1" stop-color="var(--lilac)"/></linearGradient></defs><rect x="4" y="4" width="92" height="92" rx="20" fill="url(#gt)" stroke="none"/><path d="M16 72V34L34 62L50 30L66 62L84 34V72" stroke="#0b1020" stroke-width="7"/>${`<circle cx="50" cy="50" r="5" fill="#fff" stroke="none"/>`}`]
+];
+const g=document.getElementById("g");
+V.forEach(([n,d,body])=>{
+  const svg=`<svg viewBox="0 0 100 100" ${S}>${body}</svg>`;
+  const c=document.createElement("div");c.className="card";
+  c.innerHTML=`<h2>${n}</h2><div class="big">${svg}</div><div class="row"><span class="nav">${svg}<span>M.A.</span></span><span class="fav">${svg}</span></div><p class="d">${d}</p>`;
+  g.appendChild(c);
+});
+const b=document.body,t=document.getElementById("t");
+t.onclick=()=>{const l=b.dataset.theme!=="light";b.dataset.theme=l?"light":"dark";t.textContent=l?"☾":"☀"};
+</script>
+</body>
+</html>

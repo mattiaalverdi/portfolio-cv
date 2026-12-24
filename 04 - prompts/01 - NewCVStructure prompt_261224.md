@@ -160,3 +160,20 @@ poi sotto riporta il contenuto principale della tesi, suddiviso in sezioni come 
 l'obiettivo è avere una pagina test della master thesis che sia chiara, accademica e completa, simile a quella della bachelor thesis ma con maggiore attenzione alla struttura e ai contenuti originali. non deve annoiare il lettore deve tenerlo attacato alla lettura fino alla fine. 
 
 **ESITO:** completato (nulla pubblicato). Timeline test 3: `02 - output\timeline-test\test3\` — i rami arancioni (L.E.A.S. e sports) hanno pendenza dimezzata (`slope: 0.5`), quindi le basi dei triangoli sulla linea principale sono nettamente separate (verificato con screenshot Edge, tema scuro desktop; da approvare prima di portarla nel sito). Master thesis Test 1: `02 - output\thesis-test\test1\index.html` con abstract completo a tendina, 6 sezioni sul modello della tesi e 13 figure estratte dal PDF (`extract.py` le rigenera). Assunzione: non esiste una presentazione master, la pagina è costruita dalla tesi; le tabelle del PDF non sono state estratte (riassunte in HTML). Aggiunto anche `02 - output\logo-test\index.html` con 6 proposte di logo (richiesta fuori quest).
+
+
+### q6
+che fine ha fatto il test della bachelor thesis?
+
+il test della master approvvato e aggiungerei il link alla master thesis integrale on line 
+https://thesis.unipd.it/handle/20.500.12608/69315
+
+come logo mi piace quello del segnale
+![1798138996769](image/01-NewCVStructureprompt_261224/1798138996769.png)
+fai un altra serie di test con il segnale, mi piacerebbe che il pallino giallo fosse posizionato come la stanga centrale della A che viene creata dal segnale a forma di M quindi del tipo che la A è contenuta nella M ed è visibile solo con il puntino
+
+
+
+
+
+**ESITO:** completato. Bachelor Test 1: non è sparito, è in `02 - output\bachelor-test\test1\index.html` (approvato, non pubblicato nel sito). Master Test 1 approvato, aggiunto il link alla tesi integrale (thesis.unipd.it) nella pagina test. Timeline test 3 approvato e pubblicato (`site-prototype\index.html`, push `master:main`). Logo: serie 2 sul "segnale" in `02 - output\logo-test\test2\index.html` (6 varianti A–F, pallino giallo come traversa della A contenuta nella M); in attesa di scelta.

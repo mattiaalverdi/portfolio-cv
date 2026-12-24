@@ -1,5 +1,13 @@
 # CHANGE LOG — NewCVStructure
 
+## Iterazione 15 — 2026-12-24
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| MOD | `02 - output/site-prototype/index.html` | Timeline test 3 pubblicata (rami arancioni con pendenza 0.5). |
+| MOD | `02 - output/thesis-test/test1/index.html` | Link alla tesi integrale (thesis.unipd.it). |
+| CREA | `02 - output/logo-test/test2/` | Serie 2 di loghi: M a segnale con A nascosta e pallino giallo. |
+
 ## Iterazione 14 — 2026-12-24
 
 | Azione | File / Percorso | Note |
