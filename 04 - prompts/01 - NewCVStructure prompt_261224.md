@@ -177,3 +177,18 @@ fai un altra serie di test con il segnale, mi piacerebbe che il pallino giallo f
 
 
 **ESITO:** completato. Bachelor Test 1: non è sparito, è in `02 - output\bachelor-test\test1\index.html` (approvato, non pubblicato nel sito). Master Test 1 approvato, aggiunto il link alla tesi integrale (thesis.unipd.it) nella pagina test. Timeline test 3 approvato e pubblicato (`site-prototype\index.html`, push `master:main`). Logo: serie 2 sul "segnale" in `02 - output\logo-test\test2\index.html` (6 varianti A–F, pallino giallo come traversa della A contenuta nella M); in attesa di scelta.
+
+### q7
+![1798142131851](image/01-NewCVStructureprompt_261224/1798142131851.png)
+ruota di 90 gradi a destra l'immagine.
+![1798142164473](image/01-NewCVStructureprompt_261224/1798142164473.png)
+pure questa
+
+poi il progetto master tesi è approvato
+
+teniamo il logo sotto però togli la metà in viola a destra.
+![1798142336294](image/01-NewCVStructureprompt_261224/1798142336294.png)
+
+integra i test approvati + logo e pubblica la nuova versione
+
+**ESITO:** completato e pubblicato. Immagini Fig. 2.10 e 2.13 ruotate di 90° a destra (verificato a schermo). Pagine bachelor e master (approvate) integrate nel sito come pannelli `detail-1` e `detail-2` (testo, figure e abstract a tendina, link alla tesi integrale), con immagini in `site-prototype\img\` (aggiunta al workflow Pages). Logo: variante C senza la metà viola di destra (M sinistra in lilla, A in menta, pallino giallo) nella testata e come favicon SVG. Generatore: `02 - output\build_theses.py`.

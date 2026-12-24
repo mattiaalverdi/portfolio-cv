@@ -10,6 +10,7 @@ on:
       - "02 - output/site-prototype/cv_04.pdf"
       - "02 - output/site-prototype/profile.png"
       - "02 - output/site-prototype/source/content/content.json"
+      - "02 - output/site-prototype/img/**"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 
@@ -42,6 +43,7 @@ jobs:
           cp "02 - output/site-prototype/styles.css" public/
           cp "02 - output/site-prototype/cv_04.pdf" public/
           cp "02 - output/site-prototype/profile.png" public/
+          cp -r "02 - output/site-prototype/img" public/img
           mkdir -p public/source/content
           cp "02 - output/site-prototype/source/content/content.json" public/source/content/
       - name: Upload Pages artifact

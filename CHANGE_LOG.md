@@ -1,5 +1,15 @@
 # CHANGE LOG — NewCVStructure
 
+## Iterazione 16 — 2026-12-24
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| MOD | `02 - output/site-prototype/index.html`, `styles.css` | Pannelli tesi bachelor e master integrati (da test approvati), logo M-segnale in testata, favicon SVG, CSS `.thesis-page`. |
+| CREA | `02 - output/site-prototype/img/` | Figure delle due tesi (bachelor, thesis). |
+| MOD | `.github/workflows/pages.yml` | Pubblicazione della cartella `img`. |
+| MOD | `02 - output/thesis-test/test1/img` | Fig. 2.10 e 2.13 ruotate di 90° a destra. |
+| CREA | `02 - output/build_theses.py` | Genera i pannelli tesi dal HTML dei test. |
+
 ## Iterazione 15 — 2026-12-24
 
 | Azione | File / Percorso | Note |
