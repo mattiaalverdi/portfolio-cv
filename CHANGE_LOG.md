@@ -1,5 +1,11 @@
 # CHANGE LOG — NewCVStructure
 
+## Iterazione 18 — 2026-12-24
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| MOD | `02 - output/site-prototype/index.html` | Rider su riga propria sopra la triennale (ordine cronologico per inizio); ramo viola da `rider`; etichetta COVID-19 tra magistrale e tesi triennale. |
+
 ## Iterazione 17 — 2026-12-24
 
 | Azione | File / Percorso | Note |

@@ -86,9 +86,11 @@
             <div class="metro-row" data-row="bthesis">
               <article class="metro-card" data-lane="0"><p class="kind">Bachelor’s thesis · University of Padua</p><h3>Characterization of a drone thruster</h3><p class="d">Test bench for thrust measurement, built within the HEXA-DRONE student team.</p><time>Jun — Sep 2021</time></article>
             </div>
+            <div class="metro-row" data-row="rider">
+              <article class="metro-card" data-lane="1"><p class="kind" data-content-key="timeline.bachelor.rider.kind">Parallel work · Pizzeria del Corso</p><h3 data-content-key="timeline.bachelor.rider.title">Rider</h3><p class="d" data-content-key="timeline.bachelor.rider.text">First work experience, as a rider.</p><time data-content-key="timeline.bachelor.rider.date">May 2019 — Sep 2021</time></article>
+            </div>
             <div class="metro-row" data-row="bachelor">
               <article class="metro-card" data-lane="0"><p class="kind" data-content-key="timeline.bachelor.main.kind">Education · University of Padua</p><h3 data-content-key="timeline.bachelor.main.title">Bachelor’s degree in Mechatronics Engineering</h3><time data-content-key="timeline.bachelor.main.date">Sep 2018 — Sep 2021</time></article>
-              <article class="metro-card" data-lane="1"><p class="kind" data-content-key="timeline.bachelor.rider.kind">Parallel work · Pizzeria del Corso</p><h3 data-content-key="timeline.bachelor.rider.title">Rider</h3><p class="d" data-content-key="timeline.bachelor.rider.text">First work experience, as a rider.</p><time data-content-key="timeline.bachelor.rider.date">May 2019 — Sep 2021</time></article>
             </div>
             <div class="metro-row" data-row="diploma">
               <article class="metro-card" data-lane="0"><p class="kind" data-content-key="timeline.diploma.main.kind">Education</p><h3 data-content-key="timeline.diploma.main.title">Electronics and Electrotechnology</h3><p class="d" data-content-key="timeline.diploma.main.text">I.T.I.S. G. Marconi, Padua.</p><time data-content-key="timeline.diploma.main.date">Sep 2013 — Jun 2018</time></article>
@@ -553,7 +555,7 @@
         { lane: 1, from: "now", toTop: true },
         { lane: 2, from: "leas", to: "leas", merge: true, slope: 0.5 },
         { lane: 2, from: "sports", to: "sports", merge: true, slope: 0.5 },
-        { lane: 1, from: "bachelor", to: "master", mergeRow: "thesis" }
+        { lane: 1, from: "rider", to: "master", mergeRow: "thesis" }
       ];
       const metroCovid = { from: "sports", to: "bachelor" };
 
@@ -586,7 +588,7 @@
         const lastRow = rowEls[rowEls.length - 1].dataset.row;
         svgNode("path", { d: `M${x[0]} ${top} V${y[lastRow]}`, stroke: metroLanes[0], "stroke-width": 5 }, g);
         svgNode("path", { d: `M${x[0]} ${y[metroCovid.from]} V${y[metroCovid.to]}`, stroke: "var(--covid)", "stroke-width": 5 }, g);
-        const mid = (y[metroCovid.from] + y[metroCovid.to]) / 2;
+        const mid = (y.master + y.bthesis) / 2;
         const label = svgNode("text", { x: x[0] + 16, y: mid, class: "metro-covid-label", transform: `rotate(-90 ${x[0] + 16} ${mid})`, "text-anchor": "middle" }, g);
         label.textContent = "COVID-19";
         svgNode("title", {}, label).textContent = "COVID-19 · Mar 2020 — Sep 2022";

@@ -213,3 +213,52 @@ in questa sezione sistema e allarga il testo in modo da coprire l'intera larghez
 
 
 **ESITO:** completato (education in test). Pubblicati: milestone Bachelor's thesis (giu — set 2021) in timeline; Rider mag 2019 — set 2021; Food management set 2021 — set 2024; rimossi i ringraziamenti agli amici nella tesi bachelor; testo Toolkit a tutta larghezza. In TEST (non pubblicato): elenco insegnamenti triennale e magistrale in  2 - output\education-test\test1\index.html. Limite: gli elenchi vengono dai piani ufficiali UniPD/DTG degli anni correnti (orientamentodtg.gest.unipd.it, pianodistudi.it), non dalle coorti 2018 e 2021: vanno verificati con il libretto. Michieletto: nel testo compare solo come `Prof.`, nessun pronome da correggere.
+
+### q9
+![1798143862674](image/01-NewCVStructureprompt_261224/1798143862674.png)
+rider non può essere allineato a bahcelor, deve essere poco dopo.
+cerca di rispettare l'ordine cronologico corretto nella timeline, sia destra che a sinistra.
+
+
+
+**ESITO:** completato e pubblicato. Rider spostato su una riga propria (maggio 2019), sopra la laurea triennale (set 2018): ordine cronologico per data di inizio, dal più recente in alto, sia a destra sia a sinistra. Il ramo viola parte ora dalla riga Rider. L'etichetta COVID-19 spostata tra laurea magistrale e tesi triennale per non coprire il punto della tesi.
+
+---
+
+### q10
+**Punti aperti: servono le tue risposte (questionario chiuso, ★ = consigliata).** Scrivi la lettera sotto ogni punto.
+
+1. **Insegnamenti Education (test1, non pubblicato)** — gli elenchi vengono dai piani ufficiali attuali, non dalle tue coorti.
+   - A) ★ Ti passo l'elenco esami dal libretto/carriera UniPD e lo correggi tu
+   - B) Pubblica così con la nota "piano ufficiale del corso"
+   - C) Pubblica solo i nomi di insegnamenti di cui sono certo (anni 1 e 2 triennale)
+   - D) Non pubblicare gli insegnamenti
+   Risposta:
+
+2. **Voti e CFU** — vuoi mostrarli accanto agli insegnamenti?
+   - A) ★ No, solo i nomi
+   - B) Solo CFU
+   - C) CFU e voti
+   - D) Solo i 5 insegnamenti più rilevanti con una riga di descrizione
+   Risposta:
+
+3. **Tesi bachelor — nome del relatore** — il testo cita "Prof. Oboe e Prof. Michieletto" senza ruolo.
+   - A) ★ Lascia così
+   - B) Indico i ruoli (relatrice / correlatore) che mi scrivi qui
+   - C) Cita solo la Prof. Michieletto
+   - D) Togli i nomi
+   Risposta:
+
+4. **Controllo mobile** — non ho ancora verificato timeline, pannelli tesi e Education su schermo stretto.
+   - A) ★ Fai tu un controllo a 420 px e correggi
+   - B) Lo verifico io da telefono e ti scrivo i problemi
+   - C) Solo la timeline
+   - D) Rimanda
+   Risposta:
+
+5. **PROJECT_CONTEXT.md e README** — non riportano le modifiche dal 24/12.
+   - A) ★ Aggiornali ora
+   - B) Aggiornali alla fine della prossima iterazione
+   - C) Solo PROJECT_CONTEXT.md
+   - D) Lascia come sono
+   Risposta:
