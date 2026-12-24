@@ -1,5 +1,12 @@
 # CHANGE LOG — NewCVStructure
 
+## Iterazione 14 — 2026-12-24
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| CREA | `02 - output/timeline-test/test3/` | Timeline con rami L.E.A.S./sports a pendenza ridotta (basi dei triangoli separate); non pubblicata. |
+| CREA | `02 - output/thesis-test/test1/` + `extract.py` | Pagina test tesi master (abstract a tendina, 6 sezioni, 13 figure dal PDF); non pubblicata. |
+| CREA | `02 - output/logo-test/index.html` | 6 proposte di logo SVG; non pubblicate. |
 ## Iterazione 13 — 2026-12-24
 
 | Azione | File / Percorso | Note |

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logo proposals — M.A. portfolio</title>
+<style>
+:root{--ink:#f3f5ff;--muted:#a7aec4;--base:#0b1020;--panel:#11182a;--line:rgba(191,204,238,.16);--mint:#89f0d0;--lilac:#a69aff;--orange:#ffae57;font-family:"Segoe UI",Arial,sans-serif}
+body[data-theme="light"]{--ink:#0b1020;--muted:#46516b;--base:#edf3f1;--panel:#f8fbfa;--line:rgba(43,67,82,.18);--mint:#087f68;--lilac:#6358be;--orange:#c25f00}
+body{margin:0;background:var(--base);color:var(--ink)}
+header{display:flex;justify-content:space-between;align-items:center;padding:.8rem 1.5rem;border-bottom:1px solid var(--line)}
+header span{color:var(--orange);font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+button{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:999px;width:2.4rem;height:2.4rem;cursor:pointer}
+main{max-width:1000px;margin:0 auto;padding:2rem 1.25rem}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1rem;text-align:center}
+.card h2{font-size:.8rem;letter-spacing:.1em;color:var(--mint);margin:.2rem 0 .8rem}
+.big{height:150px;display:grid;place-items:center}
+.big svg{width:130px;height:130px}
+.row{display:flex;align-items:center;justify-content:center;gap:1.2rem;border-top:1px solid var(--line);padding-top:.8rem;margin-top:.8rem}
+.nav{display:flex;align-items:center;gap:.5rem;font-weight:800;letter-spacing:.08em}
+.nav svg{width:32px;height:32px}
+.fav svg{width:16px;height:16px}
+p.d{color:var(--muted);font-size:.82rem;margin:.6rem 0 0}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+text{font-family:"Segoe UI",Arial,sans-serif;font-weight:800}
+</style>
+</head>
+<body data-theme="dark">
+<header><b>Logo proposals</b><span>Test loghi · not published</span><button id="t" aria-label="Toggle theme">☀</button></header>
+<main>
+<p style="color:var(--muted)">Six proposals, all SVG (they scale and follow the dark/light theme through the site colours). Each card shows the large mark, the navbar size with wordmark and the favicon size (16 px).</p>
+<div class="grid" id="g"></div>
+</main>
+<template id="logos">
+<!-- 1 monogramma MA in cerchio -->
+<div class="card" data-n="1 · Monogram ring" data-d="Letters M and A inside a mint ring. Simple, reads well at small sizes.">
+<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="none" stroke="var(--mint)" stroke-width="6"/><text x="50" y="62" text-anchor="middle" font-size="36" fill="var(--ink)">MA</text></svg></div>
+<!-- 2 M e A come due monti / rotaie -->
+<div class="card" data-n="2 · Rails M-A" data-d="M drawn as a metro line with a station dot, echoing the timeline; the A shares its stroke.">
+<svg viewBox="0 0 100 100" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 78V24L34 56L56 24V78" stroke="var(--mint)"/><path d="M56 78L74 28L92 78" stroke="var(--lilac)"/><path d="M63 62H85" stroke="var(--lilac)"/><circle cx="34" cy="56" r="6" fill="var(--base)" stroke="var(--orange)" stroke-width="5"/></svg></div>
+<!-- 3 esagono (HEX) con MA -->
+<div class="card" data-n="3 · Hexagon" data-d="Hexagon as a nut/engineering cell, gradient from mint to lilac, initials in the centre.">
+<svg viewBox="0 0 100 100"><defs><linearGradient id="gh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--mint)"/><stop offset="1" stop-color="var(--lilac)"/></linearGradient></defs><path d="M50 6L88 28V72L50 94L12 72V28Z" fill="none" stroke="url(#gh)" stroke-width="7" stroke-linejoin="round"/><text x="50" y="62" text-anchor="middle" font-size="32" fill="var(--ink)">M.A.</text></svg></div>
+<!-- 4 onda / segnale con M -->
+<div class="card" data-n="4 · Signal wave" data-d="An M traced as a sampled signal line with a measurement dot: nod to testing and control.">
+<svg viewBox="0 0 100 100" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="88" height="88" rx="18" stroke="var(--line)" stroke-width="3"/><path d="M16 70L16 34L34 62L50 30L66 62L84 34" stroke="var(--mint)" stroke-width="7"/><path d="M16 80H84" stroke="var(--lilac)" stroke-width="4"/><circle cx="50" cy="30" r="6" fill="var(--orange)"/></svg></div>
+<!-- 5 quadrato con angolo, stile PCB -->
+<div class="card" data-n="5 · Chip" data-d="Rounded square like an IC package with pins on two sides and M.A. inside.">
+<svg viewBox="0 0 100 100" fill="none"><rect x="22" y="22" width="56" height="56" rx="10" stroke="var(--mint)" stroke-width="6"/><g stroke="var(--lilac)" stroke-width="5" stroke-linecap="round"><path d="M36 10V22M50 10V22M64 10V22M36 78V90M50 78V90M64 78V90M10 36H22M10 50H22M10 64H22M78 36H90M78 50H90M78 64H90"/></g><text x="50" y="58" text-anchor="middle" font-size="22" fill="var(--ink)" stroke="none">MA</text></svg></div>
+<!-- 6 solo lettera A con anello orbitale (assioni) -->
+<div class="card" data-n="6 · Orbit A" data-d="A single A crossed by an orbit with a small dot: a hint to physics, to the axion work of the master’s thesis.">
+<svg viewBox="0 0 100 100" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M24 80L50 18L76 80" stroke="var(--mint)" stroke-width="8"/><path d="M36 60H64" stroke="var(--mint)" stroke-width="6"/><ellipse cx="50" cy="52" rx="42" ry="14" transform="rotate(-20 50 52)" stroke="var(--lilac)" stroke-width="4"/><circle cx="85" cy="40" r="6" fill="var(--orange)" stroke="none"/></svg></div>
+</template>
+<script>
+const g=document.getElementById("g");
+document.getElementById("logos").content.querySelectorAll(".card").forEach((c,i)=>{
+  const svg=c.querySelector("svg");const uid="s"+i;
+  svg.innerHTML=svg.innerHTML.replace(/id="gh"/g,`id="gh${i}"`).replace(/url\(#gh\)/g,`url(#gh${i})`);
+  const html=svg.outerHTML;
+  const card=document.createElement("div");card.className="card";
+  card.innerHTML=`<h2>${c.dataset.n}</h2><div class="big">${html}</div><div class="row"><span class="nav">${html}<span>M.A.</span></span><span class="fav">${html}</span></div><p class="d">${c.dataset.d}</p>`;
+  g.appendChild(card);
+});
+const b=document.body,t=document.getElementById("t");
+t.onclick=()=>{const l=b.dataset.theme!=="light";b.dataset.theme=l?"light":"dark";t.textContent=l?"☾":"☀"};
+</script>
+</body>
+</html>

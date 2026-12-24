@@ -142,3 +142,21 @@ Stato: commit locale creato su `master` (senza dati personali); il push su `main
 **RISPOSTE PM Q4:** eseguite tutte le risposte consigliate (A1, B1, C1, D1, E1).
 
 **ESITO:** completato. A1/B1: push `master:main` riuscito (commit 9e9c498), timeline nuova online (verificata). C1: fetch eseguito, nessun commit nuovo su origin: tesi bachelor completa non ancora pushata; quando la pubblichi dimmelo e faccio il pull. D1: pagina `02 - output\bachelor-test\test1\index.html` (non pubblicata, 16 figure dalla presentazione). E1: descrizione bachelor aggiornata, README, CHANGE_LOG (iter. 13, duplicati 7a/7b), SESSION_LOG. Certificazioni (karate, Open Water Diver) aggiunte in Home. Non fatto: aggiornamento di `PROJECT_CONTEXT.md`.
+
+### q5
+occhio nella timeline, 
+![1798137174674](image/01-NewCVStructureprompt_261224/1798137174674.png)
+sports e junior engineer devono essere un po staccati, intendo le basi del triangolo.
+la base del triangolo è la timeline, quindi si separa alla partenza e si ricongiunge alla fine, perciò non possono essere così vicine
+
+fai il test 3 prima di pubblicare
+
+manca la master thesis test definita nella quest 2
+
+direi che il test 1 della bachelor thesis è approvato.
+imposta il test 1 della master thesi in modo analogo però lo volgio molto più accademico, quindi riporta bene all'inizio l'abstract per intero con la possibilità di rinchiuderlo come menù a tendina (come è ora).
+poi sotto riporta il contenuto principale della tesi, suddiviso in sezioni come nell'originale, con figure e tabelle estratte dalla presentazione.
+
+l'obiettivo è avere una pagina test della master thesis che sia chiara, accademica e completa, simile a quella della bachelor thesis ma con maggiore attenzione alla struttura e ai contenuti originali. non deve annoiare il lettore deve tenerlo attacato alla lettura fino alla fine. 
+
+**ESITO:** completato (nulla pubblicato). Timeline test 3: `02 - output\timeline-test\test3\` — i rami arancioni (L.E.A.S. e sports) hanno pendenza dimezzata (`slope: 0.5`), quindi le basi dei triangoli sulla linea principale sono nettamente separate (verificato con screenshot Edge, tema scuro desktop; da approvare prima di portarla nel sito). Master thesis Test 1: `02 - output\thesis-test\test1\index.html` con abstract completo a tendina, 6 sezioni sul modello della tesi e 13 figure estratte dal PDF (`extract.py` le rigenera). Assunzione: non esiste una presentazione master, la pagina è costruita dalla tesi; le tabelle del PDF non sono state estratte (riassunte in HTML). Aggiunto anche `02 - output\logo-test\index.html` con 6 proposte di logo (richiesta fuori quest).

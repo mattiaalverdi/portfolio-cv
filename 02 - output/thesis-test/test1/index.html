@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Master’s thesis · TWPA characterization station control system — Test 1</title>
+<style>
+:root{color-scheme:dark;--ink:#f3f5ff;--muted:#a7aec4;--base:#0b1020;--panel:#11182a;--line:rgba(191,204,238,.16);--mint:#89f0d0;--lilac:#a69aff;--orange:#ffae57;font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif}
+body[data-theme="light"]{color-scheme:light;--ink:#0b1020;--muted:#46516b;--base:#edf3f1;--panel:#f8fbfa;--line:rgba(43,67,82,.18);--mint:#087f68;--lilac:#6358be;--orange:#c25f00}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--base);color:var(--ink);line-height:1.65}
+header.bar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:.7rem 1.5rem;background:var(--base);border-bottom:1px solid var(--line)}
+.bar b{letter-spacing:.08em}
+.bar .tag{color:var(--orange);font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+button{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:999px;width:2.4rem;height:2.4rem;cursor:pointer}
+main{max-width:880px;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+.eyebrow{color:var(--mint);font-size:.75rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin:0 0 .4rem}
+h1{font-size:clamp(1.9rem,4.6vw,2.8rem);line-height:1.12;margin:.2rem 0 .8rem}
+h2{font-size:1.5rem;margin:3.2rem 0 .6rem;padding-top:1rem;border-top:1px solid var(--line)}
+h2 span{color:var(--mint);font-size:.8rem;letter-spacing:.1em;display:block}
+h3{font-size:1.05rem;margin:1.6rem 0 .3rem;color:var(--lilac)}
+.lede{color:var(--muted);font-size:1.1rem}
+.meta{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 1.5rem;padding:0;list-style:none}
+.meta li{border:1px solid var(--line);border-radius:999px;padding:.2rem .8rem;font-size:.8rem;color:var(--muted)}
+p{margin:.6rem 0}
+details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;margin:1.2rem 0}
+summary{cursor:pointer;font-weight:700;padding:.7rem 0;color:var(--mint);letter-spacing:.04em}
+details p{color:var(--ink);text-align:justify;hyphens:auto}
+nav.toc{display:flex;flex-wrap:wrap;gap:.4rem;margin:1.2rem 0}
+nav.toc a{border:1px solid var(--line);border-radius:999px;padding:.2rem .8rem;font-size:.8rem;color:var(--muted);text-decoration:none}
+nav.toc a:hover{color:var(--mint);border-color:var(--mint)}
+figure{margin:1.25rem 0;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:.75rem}
+figure img{display:block;width:100%;height:auto;border-radius:8px;background:#fff}
+figure.narrow img{max-width:560px;margin:0 auto}
+figcaption{margin-top:.5rem;color:var(--muted);font-size:.85rem}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid figure{margin:0}
+.callout{border-left:3px solid var(--lilac);background:var(--panel);padding:.8rem 1rem;border-radius:0 10px 10px 0;margin:1rem 0}
+.ba{display:grid;gap:1rem;grid-template-columns:1fr 1fr;margin:1rem 0}
+.ba div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:1rem}
+.ba h3{margin:0 0 .4rem;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase}
+.ba .b h3{color:var(--orange)}.ba .a h3{color:var(--mint)}
+.nets{display:grid;gap:.75rem;grid-template-columns:repeat(2,minmax(0,1fr));margin:1rem 0}
+.nets div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem}
+.nets b{color:var(--mint)}
+ul{padding-left:1.2rem}li{margin:.25rem 0}
+table{width:100%;border-collapse:collapse;font-size:.9rem;margin:1rem 0}
+th,td{border-bottom:1px solid var(--line);padding:.45rem .5rem;text-align:left;vertical-align:top}th{color:var(--mint)}
+.note{color:var(--muted);font-size:.8rem;margin-top:3rem;border-top:1px solid var(--line);padding-top:1rem}
+@media(max-width:640px){.grid,.ba,.nets{grid-template-columns:1fr}}
+</style>
+</head>
+<body data-theme="dark">
+<header class="bar"><b>M.A.</b><span class="tag">Test 1 · not published</span><button id="t" aria-label="Toggle theme">☀</button></header>
+<main>
+<p class="eyebrow">Projects · Master’s thesis</p>
+<h1>Design, development and testing of the control system of a characterization station for TWPA amplifiers</h1>
+<p class="lede">From a bench run by hand, paper logbooks and a fragile LabVIEW interface, to a PLC-based control system with safety logic, a touch HMI, logging and remote notifications — built for the cryogenic setup of an experiment that hunts for dark-matter axions.</p>
+<ul class="meta"><li>INFN · Legnaro National Laboratories</li><li>Project QUAX</li><li>Mechatronics Engineering · University of Padua</li><li>Mar — Sep 2024</li></ul>
+
+<details open>
+<summary>Abstract (full text)</summary>
+<p>Cosmological axions are theorised elementary particles whose existence has not yet been verified. They were formulated in 1978 as the cause to the problem of strong Conjugation symmetry and Parity symmetry (CP), but have not yet been detected. If their existence were confirmed, due to their very low mass, they could constitute dark matter. The detection of these particles requires a complex experimental setup which includes resonant radio-frequency-controlled cavities, amplifiers with variable gain Traveling Wave Parametric Amplifier (TWPA), intense static magnetic fields, ultra-cryogenic environments and ultra-vacuum regimes.</p>
+<p>At the Legnaro National Laboratories (LNL) of the National Institute of Nuclear Physics (INFN) is installed an apparatus called an aloscope dedicated to the search for cosmological axions. The system consists of a dump capable of reaching the ultra-vacuum regime, a magnet that produces an intense static magnetic field, a cryogenic circuit based on a <sup>3</sup>He/<sup>4</sup>He dilution chiller and an internal cavity containing the experimental apparatus. The cavity is the place where axions should be observed in the form of photons when certain conditions are reached. For this reason, it is equipped with numerous high-frequency sensors. The system requires reliable and robust control to ensure the repeatability and the long life of the experiments.</p>
+<p>The aim of this master’s thesis is to design and realise a control system for a test station for TWPA amplifiers developed on a Programmable Logic Controller (PLC). The first phase consists of the study of the theoretical background necessary to understand the operation of the process and the instruments used, such as measurement controllers or vacuum pumps. The exchange signals with these instruments were divided into serial communication via RS-232 protocol, automation signals, or digital signals from internal relays of the instrument, of safety. From the Input/Output list, the necessary components were chosen and started the electrical design of the automation panel. The mechanical design was carried out in parallel to define the layout of the components.</p>
+<p>We proceeded with the development of Machine Protection System (MPS) software for the protection and automatic control of the test station. The graphic interface was programmed on a Human Machine Interface (HMI) through which it is possible to monitor operating parameters and save them in logs together with alarms relating to safety conditions. The implemented functionalities were successfully tested and validated. The design of the system took into account possible future expansions by ensuring an adequate number of spare signals and rack space. On the software side, a logging system was implemented for monitoring of operations and working conditions. The design, development and installation of the new control system for the TWPA amplifier characterisation station made it possible to carry out experimental campaigns more quickly and safely, as well as allow monitoring of parameters and intervention in the event of anomalies.</p>
+</details>
+
+<nav class="toc" aria-label="Sections"><a href="#s1">1 Context</a><a href="#s2">2 Apparatus</a><a href="#s3">3 Hardware</a><a href="#s4">4 Software</a><a href="#s5">5 HMI &amp; supervision</a><a href="#s6">6 Results &amp; limits</a></nav>
+
+<figure><img src="img/fig2_2.png" alt="QUAX experimental apparatus"><figcaption>The QUAX experimental apparatus at INFN-LNL (thesis Fig. 2.2).</figcaption></figure>
+
+<h2 id="s1"><span>01 · CONTEXT</span>Hunting for axions needs a machine that never misbehaves</h2>
+<p>Axions are hypothetical particles proposed in 1978 to solve the strong CP problem; if they exist, their very low mass makes them a dark-matter candidate. QUAX, at the INFN Legnaro National Laboratories, searches for them with an <em>aloscope</em>: a resonant cavity inside a strong static magnetic field, cooled to ultra-cryogenic temperature by a <sup>3</sup>He/<sup>4</sup>He dilution refrigerator, under ultra-high vacuum, with TWPA amplifiers reading out the weakest signals.</p>
+<p>Such a campaign is long and delicate. A pump that fails at the wrong time, or a valve opened out of sequence, can cost weeks of cooling. The thesis asks a simple question: <em>how do we make the station controllable, repeatable and safe?</em></p>
+
+<h2 id="s2"><span>02 · THE APPARATUS</span>A cryostat, a dilution circuit and a dozen instruments</h2>
+<p>The station is built around a dilution refrigerator with its vacuum, helium circulation and air circuits. The cryostat is organised in stages (OVC, IVC, 1K pot, still, cold plate, mixing chamber) and the whole process is divided into experimental phases: preparation, vacuum start-up, filling of the OVC, cooling, and normal circulation.</p>
+<figure class="narrow"><img src="img/fig2_7.png" alt="Cryostat of the QUAX experiment with component details"><figcaption>The cryostat and its main stages: OVC, IVC, 1KP, still, cold plate, sintered silver heat exchangers and mixing chamber (thesis Figs. 2.7–2.9).</figcaption></figure>
+<figure class="narrow"><img src="img/fig2_10.png" alt="Functional diagram of vacuum, helium circulation and air circuits"><figcaption>Functional diagram of the vacuum, helium-circulation and air circuit — the process the PLC has to supervise (Fig. 2.10).</figcaption></figure>
+
+<h3>The starting point: manual control</h3>
+<p>Before this work the machine was driven through a Leiden interface panel with no automatic control devices, plus a LabVIEW interface that logged data. Instruments — CryoCon 18i temperature controller, Pfeiffer MaxiGauge/SingleGauge vacuum gauges, Twickenham helium depth indicator, AVS-47 resistance bridge, still, 1K and IVC pumps, cold traps — were operated and read by hand.</p>
+<div class="grid">
+<figure><img src="img/fig3_1.png" alt="Manual control system"><figcaption>Manual control station (Fig. 3.1).</figcaption></figure>
+<figure><img src="img/fig2_12.png" alt="Leiden interface panel"><figcaption>Leiden interface panel: no automatic control (Fig. 2.12).</figcaption></figure>
+</div>
+<figure class="narrow"><img src="img/fig2_13.png" alt="LabVIEW interface"><figcaption>The LabVIEW interface of the previous system (Fig. 2.13).</figcaption></figure>
+
+<div class="ba">
+<div class="b"><h3>Before</h3><ul><li>Manual control and paper logbooks</li><li>LabVIEW interface not reliable enough</li><li>Constant human presence needed</li><li>Helium-3 recovery done manually, even at night</li></ul></div>
+<div class="a"><h3>After</h3><ul><li>PLC with safety logic (MPS) and automatic processes</li><li>Touch HMI with parameters, alarms and logs</li><li>Notifications to Telegram and e-mail</li><li>Spare signals and rack space for future expansion</li></ul></div>
+</div>
+<div class="callout">The cryogenic process is also a safety problem: a dedicated section of the thesis analyses the machine’s safety issues, and they became the first requirement of the new system.</div>
+
+<h2 id="s3"><span>03 · HARDWARE DESIGN</span>From the I/O list to a real automation panel</h2>
+<p>The signals exchanged with the instruments fall into three families: <strong>RS-232 serial communication</strong>, <strong>automation signals</strong> and <strong>digital safety signals</strong> coming from internal instrument relays. From the Input/Output list the components were selected and the panel designed.</p>
+<table>
+<tr><th>Choice</th><th>Tool / component</th></tr>
+<tr><td>Controller</td><td>Siemens SIMATIC S7-1500 PLC</td></tr>
+<tr><td>Operator interface</td><td>SIMATIC HMI MTP1000 Unified Comfort Panel (WinCC Unified)</td></tr>
+<tr><td>Electrical design</td><td>Sabik — custom symbols and macros, automatic component numbering, project summaries</td></tr>
+<tr><td>Mechanical layout</td><td>PTC Creo Parametric — 3D models of PLC, modules and panels</td></tr>
+</table>
+<p>Electrical and mechanical design ran in parallel: the 3D model of the cabinet fixed where each component, connector and front-panel control sits, before anything was drilled.</p>
+<div class="grid">
+<figure><img src="img/fig3_23.png" alt="3D model of the automation cabinet"><figcaption>3D model of the automation cabinet (Fig. 3.23).</figcaption></figure>
+<figure><img src="img/fig5_1.png" alt="HMI mounted in the automation cabinet"><figcaption>The finished cabinet with the HMI installed (Fig. 5.1).</figcaption></figure>
+</div>
+
+<h2 id="s4"><span>04 · SOFTWARE</span>Safety first, then automation</h2>
+<p>The PLC is programmed in TIA Portal with Ladder (LAD) and Structured Control Language (SCL). Following a Hardware Abstraction Layer approach, the software is organised in four logical networks:</p>
+<div class="nets">
+<div><b>Machine Protection System</b><br>Detects unsafe pump and pressure conditions and protects the machine, including the recovery valve.</div>
+<div><b>YV Activation System</b><br>Manages the valves of the primary and auxiliary circulation circuits.</div>
+<div><b>RS-232 Communication</b><br>A default communication block: send request, wait response, decode response, save values.</div>
+<div><b>Automatic Process Dilution</b><br>State machines for normal circulation and for the dilution sequence.</div>
+</div>
+<figure><img src="img/fig4_4.png" alt="PLC hardware configuration in TIA Portal"><figcaption>PLC hardware configuration in TIA Portal (Fig. 4.4).</figcaption></figure>
+<div class="grid">
+<figure><img src="img/fig4_19.png" alt="Main circuit: GHS, traps, dumps, main helium"><figcaption>Main circuit: Gas Handling System, traps, dumps, main helium (Fig. 4.19).</figcaption></figure>
+<figure><img src="img/fig4_20.png" alt="Automatic process control flow chart"><figcaption>Automatic process control: initialization, mode selection, normal circulation or dilution (Fig. 4.20).</figcaption></figure>
+</div>
+<p>The MPS was validated by simulation with PLCSIM. Automatic modes are driven by state machines that read parameters set from the HMI.</p>
+
+<h2 id="s5"><span>05 · HMI &amp; SUPERVISION</span>An interface built for the person at the panel</h2>
+<p>The HMI, designed in WinCC Unified, shows the live process diagram, the vacuum gauges and pumps, and lets the operator choose between manual and automatic operation. Alarms and operating parameters are written to logs that can be exported, and the Sm@rt Server makes the screen available remotely.</p>
+<div class="grid">
+<figure><img src="img/fig5_7.png" alt="Selection of operating modes on the HMI"><figcaption>Selection of the operating mode: manual or automatic (Fig. 5.7).</figcaption></figure>
+<figure><img src="img/fig5_9.png" alt="Automatic control screen during operation"><figcaption>Automatic control screen during operation (Fig. 5.9).</figcaption></figure>
+</div>
+<h3>Notifications</h3>
+<p>The PLC acts as a Modbus TCP/IP server toward the experiment’s PC; a script there turns warnings and errors into messages sent via Telegram and e-mail, so nobody has to stand in front of the machine to know that something happened.</p>
+
+<h2 id="s6"><span>06 · RESULTS &amp; LIMITS</span>What worked, what is still open</h2>
+<p>The implemented functions were tested and validated, and the new control system makes experimental campaigns faster and safer, with monitoring of parameters and the possibility to intervene in case of anomalies.</p>
+<ul>
+<li><strong>Validated:</strong> MPS logic (PLCSIM), logging and export, HMI, notifications.</li>
+<li><strong>Not yet validated in the field:</strong> the automatic dilution logic.</li>
+<li><strong>Limitation:</strong> the AVS-47 temperature cannot be read over RS-232.</li>
+<li><strong>Prepared, not wired:</strong> the instrument safety relays.</li>
+<li><strong>Future:</strong> spare I/O signals and rack space were left on purpose for extensions.</li>
+</ul>
+<div class="callout">What I took from it: an industrial-grade design flow — specifications, I/O list, electrical and mechanical design, PLC software, HMI, validation — applied to a scientific instrument where failure is expensive.</div>
+
+<p class="note">Source: master’s thesis “Progettazione, sviluppo e test del sistema di controllo di una stazione di caratterizzazione per amplificatori TWPA” (translated and condensed). Figures are cropped from the thesis PDF. No master’s thesis presentation was available, so this page is built from the thesis itself. In the abstract, a garbled word in the source text (“dumpmaster’s thesisbachelor”) was read as “dump”. Test page — not published on the site.</p>
+</main>
+<script>
+const b=document.body,t=document.getElementById("t");
+t.onclick=()=>{const l=b.dataset.theme!=="light";b.dataset.theme=l?"light":"dark";t.textContent=l?"☾":"☀"};
+</script>
+</body>
+</html>
