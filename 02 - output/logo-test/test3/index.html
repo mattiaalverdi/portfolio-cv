@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logo proposals, series 3 — current logo + 5 metro/Tron variants</title>
+<style>
+:root{--ink:#f3f5ff;--muted:#a7aec4;--base:#0b1020;--panel:#11182a;--line:rgba(191,204,238,.16);--mint:#89f0d0;--lilac:#a69aff;--yellow:#ffd24a;--orange:#ffae57;font-family:"Segoe UI",Arial,sans-serif}
+body[data-theme="light"]{--ink:#0b1020;--muted:#46516b;--base:#edf3f1;--panel:#f8fbfa;--line:rgba(43,67,82,.18);--mint:#087f68;--lilac:#6358be;--yellow:#d99a00;--orange:#c46a00}
+body{margin:0;background:var(--base);color:var(--ink)}
+header{display:flex;justify-content:space-between;align-items:center;padding:.8rem 1.5rem;border-bottom:1px solid var(--line)}
+header span{color:#ffae57;font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+button{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:999px;width:2.4rem;height:2.4rem;cursor:pointer}
+main{max-width:1000px;margin:0 auto;padding:2rem 1.25rem}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1rem;text-align:center}
+.card.cur{grid-column:1/-1;border-color:var(--yellow)}
+.card h2{font-size:.8rem;letter-spacing:.1em;color:var(--mint);margin:.2rem 0 .8rem}
+.big{height:150px;display:grid;place-items:center}
+.big svg{width:130px;height:130px}
+.row{display:flex;align-items:center;justify-content:center;gap:1.2rem;border-top:1px solid var(--line);padding-top:.8rem;margin-top:.8rem}
+.nav{display:flex;align-items:center;gap:.55rem;font-size:1.2rem;font-weight:800;letter-spacing:.12em;color:var(--ink)}
+.nav svg{width:30px;height:30px;flex:none}
+.nav b span{color:var(--mint)}
+.fav{display:flex;align-items:flex-end;gap:.6rem}
+.fav small{color:var(--muted);font-size:.65rem}
+.f16 svg{width:16px;height:16px}.f32 svg{width:32px;height:32px}
+p.d{color:var(--muted);font-size:.82rem;margin:.6rem 0 0}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body data-theme="dark">
+<header><b>Logo proposals · series 3</b><span>Test loghi 3 · not published</span><button id="t" aria-label="Toggle theme">☀</button></header>
+<main>
+<p style="color:var(--muted)">First card: the <b>current site logo</b> (variant C of series 2, no violet right half), as used in the navbar and favicon. Then five new options built on the metro/Tron language of the timeline: stations, glowing neon lines, circuit traces, branches. Toggle the theme (top right) to check light and dark.</p>
+<div class="grid" id="g"></div>
+</main>
+<script>
+const S='fill="none" stroke-linecap="round" stroke-linejoin="round"';
+const dot=(x,y,r,c="var(--yellow)")=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" stroke="none"/>`;
+const st=(x,y,r=5)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="var(--panel)" stroke="var(--yellow)" stroke-width="3.5"/>`;
+let n=0;
+const V=[
+ ["CURRENT · Variant C (in use)","Exactly as in the site: lilac left leg, mint A, yellow dot. Navbar stroke 8 / dot r6; favicon uses a thicker stroke 10 / dot r8 (shown here at its real data-URI values).",
+  `<path d="M16 72V34L34 62" stroke="var(--lilac)" stroke-width="8"/><path d="M34 62L50 30L66 62" stroke="var(--mint)" stroke-width="8"/>${dot(50,50,6)}`,
+  `<path d="M16 72V34L34 62" stroke="var(--lilac)" stroke-width="10"/><path d="M34 62L50 30L66 62" stroke="var(--mint)" stroke-width="10"/>${dot(50,50,8)}`],
+ ["1 · Metro stations","Full M drawn as a metro line; a ringed station at each vertex and a yellow interchange at the centre, like the timeline stops.",
+  `<path d="M16 72V34L34 62L50 30L66 62L84 34V72" stroke="var(--mint)" stroke-width="7"/>${st(16,72)}${st(84,72)}${st(50,30,6)}${dot(50,52,5)}`,
+  `<path d="M16 72V34L34 62L50 30L66 62L84 34V72" stroke="var(--mint)" stroke-width="10"/>${dot(50,30,9)}${dot(16,72,8,"var(--lilac)")}${dot(84,72,8,"var(--lilac)")}`],
+ ["2 · Tron neon","Double line: a wide faint halo under a thin bright core, like a light-cycle trail; apex lit in yellow.",
+  `<path d="M16 72V34L34 62L50 30L66 62L84 34V72" stroke="var(--mint)" stroke-width="12" opacity=".25"/><path d="M16 72V34L34 62L50 30L66 62L84 34V72" stroke="var(--mint)" stroke-width="3.5"/><path d="M34 62L50 30L66 62" stroke="var(--yellow)" stroke-width="3.5"/>`,
+  `<path d="M16 72V34L34 62L50 30L66 62L84 34V72" stroke="var(--mint)" stroke-width="12"/><path d="M34 62L50 30L66 62" stroke="var(--yellow)" stroke-width="5"/>`],
+ ["3 · Circuit trace","Chamfered 45° route like a PCB/Tron trace: lilac start pad, mint body, yellow end pad.",
+  `<path d="M16 76V38L28 26L50 52L72 26L84 38V76" stroke="var(--mint)" stroke-width="6"/><path d="M16 76V38" stroke="var(--lilac)" stroke-width="6"/>${st(16,80,5).replace("var(--yellow)","var(--lilac)")}${st(84,80,5)}`,
+  `<path d="M16 78V38L28 26L50 52L72 26L84 38V78" stroke="var(--mint)" stroke-width="10"/>${dot(16,78,8,"var(--lilac)")}${dot(84,78,8)}`],
+ ["4 · Orange branch","M in mint with an orange branch splitting off the central valley, echoing the timeline's orange branches; yellow station at the fork.",
+  `<path d="M16 72V34L34 62L50 30L66 62L84 34V72" stroke="var(--mint)" stroke-width="7"/><path d="M66 62L76 82H92" stroke="var(--orange)" stroke-width="5"/>${dot(66,62,5.5)}`,
+  `<path d="M16 72V34L34 62L50 30L66 62L84 34V72" stroke="var(--mint)" stroke-width="10"/>${dot(66,62,9)}<path d="M66 62L78 84" stroke="var(--orange)" stroke-width="9"/>`],
+ ["5 · A line with stops","The inner A as a line with three stops (two feet and the apex), the outer strokes are quiet lilac rails; yellow ring at the apex.",
+  `<path d="M16 72V34L34 62M84 72V34L66 62" stroke="var(--lilac)" stroke-width="6" opacity=".8"/><path d="M34 62L50 30L66 62" stroke="var(--mint)" stroke-width="7"/>${dot(34,62,5,"var(--mint)")}${dot(66,62,5,"var(--mint)")}${st(50,30,6)}`,
+  `<path d="M16 72V34L34 62M84 72V34L66 62" stroke="var(--lilac)" stroke-width="9"/><path d="M34 62L50 30L66 62" stroke="var(--mint)" stroke-width="10"/>${dot(50,30,9)}`]
+];
+const g=document.getElementById("g");
+V.forEach(([name,d,body,fav],i)=>{
+  const big=`<svg viewBox="0 0 100 100" ${S}>${body}</svg>`;
+  const small=`<svg viewBox="0 0 100 100" ${S}>${fav}</svg>`;
+  const c=document.createElement("div");c.className="card"+(i?"":" cur");
+  c.innerHTML=`<h2>${name}</h2><div class="big">${big}</div><div class="row"><span class="nav">${big}<b>M<span>.</span>A<span>.</span></b></span><span class="fav"><span class="f32">${small}</span><span class="f16">${small}</span><small>32 / 16 px</small></span></div><p class="d">${d}</p>`;
+  g.appendChild(c);
+});
+const b=document.body,t=document.getElementById("t");
+t.onclick=()=>{const l=b.dataset.theme!=="light";b.dataset.theme=l?"light":"dark";t.textContent=l?"☾":"☀"};
+</script>
+</body>
+</html>

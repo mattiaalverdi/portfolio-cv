@@ -1,0 +1,64 @@
+﻿# portfolio-cv prompt_261228
+
+## Utilizzo (PM)
+Un file = un giorno. Scrivi qui sotto le tue richieste come "quest N"
+(numerazione progressiva nella giornata), separate da una riga vuota.
+Se sotto una quest trovi un blocco "DOMANDE AI (max 6)", rispondi
+scrivendo la risposta subito sotto ogni domanda numerata.
+
+## Utilizzo (AI)
+- Riconosci il pattern `<cartella> prompt_yymmdd.md` in qualsiasi cartella del workspace.
+- Se un file non rispetta questa formattazione (separatori mancanti/errati,
+  quest non numerate progressivamente, header assente), riformattalo
+  secondo questo schema SENZA perdere contenuto (integra, non eliminare,
+  a meno di superamento esplicito di una quest precedente).
+- Se in una quest mancano informazioni per procedere in autonomia, apri un
+  blocco "DOMANDE AI (max 6):" con al massimo 6 domande numerate, e attendi
+  la risposta del PM scritta sotto ogni punto prima di eseguire le parti ambigue.
+- Aggiorna sempre "**ESITO:**" a fine quest quando il lavoro e' completato.
+- **Obsolescenza prompt (dal 17/12/2026):** alla PRIMA iterazione della sessione, nella
+  cartella "04 - prompts" sposta in "04 - prompts\archivio" tutti i prompt log con data
+  precedente a oggi (anche se hanno quest aperte: segnalale al PM). Poi applica la FIFO:
+  se i prompt log presenti in "04 - prompts" (esclusa "archivio") superano 5, elimina i
+  piu' vecchi (per data nel nome) fino a 5; la FIFO vale anche su "archivio" (max 5 file).
+
+> **REGOLA ESITO = STATO QUEST (dal 24/11/2026, non retroattiva)**
+> - APERTA = "**ESITO:**" assente, vuoto o placeholder; CHIUSA = ESITO compilato.
+> - "esegui il prompt": cerca le quest senza esito (parti dall'ultima quest
+>   e risali solo finche' trovi quest aperte; non rileggere tutto il file se
+>   l'ultima ha gia' esito e le precedenti sono chiuse). Non dire "non vedo
+>   quest aperte" senza aver controllato l'esito dell'ultima quest.
+> - A fine di OGNI quest scrivi subito l'"**ESITO:**" (anche parziale o
+>   bloccato, con motivo): senza esito la quest resta aperta.
+>
+> **TRACKER LAVORO (dal 07/12/2026)**
+> - Quando esegui un prompt (e a fine quest dopo aver scritto l'ESITO) lancia
+>   python "08 - IssueTracker\run.py" --aggiorna --attiva "<cartella lavorata>" dalla root del workspace:
+>   registra le quest aperte, archivia quelle con ESITO, aggiorna lo stato (In corso / Stand-by)
+>   e rigenera i fogli in "08 - IssueTracker\src\fogli" (ISSUE_TASK_TRACKER.md, ISSUE_ARCHIVIO.md).
+> - Se la quest indica una scadenza scrivila nel testo ("scadenza: AAAA-MM-GG");
+>   senza scadenza la voce resta "non pianificata". Mail non lette: run.py --mail.
+
+---
+## 28 dicembre 2026
+
+### Quest 1
+fai un test 3 per il logo, inserisci quello attuale ed eventualmente altre varianti da valutare.
+
+da smartphone non si vede ancora il la connessione pulita del istruttore di kick boxing, quindi prevededi una connessione con un segmento in diagonale in modo da raggiungerlo bene. (vedi i feedback e screen precedenti)
+fai quindi un test della visualizzazione da smartphone con uno schermo di un s25 ultra per verificare la leggibilità e la disposizione degli elementi, falla pure dell'intero sito.
+
+prepara dei mini questionari da 10 domande su cosa voglio far vedere in:
+1.  pagina di home, 
+    1.  nel profilo personale
+    2.  eventuali nuove sezioni personali di hobby o altro.
+2.  introduzione delle pagine:
+    1.  timeline
+    2.  projects
+    3.  education
+    4.  skills
+    5.  contact  
+
+**ESITO:** completato in test (nulla pubblicato). Logo test 3: `02 - output\logo-test\test3\index.html` (attuale + 5 varianti). Mobile: diagonale verso Amateur kickboxing instructor in `timeline-test\test5` (letto come ramo della riga "now"; i rami arancioni LEAS/Sports restano a ventaglio). Test S25 Ultra dell'intero sito: report `08 - Report test mobile S25 Ultra.md`, fix piccoli (tap target, font, contrasto chiaro) solo in test5; il tema chiaro cambia un po' anche su desktop. Questionari: `07 - Mini questionari home e introduzioni pagine.md` (8 x 10 domande). Screenshot S25 ~100 MB da eliminare dopo revisione. Prompt 261224 archiviato (ESITO già compilato).
+
+---

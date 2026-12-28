@@ -1,5 +1,13 @@
 # SESSION LOG — NewCVStructure
 
+## Sessione 2026-12-28 (Quest 1)
+
+**Direttiva PM:** creare mini questionari (10 domande chiuse ciascuno) su Home, profilo personale, sezioni personali e introduzioni di Timeline, Projects, Education, Skills, Contact. Nessuna modifica al sito.
+
+modifica1:
+sintesi: creato `02 - output/07 - Mini questionari home e introduzioni pagine.md` (8 questionari × 10 domande, 80 totali).
+extended: domande chiuse con opzioni A–E, opzione ⭐ consigliata e riga `Risposta:`; indice iniziale e riepilogo di ciò che è già deciso nel sito (testi hero, profilo, titoli pagine, skills.intro, link Connect) per non richiederlo. Basato su PROJECT_CONTEXT, `site-prototype/index.html`, `content.json` e `abstract_master.md`. Sito, JSON e CSS non toccati.
+
 ## Sessione 2026-12-24 15:05
 
 **Direttiva PM:** riordinare la directory, archiviare le immagini dei prompt, sintetizzare in un log i prompt obsoleti.
@@ -305,3 +313,12 @@ La beta 1.1.5 è pronta per il deploy finale. La fonte bachelor resta aperta; la
 - modifica10: sintesi: Education con esami reali, beta 1.1.7 pubblicata. extended: elenchi da screenshot carriera UniPD (IN… codici, anno di corso, senza CFU/voti; 'Other' per prova finale e inglese); beta.label in index e content.json; verifica mobile con iframe 400 px; abstract con text-align left.
 
 - modifica11: sintesi: q11 - timeline mobile con pallini allineati, linea COVID su date reali, test 4 pronto (non pubblicato). extended: bug causa x lane negative su mobile (x0=railLeft+18, passo 28); ora x0=railLeft+2*passo+14. COVID: ancore data-riga (now, thesis, leas, sports, bthesis, diploma) e interpolazione lineare; verifica con iframe 400 px e minCx=14.
+
+## Sessione 2026-12-28 (direttiva: portfolio-cv prompt_261228 Quest 1)
+
+- modifica12: sintesi: logo-test test3, logo attuale + 5 varianti (non pubblicato). extended: `logo-test\test3\index.html` con logo attuale (variante C, stroke 8/dot r6 navbar, 10/r8 favicon) per primo e 5 nuove: metro stations, Tron neon, circuit trace 45°, orange branch, A line with stops; navbar, favicon 32/16, tema chiaro/scuro; verificato con screenshot Edge headless (user-data-dir temporaneo, screenshot rimossi). site-prototype non toccato.
+
+
+- modifica13: sintesi: timeline mobile - la diagonale del ramo kickboxing raggiunge ora il pallino della card (test5, non pubblicato). extended: causa: su mobile le card della riga 'now' sono impilate e il ramo lilla partiva dal centro riga, lasciando il pallino 'Amateur kickboxing instructor' staccato dalla linea. In drawMetro, solo se mobile (<=760px) e branch.toTop, yb = centro verticale della card del ramo (querySelector su data-row/data-lane): diagonale 45deg (dy=24) dal main verso il pallino, poi verticale fino in cima. Desktop invariato (condizione mobile). Verifica Edge headless (user-data-dir temporaneo) iframe 412/400/360 px, tema scuro e chiaro: screenshot in  2 - output\timeline-test\test5\screenshots. Nota: i rami arancioni LEAS/Sports restano a ventaglio (non richiesti).
+
+- modifica14: sintesi: test mobile S25 Ultra (412x915, DPR 3.5) su tutto test5, scuro/chiaro; 0 overflow, fix piccoli CSS (non pubblicato). extended: Edge headless via CDP, 9 pannelli x 2 temi, screenshot in test5\screenshots\s25; fix in styles.css: tap target 44 px (panel-back, text-link, TOC), font min 12 px, contrasto tema chiaro (--mint #066b57, --subtle #55607a, bottone primario bianco, kind arancio #a34a00). Report: 02 - output\08 - Report test mobile S25 Ultra.md.
