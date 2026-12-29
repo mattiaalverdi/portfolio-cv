@@ -331,3 +331,5 @@ La beta 1.1.5 è pronta per il deploy finale. La fonte bachelor resta aperta; la
 - modifica12: sintesi: sito spostato in src, pagina R290 Small Inverter Chiller (EWYK-CZ) in test 1 (non pubblicata). extended: ricerca directory ufficiale e web tramite 2 sotto-agenti (explore + research) in parallelo; filtro riservatezza (niente nomi colleghi, date, fornitori, valori); correzione: SIC = Small Inverter Chiller, non SiC come scritto dall'agente.
 
 - modifica13: sintesi: pagina R290 (test 1) riscritta secondo q1.1: titolo VFD design & testing, ruolo design leader, niente DP/status, aggiunto post LinkedIn, tolta una foto. extended: embed LinkedIn via urn:li:activity:7477303009513918464 (ID ricavato da ricerca web sul testo del post, verificato da screenshot); perimetro limitato a VFD e quadro elettrico; foto a larghezza limitata.
+
+- modifica14: sintesi: le modifiche q1.1 erano finite sovrascrivendo test1; ora sono in test2 e test1 e' ripristinato. extended: convenzione del PM = una cartella testN per ogni iterazione, mai sovrascrivere; pagina in attesa di validazione prima dell'integrazione nel sito.

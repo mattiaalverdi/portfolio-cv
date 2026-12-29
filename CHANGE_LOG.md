@@ -4,7 +4,7 @@
 
 | Azione | File / Percorso | Note |
 |--------|-----------------|------|
-| MOD | `02 - output/r290-test/test1/index.html` | Q1.1: titolo VFD design & testing, ruolo design leader, niente DP/status, concept-prototipo-validazione, embed LinkedIn, rimossa foto industrial. |
+| MOD | `02 - output/r290-test/test2/index.html` (test1 resta la versione iniziale) | Q1.1: titolo VFD design & testing, ruolo design leader, niente DP/status, concept-prototipo-validazione, embed LinkedIn, rimossa foto industrial. |
 
 ## Iterazione 21 — 2026-12-28 (Quest 2, beta 1.2.0 — test6, non pubblicata)
 
@@ -22,7 +22,7 @@
 
 | Azione | File / Percorso | Note |
 |--------|-----------------|------|
-| MOD | `02 - output/r290-test/test1/index.html` | Q1.1: titolo VFD design & testing, ruolo design leader, niente DP/status, concept-prototipo-validazione, embed LinkedIn, rimossa foto industrial. |
+| MOD | `02 - output/r290-test/test2/index.html` (test1 resta la versione iniziale) | Q1.1: titolo VFD design & testing, ruolo design leader, niente DP/status, concept-prototipo-validazione, embed LinkedIn, rimossa foto industrial. |
 
 ## Iterazione 21 — 2026-12-29
 
