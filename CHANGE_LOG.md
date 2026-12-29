@@ -1,5 +1,12 @@
 # CHANGE LOG — NewCVStructure
 
+## Iterazione 27 — 2026-12-29
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| MOD | `src/index.html`, `src/styles.css`, `src/source/content/content.json` | Beta 1.2.2: q2.2 (centratura, spaziatura Education, frontpanel/backpanel in tesi master) + stili approvati q3.1. |
+| CREA | `05 - ui-library/libreria/` | ui-library.css, componenti.html con gli stili approvati; README riscritto. |
+| CREA | `05 - ui-library/tests/decisione-6b-atomi-effetti.html` | Test aperto: 6 effetti per gli elettroni (E6-1..6). |
 ## Iterazione 26 — 2026-12-29
 
 | Azione | File / Percorso | Note |

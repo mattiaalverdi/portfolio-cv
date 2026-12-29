@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Libreria componenti — portfolio-cv</title>
+<link rel="stylesheet" href="ui-library.css">
+<style>
+/* solo impaginazione della pagina demo (non fa parte della libreria) */
+body { margin:0; padding:1rem 1rem 4rem; }
+.wrap { max-width:1200px; margin:0 auto; }
+h1 { margin:.2rem 0 .3rem; font-size:1.5rem; padding-right:9rem; }
+h2 { margin:2.2rem 0 .2rem; font-size:1.15rem; color:var(--mint); border-bottom:1px solid var(--line); padding-bottom:.3rem; }
+p.note { color:var(--muted); margin:.2rem 0 .9rem; max-width:85ch; font-size:.92rem; }
+.grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr)); gap:.9rem; align-items:start; }
+.grid.wide { grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr)); }
+.cell { min-width:0; padding:.7rem; border:1px dashed var(--line); border-radius:12px; }
+.demo { min-height:2.8rem; display:flex; flex-wrap:wrap; align-items:center; gap:.5rem; margin:.4rem 0; }
+.code { display:inline-block; font:700 .75rem/1 ui-monospace,Consolas,monospace; color:#fff; background:#5a35c8; padding:.3rem .45rem; border-radius:6px; letter-spacing:.04em; }
+.cell small { display:block; color:var(--muted); font-size:.78rem; line-height:1.35; }
+pre { margin:.4rem 0 0; padding:.5rem .6rem; background:var(--base); border:1px solid var(--line); border-radius:8px; overflow-x:auto; font-size:.72rem; color:var(--muted); white-space:pre-wrap; word-break:break-word; }
+.hd { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.6rem; padding:.7rem .9rem; border:1px solid var(--line); border-radius:10px; width:100%; font-weight:700; }
+.hd nav { display:flex; gap:.7rem; font-weight:400; color:var(--muted); font-size:.85rem; }
+.cap { text-align:center; min-height:3em; color:var(--mint); font-weight:700; }
+.cap small { display:block; color:var(--muted); font-weight:400; }
+#themeBtn { position:fixed; z-index:50; top:.7rem; right:.7rem; }
+</style>
+</head>
+<body class="ui-page" data-theme="dark">
+<button id="themeBtn" class="ui-tb ui-m1-e ui-focus" type="button" aria-label="Cambia tema chiaro/scuro" style="background:var(--panel)">&#9680; Theme</button>
+<div class="wrap">
+<h1>Libreria componenti — portfolio-cv</h1>
+<p class="note">Guida d'uso: ogni componente mostra il <b>codice originale</b> (viola), la classe e un esempio di markup. Tema: attributo <code>data-theme="dark|light"</code> su <code>&lt;html&gt;</code> o <code>&lt;body&gt;</code>. Usa il pulsante in alto a destra (M1-E) per controllare chiaro e scuro. Solo stili approvati dal PM; il test degli atomi (E6) è ancora aperto.</p>
+
+<h2>R1 · Riquadri informativi (non cliccabili)</h2>
+<p class="note">Nessuna freccia, nessun hover. Solo lettura.</p>
+<div class="grid">
+ <div class="cell"><span class="code">R1-A</span><div class="demo"><div class="ui-r ui-r-a"><b>Hardware Test Engineer</b><span class="ui-d">Daikin Applied Europe · Nov 2024</span></div></div><small>Filetto laterale — <code>.ui-r .ui-r-a</code></small></div>
+ <div class="cell"><span class="code">R1-E</span><div class="demo"><div class="ui-r ui-r-e">«Citazione di esempio»<cite>— dal CV</cite></div></div><small>Citazione con barra lilla — <code>.ui-r .ui-r-e</code></small></div>
+ <div class="cell"><span class="code">R1-F</span><div class="demo"><div class="ui-r ui-r-f"><b>Hardware Test Engineer</b><span class="ui-d">Daikin Applied Europe</span></div></div><small>Filetti superiore + inferiore — <code>.ui-r .ui-r-f</code></small></div>
+ <div class="cell"><span class="code">R1-J</span><div class="demo"><div class="ui-r ui-r-j"><b>Key milestone</b><span class="ui-d">Tinta oro: riservata alle pietre miliari</span></div></div><small><code>.ui-r .ui-r-j</code></small></div>
+</div>
+
+<h2>C2 · Riquadri cliccabili</h2>
+<p class="note">Bordo + indicatore esplicito + hover, ≥ 44 px. C2-B: solo contorno oro (nessun interno verde).</p>
+<div class="grid">
+ <div class="cell"><span class="code">C2-A</span><div class="demo"><a class="ui-click ui-c-a ui-focus" href="#" onclick="return false"><b>Project card</b><span class="ui-d">Breve descrizione</span></a></div><small>Bordo + freccia a destra — <code>.ui-click .ui-c-a</code></small></div>
+ <div class="cell"><span class="code">C2-B</span><div class="demo"><a class="ui-click ui-c-b ui-focus" href="#" onclick="return false"><b>Project card</b><span class="ui-d">Breve descrizione</span></a></div><small>Contorno oro + «View details →» — <code>.ui-click .ui-c-b</code></small></div>
+ <div class="cell"><span class="code">C2-E</span><div class="demo"><a class="ui-click ui-c-e ui-focus" href="#" onclick="return false"><b>Project card</b><span class="ui-d">Breve descrizione</span></a></div><small>Barra sinistra + «Open ›» — <code>.ui-click .ui-c-e</code></small></div>
+</div>
+
+<h2>B · Pulsanti</h2>
+<p class="note">B1 primario, B2 secondario, B3 solo icona, B4 con freccia. Base <code>.ui-btn</code>.</p>
+<div class="grid">
+ <div class="cell"><span class="code">B1-C</span><div class="demo"><button class="ui-btn ui-b1-c" type="button">Explore my journey</button></div><small>Primario con ombra rialzata</small></div>
+ <div class="cell"><span class="code">B2-C</span><div class="demo"><button class="ui-btn ui-b2-c" type="button">Connect on LinkedIn</button></div><small>Secondario solo testo sottolineato</small></div>
+ <div class="cell"><span class="code">B3-B</span><div class="demo"><button class="ui-btn ui-b3-b" type="button" aria-label="Mail"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z"/><path d="m3 7 9 7 9-7"/></svg></button></div><small>Solo icona, quadrato pieno</small></div>
+ <div class="cell"><span class="code">B4-B</span><div class="demo"><button class="ui-btn ui-b4-b" type="button">Connect on LinkedIn</button></div><small>Contorno + freccia esterna ↗ (link esterni)</small></div>
+</div>
+
+<h2>S1 · Simboli / icone</h2>
+<p class="note">Contorno visibile anche in tema chiaro. Esempio con le icone mail, link, chip, formazione.</p>
+<div class="grid">
+ <div class="cell"><span class="code">S1-C</span><div class="demo" id="s1c"></div><small>Cerchio tinta + contorno — <code>.ui-ic .ui-s1-c</code></small></div>
+ <div class="cell"><span class="code">S1-G</span><div class="demo" id="s1g"></div><small>Quadrato tinta lilla + contorno — <code>.ui-ic .ui-s1-g</code></small></div>
+</div>
+
+<h2>L1 · Label · E1 · Chip · T1 · Tag · F1 · Frecce</h2>
+<div class="grid">
+ <div class="cell"><span class="code">L1-A</span><div class="demo"><span class="ui-lab ui-l1-a">Mechatronics Engineer</span></div><small><code>.ui-lab .ui-l1-a</code></small></div>
+ <div class="cell"><span class="code">E1-A</span><div class="demo"><span class="ui-chip ui-e1-a">Karate First-Level Technician</span></div><small>Pillola neutra — <code>.ui-chip .ui-e1-a</code></small></div>
+ <div class="cell"><span class="code">E1-G</span><div class="demo"><button class="ui-chip ui-e1-g" type="button">Open Water Diver</button></div><small>Espandibile (cliccabile) — <code>.ui-chip .ui-e1-g</code></small></div>
+ <div class="cell"><span class="code">T1-C</span><div class="demo"><span class="ui-tg ui-t1-c">PLC</span><span class="ui-tg ui-t1-c">Modbus</span><span class="ui-tg ui-t1-c">Python</span></div><small>Barra laterale, non cliccabili — <code>.ui-tg .ui-t1-c</code></small></div>
+ <div class="cell"><span class="code">F1-A</span><div class="demo"><button class="ui-ar ui-f1-a" type="button" aria-label="Avanti">→</button><button class="ui-ar ui-f1-a" type="button" aria-label="Giù">↓</button><button class="ui-ar ui-f1-a" type="button" aria-label="Esterno">↗</button></div><small>Carattere nudo — <code>.ui-ar .ui-f1-a</code></small></div>
+</div>
+
+<h2>G · Badge</h2>
+<div class="grid">
+ <div class="cell"><span class="code">G1-D</span><div class="demo"><span class="ui-bdg ui-g1-d">Key milestone</span></div><small>Oro ✦ (solo pietre miliari) — <code>.ui-bdg .ui-g1-d</code></small></div>
+ <div class="cell"><span class="code">G2-D</span><div class="demo"><span class="ui-bdg ui-g2-d">Now</span></div><small>Pallino pulsante — <code>.ui-bdg .ui-g2-d</code></small></div>
+ <div class="cell"><span class="code">G3-A</span><div class="demo"><span class="ui-bdg ui-g3-a">Parallel</span></div><small>Colore del ramo parallelo (lilla) — <code>.ui-bdg .ui-g3-a</code></small></div>
+</div>
+
+<h2>M1 · N1 · V2 · Tema, lingua, versione</h2>
+<div class="grid">
+ <div class="cell"><span class="code">M1-E</span><div class="demo"><button class="ui-tb ui-m1-e tt" type="button">◐ Theme</button></div><small>Funzionante — <code>.ui-tb .ui-m1-e</code></small></div>
+ <div class="cell"><span class="code">N1-E</span><div class="demo"><div class="ui-n1-e"><button class="on" type="button">EN</button><i>/</i><button type="button">IT</button></div></div><small><code>.ui-n1-e</code> (classe <code>on</code> sull'attivo)</small></div>
+ <div class="cell"><span class="code">V2-A</span><div class="demo"><div class="hd"><span>M.A.</span><nav><span>Home</span><span>Timeline</span><span>Skills</span></nav><span class="ui-v2-a">BETA 1.2.2</span></div></div><small>Pillola nell'header a destra della navigazione — <code>.ui-v2-a</code></small></div>
+</div>
+
+<h2>T3-B · Riquadri di passaggio tra sezioni</h2>
+<p class="note">Pillole lilla; il primario è pieno (<code>is-primary</code>). Il PM vuole rivalutarle nel contesto del sito; in caso contrario si torna a T3-A (stile precedente).</p>
+<div class="grid wide"><div class="cell"><span class="code">T3-B</span><div class="demo"><div class="ui-t3-b"><a class="is-primary" href="#" onclick="return false">Explore my journey ↓</a><a href="#" onclick="return false">Connect on LinkedIn ↗</a><a href="#" onclick="return false">Download CV (PDF) ↓</a></div></div><small><code>.ui-t3-b</code></small></div></div>
+
+<h2>K4-E · Card timeline: normale vs key milestone</h2>
+<p class="note">La key milestone usa un solo colore (oro): nastro in cima alla card; il verde resta solo sulla linea principale, il lilla sul ramo parallelo.</p>
+<div class="grid wide">
+ <div class="cell"><span class="code">card normale</span><div class="demo" style="display:block"><article class="ui-card"><p class="ui-t">Community coaching</p><h3>Amateur kickboxing instructor</h3><p>Coaching teenagers in amateur kickboxing.</p><p class="ui-date">Since Sep 2024</p></article></div><small><code>.ui-card</code></small></div>
+ <div class="cell"><span class="code">K4-E</span><div class="demo" style="display:block"><article class="ui-card ui-k4-e"><p class="ui-t">Career · Daikin Applied Europe</p><h3>Hardware Test Engineer</h3><p>Hardware testing, VFD design and validation.</p><p class="ui-date">Nov 2024 — Present</p><div class="ui-proj"><b>VFD for heatpump design &amp; testing</b><a href="#" onclick="return false">View project details →</a></div></article></div><small><code>.ui-card .ui-k4-e</code></small></div>
+</div>
+
+<h2>X5-B · Testo interattivo vs statico</h2>
+<div class="grid wide"><div class="cell"><span class="code">X5-B</span><div class="demo ui-x5-b" style="display:block"><p class="ui-static">Testo statico: nessun accento, nessun hover.</p><details><summary>About the curriculum</summary><p>The bachelor's and master's programmes are summarised in the cards below.</p></details></div><small><code>.ui-x5-b</code> (details/summary)</small></div></div>
+
+<h2>P7-A · Foto senza crop</h2>
+<div class="grid wide"><div class="cell"><span class="code">P7-A</span><div class="demo ui-p7-a" style="display:grid"><figure><img src="../tests/cryostat/frontpanel.jpeg" alt="Front panel"><figcaption>Front panel</figcaption></figure><figure><img src="../tests/cryostat/backpanel.jpeg" alt="Back panel"><figcaption>Back panel</figcaption></figure></div><small><code>.ui-p7-a</code> — <code>object-fit: contain</code>, 4:3, mai <code>cover</code></small></div></div>
+
+<h2>A6-D · Atomo delle skill (canvas 3D)</h2>
+<p class="note">Riferimento approvato: un elettrone per skill (qui le 6 core skills). Il canvas riceve la lista skill. Effetti speciali per skill (E6-1…E6-6): in attesa di approvazione — vedi <code>tests\decisione-6b-atomi-effetti.html</code>. Qui l'elettrone selezionato è provvisoriamente oro, come in A6-D.</p>
+<div class="grid wide"><div class="cell"><span class="code">A6-D</span><div class="ui-atom"><canvas id="atom" width="420" height="420" aria-label="Atomo con un elettrone per skill"></canvas></div><div class="cap" id="atomCap">Seleziona una skill<small>6 elettroni = 6 skill</small></div><ul class="ui-atom-legend" id="atomLeg"></ul></div></div>
+</div>
+
+<script>
+const ICONS={mail:'<path d="M3 6h18v12H3z"/><path d="m3 7 9 7 9-7"/>',link:'<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3A4 4 0 0 0 11 18.7l1-1"/>',chip:'<rect x="6" y="6" width="12" height="12" rx="1"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>',cap:'<path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11.5V16c3 2.5 9 2.5 12 0v-4.5"/>'};
+const ic=(cls)=>Object.values(ICONS).map(p=>`<span class="ui-ic ${cls}"><svg viewBox="0 0 24 24" aria-hidden="true">${p}</svg></span>`).join("");
+document.getElementById("s1c").innerHTML=ic("ui-s1-c");document.getElementById("s1g").innerHTML=ic("ui-s1-g");
+const root=document.body;
+const flip=()=>root.dataset.theme=root.dataset.theme==="light"?"dark":"light";
+document.querySelectorAll("#themeBtn,.tt").forEach(b=>b.onclick=flip);
+document.querySelectorAll(".ui-n1-e").forEach(s=>s.onclick=e=>{if(e.target.tagName==="BUTTON"){s.querySelectorAll("button").forEach(b=>b.classList.remove("on"));e.target.classList.add("on")}});
+if(location.hash==="#light")root.dataset.theme="light";
+
+/* A6-D: canvas 3D con prospettiva, depth sorting e hit-test (derivato da decisione-6) */
+(function(){
+ const S=["Power electronics","Custom PCB design","Hardware validation","PLC and real-time control","Python","Thermal management and validation"],N=S.length;
+ const cv=document.getElementById("atom"),c=cv.getContext("2d"),cap=document.getElementById("atomCap"),leg=document.getElementById("atomLeg");
+ leg.innerHTML=S.map((s,i)=>`<li><button type="button" data-i="${i}">${i+1}. ${s}</button></li>`).join("");
+ let sel=-1,ang=0,t=0,hit=[];
+ const css=n=>getComputedStyle(root).getPropertyValue(n).trim();
+ const act=i=>{sel=i;leg.querySelectorAll("button").forEach((b,k)=>b.classList.toggle("on",k===i));cap.innerHTML=i<0?`Seleziona una skill<small>${N} elettroni = ${N} skill</small>`:`${i+1}/${N} · ${S[i]}<small>elettrone evidenziato</small>`};
+ leg.querySelectorAll("button").forEach((b,k)=>{b.onmouseenter=b.onfocus=()=>act(k);b.onclick=()=>act(sel===k?-1:k)});
+ const TL=[.5,1.2,-.9];
+ const proj=(o,ph,R)=>{const x=R*Math.cos(ph),y=R*Math.sin(ph)*Math.cos(TL[o]),z=R*Math.sin(ph)*Math.sin(TL[o]),ca=Math.cos(ang),sa=Math.sin(ang),x2=x*ca+z*sa,z2=-x*sa+z*ca,p=500/(500+z2);return{x:210+x2*p,y:210+y*p,z:z2,s:p}};
+ const pos=(i)=>{const o=i%3;return proj(o,Math.floor(i/3)*Math.PI+o+t*(1+o*.25),150)};
+ const pt=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left)*cv.width/r.width,(e.clientY-r.top)*cv.height/r.height]};
+ const find=e=>{const[x,y]=pt(e);return hit.find(h=>Math.hypot(h.x-x,h.y-y)<h.r+6)};
+ cv.onmousemove=e=>{const h=find(e);if(h)act(h.i)};cv.onclick=e=>{const h=find(e);act(h&&h.i!==sel?h.i:-1)};
+ (function f(){t+=sel<0?.01:.002;ang+=sel<0?.004:.0008;c.clearRect(0,0,420,420);c.lineWidth=1.2;c.strokeStyle=css("--line");
+  [0,1,2].forEach(o=>{c.beginPath();for(let k=0;k<=64;k++){const q=proj(o,k/64*2*Math.PI,150);k?c.lineTo(q.x,q.y):c.moveTo(q.x,q.y)}c.stroke()});
+  const L=S.map((s,i)=>({i,...pos(i)})).sort((a,b)=>b.z-a.z);hit=[];
+  c.fillStyle=css("--milestone");c.beginPath();c.arc(210,210,16,0,7);c.fill();
+  L.forEach(e=>{const r=(e.i===sel?17:11)*e.s;c.globalAlpha=.55+.45*e.s/1.4;c.fillStyle=css(e.i===sel?"--milestone":"--mint");c.beginPath();c.arc(e.x,e.y,r,0,7);c.fill();c.globalAlpha=1;
+   if(e.i===sel){c.fillStyle=css("--ink");c.font="700 15px Segoe UI";c.textAlign="center";c.fillText(S[e.i],Math.min(330,Math.max(90,e.x)),e.y-r-8)}hit.push({i:e.i,x:e.x,y:e.y,r})});
+  requestAnimationFrame(f)})();
+})();
+</script>
+</body>
+</html>

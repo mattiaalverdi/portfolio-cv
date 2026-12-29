@@ -341,3 +341,5 @@ La beta 1.1.5 è pronta per il deploy finale. La fonte bachelor resta aperta; la
 - modifica17: sintesi: Quest 2 eseguita e sito pubblicato come beta 1.2.0; creata ui-library e archivio test validati. extended: test6 promosso in src; fatti Home/chip Google/card Daikin/tesi/skills/Beyond work aggiornati dai fatti del PM; pagina R290 test4 integrata in detail-3 con video da src/media; fotogramma quadro aperto estratto con ffmeg (nessun frame senza effetto aria); CSS aggiunto; verifica screenshot Edge headless; video H.264 Main+AAC valido (limite probabile anteprima VS Code).
 
 - modifica18: sintesi: Quest 3 (libreria UI con codici da validare) e q2.1 (sito) eseguite; pubblicata beta 1.2.1. extended: 4 agenti in parallelo su file separati (catalogo componenti, 7 pagine decisione, prompt timeline, modifiche sito); citazione CV in Home in inglese; dati dubbi lasciati come da CV (date bachelor, descrizione Home Daikin).
+
+- modifica19: sintesi: q2.2 e q3.1 integrate, libreria composta e beta 1.2.2 pubblicata. extended: 2 agenti in parallelo (libreria+test atomi / sito); non applicati N1-E, B3-B (nessun elemento pertinente); G1-D e T3-B assegnati per interpretazione.

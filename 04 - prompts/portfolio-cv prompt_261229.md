@@ -209,3 +209,53 @@ alcuni punti che dobbiamo decidere:
    1. considera anche animazioni o interazioni per rendere più chiara la rappresentazione delle skills.
 
 **ESITO Quest 3 e q2.1:** eseguite; sito pubblicato come beta 1.2.1. Libreria: `05 - ui-library\tests\catalogo-componenti.html` e `decisioni-indice.html` (codici F1-A, V2-A, T3-A, K4-A, X5-A, A6-A, P7-A ecc.), `timeline\PROMPT_TIMELINE.md`. Aperti: date bachelor (Jun/Jul 2021), descrizione Home Daikin ('Three-motor drive'), link tesi UNIPD.
+
+
+#### q2.2
+centra l'immagine con la scritta sottostante.![1798565081292](image/portfolio-cvprompt_261229/1798565081292.png)
+
+![1798565124135](image/portfolio-cvprompt_261229/1798565124135.png)
+distanza tra titolo e testo non compattata come nelle altre sezioni.
+
+ho aggiunto l'immagine che voglio per la master thesi. voglio la frontpanel.jpeg.
+poi nella tesi inserisci sia frontpanel che backpanel. che sono il quadro elettrico finito.
+
+
+#### q3.1
+scelte approvate di stile
+
+catalogo-componenti:
+- R1: A, E, F, J
+- C2: A, B( ma senza l'interno verde solo contorno oro), E
+- B1: c
+- B2: C
+- B3: B
+- B4: B
+- S1: C e G (ma a tono chiaro si vede poco il quadrato di contorno)
+- L1 A
+- E1: A e G
+- G1: D
+- G2: D
+- G3: A (naturalmente del colore del ramo parallelo)
+- T1: C
+- F1: A
+- M1: E
+- N1: E
+- V1: A
+  
+decisione-1-font: attuale
+decisione-2-versione: V2-A
+decisione-3-transizioni: T3-B (voglio vedere nel contesto al caso torniamo a come prima)
+decisione-4-timeline-card: K4-E
+decisione-5-testo-interattivo: X5-B
+decisione-6-skills-atomo: molto bella la A6-D che scelgo come riferimento per le rappresentazioni grafiche degli atomi nelle skills però vorrei che ad ogni skills l'elettrone che si illumina faccia un effetto speciale diverso e riconoscibile., altrimenti se lo colori di giallo:
+1. è uguale all'atomo, quindi non si distingue.
+2. è uguale a tutti gli altri elettroni, quindi non si distingue e non ha senso, fai una proposta di 6 effetti speciali diversi con colorazione diversa e animazioni riconoscibili.
+3. in tema chiaro deve avere la stessa palette colori degli atomi nei libri di scuola, rossi e grigi.
+
+decisione-7-foto: le foto dei progetti erano già state validate con la 1.2.1.
+
+procedi con la composizione della libreria e rimane aperto il solo test degli atomi. 
+nel mentre procedi a implementare sul sito le variazioni e fai la 1.2.2.
+
+**ESITO q2.2 e q3.1:** eseguite; sito pubblicato come beta 1.2.2; libreria composta in `05 - ui-library\libreria\`; aperto il test atomi `tests\decisione-6b-atomi-effetti.html` (E6-1..6). Da confermare: posizione di G1-D e T3-B, N1-E/B3-B/S1 non applicati (nessun elemento pertinente).

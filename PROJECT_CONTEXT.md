@@ -173,3 +173,5 @@ Fonti: `CHANGE_LOG.md`, `01 - log/SESSION_LOG.md`, prompt log.
 - 1.2.0 = test6 promosso in `src` + Quest 2 (pagina R290 in detail-3, media in `src/media`). Nuove cartelle: `05 - ui-library`, `06 - archivio-test-validati`. Le sezioni sopra con 1.1.x sono storiche.
 
 - 30/12 (29/12 sera): beta 1.2.1 pubblicata (q2.1 + libreria Quest 3).
+
+- 29/12 sera: beta 1.2.2 pubblicata (q2.2 + stili q3.1); libreria in 05 - ui-library\libreria.

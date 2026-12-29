@@ -1641,3 +1641,96 @@ body[data-theme="light"] .key-badge { color: #fff; }
   .theme-toggle { width: 2.75rem; height: 2.75rem; flex: 0 0 auto; font-size: 1.1rem; position: sticky; right: 0; z-index: 2; background: var(--panel); box-shadow: -0.6rem 0 0.6rem var(--panel); }
   .site-header nav button { min-height: 2.75rem; }
 }
+
+/* ===== Beta 1.2.2: stili approvati dalla libreria UI (05 - ui-library) ===== */
+:root { --gold: #ffd166; --on-gold: #211600; --onm: #211600; --on-lilac: #12102a; --tint-m: rgba(137, 240, 208, 0.14); --tint-l: rgba(166, 154, 255, 0.14); --tint-g: rgba(255, 209, 102, 0.12); }
+body[data-theme="light"] { --gold: #8a5a00; --on-gold: #fff; --onm: #fff; --on-lilac: #fff; --tint-m: rgba(6, 107, 87, 0.1); --tint-l: rgba(99, 88, 190, 0.1); --tint-g: rgba(138, 90, 0, 0.1); }
+
+/* Home: foto e citazione centrate sulla stessa verticale */
+.hero .profile-portrait { justify-self: center; }
+.life-quote { justify-self: center; }
+@media (max-width: 800px) { .hero .profile-portrait { justify-self: center; } .life-quote { justify-self: stretch; } }
+
+/* Titolo e testo introduttivo compatti anche in Education */
+.education-section .section-heading .section-lede { margin-top: 0; }
+
+/* V2-A: versione nell'header, a destra della navigazione. V1-A: tag "BETA" nell'avviso */
+.site-header .beta-label { order: 3; padding: 0.15rem 0.6rem; border: 1px solid var(--lilac); border-radius: 99px; background: transparent; color: var(--lilac); font: 600 0.75rem ui-monospace, "SFMono-Regular", Consolas, monospace; letter-spacing: 0.04em; white-space: nowrap; }
+.beta-banner { border: 1px solid var(--gold); background: var(--tint-g); }
+.beta-banner::before { content: "BETA"; flex: 0 0 auto; padding: 0.15rem 0.5rem; border: 1px solid var(--mint); border-radius: 4px; color: var(--mint); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; }
+
+/* M1-E: tasto tema */
+.theme-toggle { width: auto; height: auto; min-height: 2.75rem; min-width: 2.75rem; grid-auto-flow: column; gap: 0.4rem; padding: 0 0.8rem !important; border: 1.5px solid var(--line) !important; border-radius: 10px; font-size: 0.85rem !important; }
+.theme-toggle:hover { border-color: var(--mint) !important; }
+
+/* B1-C: bottoni con profondita'. T3-B: bottoni di passaggio tra sezioni, pillola lilla */
+.button { border-radius: 10px; box-shadow: 0 4px 0 rgba(0, 0, 0, 0.28); transition: transform 120ms ease, box-shadow 120ms ease, background-color 180ms ease, border-color 180ms ease; }
+.button:active { transform: translateY(3px); box-shadow: 0 1px 0 rgba(0, 0, 0, 0.28); }
+.button-quiet:hover { border-color: var(--mint); background: var(--tint-m); }
+.button-primary, .button-primary:hover { border-radius: 99px; border: 1px solid var(--lilac); background: transparent; color: var(--lilac); box-shadow: none; }
+.button-primary:hover { background: var(--tint-l); transform: translateY(-2px); }
+.button-primary:active { transform: translateY(0); }
+/* B4-B: link esterno con contorno e freccia ↗ */
+.button-quiet[target="_blank"] { border: 1.5px solid var(--mint); background: transparent; box-shadow: none; color: var(--mint); }
+/* F1-A: freccia semplice */
+.button > span[aria-hidden], .text-link > span[aria-hidden] { color: var(--mint); font-size: 1.4rem; line-height: 1; }
+.button-primary > span[aria-hidden] { color: var(--lilac); }
+/* B2-C: link testuale sottolineato */
+.text-link, .card-link, .inline-link { color: var(--mint); text-decoration: underline; text-underline-offset: 0.25em; }
+
+/* R1: riquadri informativi */
+.fact.is-static { border-left: 3px solid var(--line); }
+.home-personal { border-left: 4px solid var(--lilac); background: var(--tint-l); }
+.cert-detail { padding: 0.7rem 0 0.7rem; border-top: 3px solid var(--mint); border-bottom: 1px solid var(--line); }
+
+/* C2: riquadri cliccabili */
+.fact.is-link { border-color: var(--line); }
+.fact.is-link > a::after { content: none; }
+.project-card.project-trigger::after { display: inline-block; padding: 0.4rem 0.9rem; border: 1px solid var(--gold); border-radius: 8px; color: var(--gold); }
+.project-card.project-trigger:hover { border-color: var(--gold); }
+.card-projects .card-link { border-color: var(--gold); }
+.card-projects .card-link:hover { background: transparent; border-color: var(--gold); }
+.card-projects .proj-go { color: var(--gold); }
+.education-card:has(a) { border-width: 0 0 0 4px; border-left-color: var(--mint); border-radius: 0 4px 4px 0; }
+
+/* L1-A: etichette con pallino */
+.eyebrow:not(:has(.status-dot))::before, .cert-label::before, .life-quote-label::before { content: ""; display: inline-block; width: 0.55rem; height: 0.55rem; margin-right: 0.45rem; border-radius: 50%; background: var(--mint); opacity: 0.55; vertical-align: 0.05em; }
+
+/* E1: chip e badge */
+.type-badge { background: var(--panel); border: 1px solid var(--line); color: var(--ink); }
+.cert-chip { display: inline-flex; align-items: center; gap: 0.45rem; }
+.cert-chip::after { content: "\25BE"; transition: transform 150ms ease; }
+.cert-chip[aria-expanded="true"]::after { transform: rotate(180deg); }
+
+/* G1-D: tappa chiave. K4-E: la fascia oro e' il badge in testa alla card */
+.key-badge { display: block; margin: 0; background: var(--gold); border-color: var(--gold); color: var(--on-gold); border-radius: 4px 14px 4px 14px; }
+.key-badge::before { content: "\2726\00a0"; }
+.metro-card.is-key { position: relative; padding-top: 2.4rem; box-shadow: none; border-color: var(--line); border-left: 3px solid var(--gold); }
+.metro-card.is-key > .key-badge { position: absolute; top: -1px; left: -3px; right: -1px; margin: 0; padding: 0.4rem 1.1rem; border-radius: 9px 9px 0 0; text-align: left; letter-spacing: 0.1em; }
+.metro-card.is-key .card-link:not(.x) { color: var(--mint); }
+
+/* G2-D: badge "Now" con pallino pulsante. G3-A: stato "In progress" nel colore del ramo parallelo (lilla) */
+.now-badge { display: inline-flex; align-items: center; gap: 0.45rem; background: var(--panel); border: 1px solid var(--line); color: var(--ink); }
+.now-badge::before { content: ""; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--mint); animation: pulse122 1.6s ease-in-out infinite; }
+@keyframes pulse122 { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.35; transform: scale(0.7); } }
+@media (prefers-reduced-motion: reduce) { .now-badge::before { animation: none; } }
+.status-chip, body[data-theme="light"] .status-chip { background: var(--lilac); border-color: var(--lilac); color: var(--on-lilac); }
+
+/* T1-C: tag con barra laterale */
+.tag-row span { border: 0; border-left: 3px solid var(--mint); border-radius: 0 4px 4px 0; background: var(--panel); color: var(--ink); padding: 0.2rem 0.6rem; }
+
+/* X5-B: testo interattivo con bordo e chevron */
+.course-details > summary, .thesis-page details > summary { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 2.75rem; padding: 0 1rem; border: 1.5px solid var(--mint); border-radius: 8px; color: var(--mint); font-weight: 700; cursor: pointer; }
+.course-details > summary::before, .thesis-page details > summary::before { content: none; }
+.course-details > summary::after, .thesis-page details > summary::after { content: "\25BE"; transition: transform 150ms ease; }
+.course-details[open] > summary::after, .thesis-page details[open] > summary::after { transform: rotate(180deg); }
+.course-details > summary:hover, .thesis-page details > summary:hover { background: var(--tint-m); }
+.thesis-page details > summary { margin: 0.5rem 0; }
+
+@media (max-width: 800px) {
+  .site-header { flex-wrap: wrap; gap: 0.4rem; padding-block: 0.5rem; }
+  .theme-toggle .theme-text { display: none; }
+  .theme-toggle { padding: 0 !important; }
+}
+body[data-theme="light"] .button-primary, body[data-theme="light"] .button-primary:hover { color: var(--lilac); background: transparent; }
+body[data-theme="light"] .button-primary:hover { background: var(--tint-l); }

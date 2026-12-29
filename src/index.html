@@ -14,6 +14,7 @@
 
     <header class="site-header">
       <a class="wordmark" href="#home" data-panel="home" aria-label="Mattia Alverdi, home"><svg class="logo-mark" viewBox="0 0 100 100" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 72V34L34 62" stroke="#a69aff" stroke-width="8"/><path d="M34 62L50 30L66 62" stroke="#89f0d0" stroke-width="8"/><circle cx="50" cy="50" r="6" fill="#ffd24a"/></svg><b>M<span>.</span>A<span>.</span></b></a>
+      <span class="beta-label" data-content-key="beta.label" title="Beta preview">BETA 1.2.2</span>
       <nav aria-label="Main navigation">
         <button type="button" data-panel="home" aria-current="page" data-content-key="nav.home">Home</button>
         <button type="button" data-panel="timeline" data-content-key="nav.timeline">Timeline</button>
@@ -23,7 +24,7 @@
         <button type="button" data-panel="beyond" data-content-key="nav.beyond">Beyond work</button>
         <button type="button" data-panel="connect" data-content-key="nav.connect">Contact</button>
         <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch to light theme" aria-pressed="false">
-          <span aria-hidden="true">☀</span>
+          <span aria-hidden="true">◐</span><span class="theme-text">Theme</span>
         </button>
       </nav>
     </header>
@@ -31,7 +32,6 @@
     <main id="main" class="panel-stack" tabindex="-1">
       <section class="hero section-shell panel is-active" id="home" data-panel-view="home" aria-labelledby="hero-title">
         <aside class="beta-banner" role="note" aria-label="Beta preview notice">
-          <span class="beta-label" data-content-key="beta.label">BETA 1.2.1</span>
           <p data-content-key="beta.notice">This portfolio is a beta preview and is still being reviewed.</p>
         </aside>
         <div class="hero-copy">
@@ -193,7 +193,7 @@ The legend below explains the lines and branches, with the matching details.</p>
             </div>
           </a>
           <a class="project-card thesis-card project-trigger" href="#detail-2" data-panel="detail-2" aria-label="Open master thesis details">
-            <img class="project-thumb" src="img/thesis/fig2_7.png" alt="Cryostat of the QUAX experiment, the setting of the master’s thesis" loading="lazy">
+            <img class="project-thumb" src="img/thesis/frontpanel.jpeg" alt="Finished automation panel with the Siemens HMI, built for the master’s thesis" loading="lazy">
             <div class="project-topline">
               <span class="project-number">02</span>
               <span class="type-badge" data-content-key="projects.type.thesis">Thesis</span>
@@ -246,8 +246,8 @@ Photos and details will follow.</p>
         <div class="section-heading">
           <p class="eyebrow" data-content-key="education.eyebrow">04 / Education</p>
           <h2 id="education-title" data-content-key="education.title">A foundation in mechatronics.</h2>
+          <p class="section-lede" data-content-key="education.intro">Three steps in one direction: a technical diploma in electronics, then bachelor’s and master’s degrees in Mechatronics Engineering, moving from the basics of electronics to drives and real-time control.</p>
         </div>
-        <p class="section-lede" data-content-key="education.intro">Three steps in one direction: a technical diploma in electronics, then bachelor’s and master’s degrees in Mechatronics Engineering, moving from the basics of electronics to drives and real-time control.</p>
         <div class="education-cards">
           <article class="timeline-card education-card"><p class="timeline-type" data-content-key="education.diploma.type">2013 — 2018 · Diploma</p><h3 data-content-key="education.diploma.title">Electronics and Electrotechnology</h3><p data-content-key="education.diploma.description">G. Marconi Technical Institute, Padua.</p><p><strong>Thesis:</strong> LEGO elevator model controlled by Ladder programmable logic.</p></article>
           <article class="timeline-card education-card"><p class="timeline-type" data-content-key="education.bachelor.type">2018 — 2021 · Bachelor’s degree</p><h3 data-content-key="education.bachelor.title">Mechatronics Engineering</h3><p>University of Padua.</p><details class="course-details"><summary data-content-key="education.subjects.toggle">Show subjects</summary><div class="course-years"><h4 class="course-year">Year 1</h4><ul class="subject-list"><li><span class="code">IN10100190</span> Mathematical Analysis 1</li><li><span class="code">INP7078339</span> General Physics</li><li><span class="code">IN08122537</span> Fundamentals of Linear Algebra and Geometry</li><li><span class="code">INP7078338</span> Fundamentals of Mathematical Analysis 2</li><li><span class="code">IN18103361</span> Fundamentals of Computer Science</li><li><span class="code">INP7078358</span> Elements of Metallurgy</li></ul><h4 class="course-year">Year 2</h4><ul class="subject-list"><li><span class="code">IN08101661</span> Automatic Control</li><li><span class="code">IN09111793</span> Analog Electronics</li><li><span class="code">IN19102562</span> Electrical Engineering</li><li><span class="code">IN12103169</span> Technical Physics</li><li><span class="code">INP7078637</span> Fundamentals of Structural Design</li><li><span class="code">INP7078397</span> Applied Mechanics of Machines</li><li><span class="code">INO2043715</span> Signals and Systems</li></ul><h4 class="course-year">Year 3</h4><ul class="subject-list"><li><span class="code">INP7078641</span> Industrial Controllers and Communication Networks</li><li><span class="code">INM0017897</span> Business Economics and Organisation</li><li><span class="code">IN08103834</span> Mechanical Plants</li><li><span class="code">INP7078577</span> Electrical Machines and Drives</li><li><span class="code">IN01121789</span> Measurements for Automation</li><li><span class="code">INO2043057</span> Electrical Safety in Mechatronic Systems</li><li><span class="code">INP8084618</span> Digital Circuit Theory, Microcontrollers and DSP (integrated course)</li></ul><h4 class="course-year">Other</h4><ul class="subject-list"><li><span class="code">INN1031400</span> English language B2 (receptive skills)</li><li><span class="code">INM0014874</span> Final exam</li></ul></div></details><p><strong>Thesis:</strong> <a class="inline-link" href="#detail-1" data-panel="detail-1">Characterization of a drone’s thruster →</a></p></article>
@@ -393,6 +393,10 @@ Photos and details will follow.</p>
 <div class="grid">
 <figure><img loading="lazy" src="img/thesis/fig3_23.png" alt="3D model of the automation cabinet"><figcaption>3D model of the automation cabinet (Fig. 3.23).</figcaption></figure>
 <figure><img loading="lazy" src="img/thesis/fig5_1.png" alt="HMI mounted in the automation cabinet"><figcaption>The finished cabinet with the HMI installed (Fig. 5.1).</figcaption></figure>
+</div>
+<div class="grid">
+<figure><img loading="lazy" src="img/thesis/frontpanel.jpeg" alt="Front of the finished automation panel"><figcaption>The finished electrical panel, front.</figcaption></figure>
+<figure><img loading="lazy" src="img/thesis/backpanel.jpeg" alt="Rear of the finished automation panel"><figcaption>The finished electrical panel, rear.</figcaption></figure>
 </div>
 
 <h2 id="m-s4"><span>04 · SOFTWARE</span>Safety first, then automation</h2>
@@ -677,12 +681,10 @@ The pond is a small engineering project: I work on it with the turtles’ enviro
       document.body.dataset.theme = initialTheme;
 
       const themeToggle = document.getElementById("theme-toggle");
-      const themeSymbol = themeToggle.querySelector("span");
       function updateThemeControl() {
         const isLight = document.body.dataset.theme === "light";
         themeToggle.setAttribute("aria-pressed", String(isLight));
         themeToggle.setAttribute("aria-label", isLight ? "Switch to dark theme" : "Switch to light theme");
-        themeSymbol.textContent = isLight ? "☾" : "☀";
       }
       updateThemeControl();
       themeToggle.addEventListener("click", () => {
