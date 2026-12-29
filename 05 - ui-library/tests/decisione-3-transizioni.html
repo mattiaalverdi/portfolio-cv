@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Decisione 3 — Riquadri di passaggio tra sezioni</title>
+<style>
+:root{--ink:#f3f5ff;--muted:#a7aec4;--base:#0b1020;--panel:#11182a;--line:rgba(191,204,238,.2);--mint:#89f0d0;--lilac:#a69aff;--milestone:#ffd166;--onmint:#07120f}
+body[data-theme=light]{--ink:#0b1020;--muted:#46516b;--base:#edf3f1;--panel:#f8fbfa;--line:rgba(43,67,82,.2);--mint:#066b57;--lilac:#6358be;--milestone:#8a5a00;--onmint:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--base);color:var(--ink);font:16px/1.6 "Segoe UI",Arial,sans-serif;overflow-x:hidden}
+.bar{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;padding:1rem 1.25rem;border-bottom:1px solid var(--line)}
+.bar h1{font-size:1.2rem;margin:0}
+.toggle{min-width:44px;min-height:44px;padding:0 1rem;border:1px solid var(--mint);background:transparent;color:var(--mint);border-radius:8px;font:inherit;cursor:pointer}
+main{max-width:1250px;margin:0 auto;padding:1.25rem}
+.note{color:var(--muted);max-width:75ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:1rem}
+.mock{border:1px solid var(--line);border-radius:10px;background:var(--panel);padding:1rem;min-width:0}
+.mock>p{margin:0 0 .8rem;color:var(--muted);font-size:.85rem}
+.code{display:inline-block;background:var(--milestone);color:#111;font:700 .85rem monospace;padding:.1rem .55rem;border-radius:99px;margin-right:.5rem}
+.row{display:flex;flex-wrap:wrap;gap:.7rem}
+.row a,.nav a{display:inline-flex;align-items:center;gap:.6rem;min-height:44px;padding:.55rem 1rem;text-decoration:none;font-weight:700;color:var(--ink);cursor:pointer}
+a:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+/* A attuale: pieno + contorno */
+.A a{border:1px solid var(--line);border-radius:6px;background:transparent}
+.A a.p{background:var(--mint);color:var(--onmint);border-color:var(--mint)}
+.A a:hover{border-color:var(--mint)}
+/* B pillole */
+.B a{border-radius:99px;border:1px solid var(--lilac);color:var(--lilac)}
+.B a.p{background:var(--lilac);color:#0b1020}
+.B a:hover{transform:translateY(-2px)}
+/* C bordo spesso con angolo tagliato */
+.C a{border:2px solid var(--mint);color:var(--mint);clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,12px 100%,0 calc(100% - 12px));background:transparent;letter-spacing:.04em}
+.C a.p{background:var(--mint);color:var(--onmint)}
+.C a:hover{background:color-mix(in srgb,var(--mint) 20%,transparent)}
+/* D blocchi di sezione grandi tipo "prossima sezione" */
+.D .blk{display:flex;align-items:center;justify-content:space-between;gap:1rem;width:100%;border:1px solid var(--line);border-left:5px solid var(--mint);border-radius:8px;padding:1rem;text-decoration:none;color:var(--ink);background:var(--base);min-height:64px;margin-bottom:.6rem}
+.D .blk small{display:block;color:var(--muted);font-weight:400}
+.D .blk b{font-size:1.05rem}
+.D .blk span{font-size:1.6rem;color:var(--mint)}
+.D .blk:hover{background:color-mix(in srgb,var(--mint) 12%,var(--base))}
+/* E testo con linea + freccia (minimal) */
+.E a{border:0;border-bottom:2px solid var(--mint);padding:.55rem .2rem;border-radius:0}
+.E a:hover{gap:1.1rem}
+.E a.p{color:var(--mint)}
+/* F icona circolare sopra etichetta */
+.F a{flex-direction:column;gap:.3rem;border:1px solid var(--line);border-radius:12px;padding:.8rem 1.2rem;min-width:130px;text-align:center}
+.F a i{font-style:normal;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--mint);color:var(--onmint);font-size:1.2rem}
+.F a:hover{border-color:var(--mint)}
+</style>
+</head>
+<body data-theme="dark">
+<div class="bar"><h1>Decisione 3 — Riquadri di passaggio tra sezioni (T3-A … T3-F)</h1><button class="toggle" id="t" type="button" aria-label="Tema chiaro/scuro">☀ / ☾ Tema</button></div>
+<main>
+<p class="note">Sono i pulsanti di passaggio visti nella tua immagine (Explore my journey / Connect on LinkedIn / Download CV). T3-A è lo stile attuale. Ogni variante mostra il pulsante primario e due secondari (interno, esterno, download).</p>
+<div class="grid" id="g"></div>
+</main>
+<script>
+const set=(cls,html)=>`<div class="${cls}">${html}</div>`;
+const three=(a,b,c)=>`<div class="row"><a class="p" href="#">Explore my journey ${a}</a><a href="#">Connect on LinkedIn ${b}</a><a href="#">Download CV (PDF) ${c}</a></div>`;
+const blocks=`<a class="blk" href="#"><div><small>Prossima sezione · 02 / Timeline</small><b>Explore my journey</b></div><span>↓</span></a><a class="blk" href="#"><div><small>Link esterno</small><b>Connect on LinkedIn</b></div><span>↗</span></a><a class="blk" href="#"><div><small>File PDF</small><b>Download CV</b></div><span>⇩</span></a>`;
+const icons=`<div class="row"><a class="p" href="#"><i>↓</i>Explore my journey</a><a href="#"><i>↗</i>LinkedIn</a><a href="#"><i>⇩</i>CV (PDF)</a></div>`;
+const v=[["T3-A","Attuale: primario pieno, secondari a contorno",set("A",three("↓","↗","↓"))],
+["T3-B","Pillole arrotondate in lilla",set("B",three("↓","↗","↓"))],
+["T3-C","Angoli tagliati, bordo spesso (tecnico)",set("C",three("↓","↗","↓"))],
+["T3-D","Blocchi larghi con sottotitolo e filetto laterale",set("D",blocks)],
+["T3-E","Solo testo con sottolineatura (minimale)",set("E",three("→","↗","↓"))],
+["T3-F","Icona circolare sopra etichetta",set("F",icons)]];
+document.getElementById("g").innerHTML=v.map(([c,d,h])=>`<div class="mock"><p><span class="code">${c}</span>${d}</p>${h}</div>`).join("");
+document.getElementById("t").onclick=()=>document.body.dataset.theme=document.body.dataset.theme==="dark"?"light":"dark";
+</script>
+</body>
+</html>

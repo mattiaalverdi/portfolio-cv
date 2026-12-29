@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Decisione 7 — Foto dei progetti</title>
+<style>
+:root{--ink:#f3f5ff;--muted:#a7aec4;--base:#0b1020;--panel:#11182a;--line:rgba(191,204,238,.25);--mint:#89f0d0;--lilac:#a69aff;--milestone:#ffd166;--onm:#111;--shot:#fff}
+body[data-theme=light]{--ink:#0b1020;--muted:#46516b;--base:#edf3f1;--panel:#f8fbfa;--line:rgba(43,67,82,.28);--mint:#066b57;--lilac:#6358be;--milestone:#8a5a00;--onm:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--base);color:var(--ink);font:16px/1.6 "Segoe UI",Arial,sans-serif;overflow-x:hidden}
+.bar{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;padding:1rem 1.25rem;border-bottom:1px solid var(--line)}
+.bar h1{font-size:1.2rem;margin:0}
+.toggle{min-width:44px;min-height:44px;padding:0 1rem;border:1px solid var(--mint);background:transparent;color:var(--mint);border-radius:8px;font:inherit;cursor:pointer}
+main{max-width:1250px;margin:0 auto;padding:1.25rem}
+.note{color:var(--muted);max-width:80ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:1rem}
+.set{border:1px solid var(--line);border-radius:10px;padding:1rem;background:var(--panel);min-width:0}
+.set>p.l{margin:0 0 .8rem;color:var(--muted);font-size:.85rem}
+.code{display:inline-block;background:var(--milestone);color:var(--onm);font:700 .85rem monospace;padding:.1rem .55rem;border-radius:99px;margin-right:.5rem}
+figure{margin:0;min-width:0}
+figcaption{color:var(--muted);font-size:.85rem;margin-top:.35rem}
+img{display:block;max-width:100%}
+.ph{background:#fff}
+/* A: contain, riquadro 4:3 con fondo neutro, nessun crop */
+.A figure img{width:100%;aspect-ratio:4/3;object-fit:contain;background:#f4f6f8;border:1px solid var(--line);border-radius:8px}
+.A .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.7rem}
+/* B: dimensione naturale, altezza libera (nessun riquadro forzato) */
+.B .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.8rem;align-items:start}
+.B img{width:100%;height:auto;border-radius:8px;border:1px solid var(--line)}
+/* C: foto principale grande + miniature (click per cambiare) */
+.C .main{background:#f4f6f8;border:1px solid var(--line);border-radius:8px;padding:.5rem}
+.C .main img{width:100%;height:auto;max-height:340px;object-fit:contain;margin:auto}
+.C .th{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.6rem}
+.C .th button{width:64px;height:64px;min-width:44px;min-height:44px;padding:2px;border:2px solid var(--line);border-radius:6px;background:#f4f6f8;cursor:pointer}
+.C .th button.on{border-color:var(--milestone)}
+.C .th img{width:100%;height:100%;object-fit:contain}
+/* D: contain con sfondo sfocato della stessa foto (riempie senza tagliare) */
+.D .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.8rem}
+.D .fr{position:relative;aspect-ratio:16/10;border-radius:8px;overflow:hidden;border:1px solid var(--line);background:#222}
+.D .fr .bg{position:absolute;inset:-10%;background-size:cover;background-position:center;filter:blur(18px) brightness(.7)}
+.D .fr img{position:relative;width:100%;height:100%;object-fit:contain}
+/* E: lightbox al click, mostra foto intera */
+.E .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:.7rem}
+.E button.zoom{border:1px solid var(--mint);border-radius:8px;background:#f4f6f8;padding:4px;cursor:zoom-in;min-height:44px}
+.E button.zoom img{width:100%;aspect-ratio:1/1;object-fit:contain}
+.E button.zoom:after{content:"⤢ ingrandisci";display:block;color:#036;font-size:.75rem;text-align:center}
+dialog{max-width:min(96vw,1100px);width:100%;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink);padding:1rem}
+dialog::backdrop{background:rgba(0,0,0,.7)}
+dialog img{width:100%;max-height:75vh;object-fit:contain;background:#f4f6f8}
+dialog button{min-height:44px;min-width:44px;margin-top:.6rem;border:1px solid var(--mint);background:transparent;color:var(--mint);border-radius:8px;font:inherit;cursor:pointer}
+</style>
+</head>
+<body data-theme="dark">
+<div class="bar"><h1>Decisione 7 — Foto senza crop (P7-A … P7-E)</h1><button class="toggle" id="t" type="button" aria-label="Tema chiaro/scuro">☀ / ☾ Tema</button></div>
+<main>
+<p class="note">Foto da <code>src\img\thesis</code>, <code>src\img\daikin</code> e <code>src\img\bachelor</code> (drone). Nessuna usa <code>object-fit: cover</code>: la foto resta intera. Didascalia sotto ogni foto = cosa rappresenta (nome file; la didascalia definitiva da validare col PM).</p>
+<div class="grid" id="g"></div>
+<dialog id="dlg"><img id="dimg" alt=""><br><button type="button" id="dx">Chiudi ✕</button></dialog>
+</main>
+<script>
+const R="../../src/img/";
+const P=[["thesis/fig2_7.png","Tesi · fig2_7 (criostato)"],["thesis/fig3_23.png","Tesi · fig3_23"],["thesis/fig5_1.png","Tesi · fig5_1"],["daikin/quadro-aperto.jpg","Daikin · quadro aperto"],["bachelor/drone.jpg","Triennale · drone"],["bachelor/full_setup.jpg","Triennale · setup completo"]];
+const fig=(p,cls="")=>`<figure class="${cls}"><img src="${R+p[0]}" alt="${p[1]}" loading="lazy"><figcaption>${p[1]}</figcaption></figure>`;
+const sets=[];
+sets.push(["P7-A","object-fit: contain in riquadro 4:3, fondo neutro (griglia regolare, nessun crop)",`<div class="A"><div class="row">${P.map(p=>fig(p)).join("")}</div></div>`]);
+sets.push(["P7-B","Proporzioni native: larghezza fissa, altezza automatica (nessun riquadro)",`<div class="B"><div class="row">${P.slice(0,4).map(p=>fig(p)).join("")}</div></div>`]);
+sets.push(["P7-C","Foto grande + miniature selezionabili (galleria)",`<div class="C"><div class="main"><img id="cm" src="${R+P[0][0]}" alt="${P[0][1]}"></div><p id="cc" style="color:var(--muted);font-size:.85rem;margin:.3rem 0">${P[0][1]}</p><div class="th">${P.map((p,i)=>`<button type="button" data-i="${i}" class="${i?"":"on"}" aria-label="${p[1]}"><img src="${R+p[0]}" alt=""></button>`).join("")}</div></div>`]);
+sets.push(["P7-D","Contain su sfondo sfocato della stessa foto (riquadro 16:10 pieno, foto intera)",`<div class="D"><div class="row">${P.slice(2,6).map(p=>`<figure><div class="fr"><div class="bg" style="background-image:url('${R+p[0]}')"></div><img src="${R+p[0]}" alt="${p[1]}"></div><figcaption>${p[1]}</figcaption></figure>`).join("")}</div></div>`]);
+sets.push(["P7-E","Miniatura quadrata intera + lightbox al click per vedere il dettaglio",`<div class="E"><div class="row">${P.map((p,i)=>`<figure><button type="button" class="zoom" data-i="${i}" aria-label="Ingrandisci ${p[1]}"><img src="${R+p[0]}" alt="${p[1]}"></button><figcaption>${p[1]}</figcaption></figure>`).join("")}</div></div>`]);
+document.getElementById("g").innerHTML=sets.map(([c,d,h])=>`<div class="set"><p class="l"><span class="code">${c}</span>${d}</p>${h}</div>`).join("");
+document.querySelectorAll(".C .th button").forEach(b=>b.onclick=()=>{const p=P[b.dataset.i];cm.src=R+p[0];cm.alt=p[1];cc.textContent=p[1];document.querySelectorAll(".C .th button").forEach(x=>x.classList.toggle("on",x===b))});
+document.querySelectorAll(".E .zoom").forEach(b=>b.onclick=()=>{const p=P[b.dataset.i];dimg.src=R+p[0];dimg.alt=p[1];dlg.showModal()});
+dx.onclick=()=>dlg.close();dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
+document.getElementById("t").onclick=()=>document.body.dataset.theme=document.body.dataset.theme==="dark"?"light":"dark";
+</script>
+</body>
+</html>

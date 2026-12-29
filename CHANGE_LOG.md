@@ -1,5 +1,12 @@
 # CHANGE LOG — NewCVStructure
 
+## Iterazione 26 — 2026-12-29
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| MOD | `src/index.html`, `src/styles.css`, `src/source/content/content.json` | Beta 1.2.1: feedback q2.1 (home, citazione, projects, education, skills, beyond work, bottone tema mobile). |
+| CREA | `05 - ui-library/tests/catalogo-componenti.html`, `decisione-1..7-*.html`, `decisioni-indice.html` | Quest 3: catalogo con codici e test delle decisioni. |
+| CREA | `05 - ui-library/timeline/PROMPT_TIMELINE.md` | Prompt sorgente della timeline. |
 ## Iterazione 25 — 2026-12-29
 
 | Azione | File / Percorso | Note |

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Decisione 1 — Font</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Space+Grotesk:wght@400;600;700&family=IBM+Plex+Sans:wght@400;600;700&family=Manrope:wght@400;600;800&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#f3f5ff;--muted:#a7aec4;--base:#0b1020;--panel:#11182a;--line:rgba(191,204,238,.2);--mint:#89f0d0;--lilac:#a69aff;--milestone:#ffd166}
+body[data-theme=light]{--ink:#0b1020;--muted:#46516b;--base:#edf3f1;--panel:#f8fbfa;--line:rgba(43,67,82,.2);--mint:#066b57;--lilac:#6358be;--milestone:#8a5a00}
+*{box-sizing:border-box}
+body{margin:0;background:var(--base);color:var(--ink);font:16px/1.6 "Segoe UI",Arial,sans-serif;overflow-x:hidden}
+header{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;padding:1rem 1.25rem;border-bottom:1px solid var(--line)}
+header h1{font-size:1.2rem;margin:0}
+.toggle{min-width:44px;min-height:44px;padding:0 1rem;border:1px solid var(--mint);background:transparent;color:var(--mint);border-radius:8px;font:inherit;cursor:pointer}
+main{max-width:1200px;margin:0 auto;padding:1.25rem}
+.note{color:var(--muted);max-width:70ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:1rem}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:1.25rem;min-width:0}
+.code{display:inline-block;background:var(--milestone);color:#111;font:700 .85rem monospace;padding:.15rem .6rem;border-radius:99px}
+.name{color:var(--muted);font:.85rem monospace;margin-left:.5rem}
+.eyebrow{color:var(--mint);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;margin:.9rem 0 .2rem}
+.card h2{font-size:1.7rem;line-height:1.15;margin:.2rem 0 .6rem}
+.card h3{margin:.8rem 0 .2rem;font-size:1.05rem}
+.card p{margin:.3rem 0;color:var(--muted)}
+.num{font-variant-numeric:tabular-nums;color:var(--ink)}
+.f-a{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif}
+.f-b{font-family:"Inter","Segoe UI",sans-serif}
+.f-c{font-family:"Space Grotesk","Segoe UI",sans-serif}
+.f-d{font-family:"IBM Plex Sans","Segoe UI",sans-serif}
+.f-e{font-family:"Manrope","Segoe UI",sans-serif}
+.f-f{font-family:"Sora","Segoe UI",sans-serif}
+</style>
+</head>
+<body data-theme="dark">
+<header><h1>Decisione 1 — Font (codici F1-A … F1-F)</h1><button class="toggle" id="t" type="button" aria-label="Tema chiaro/scuro">☀ / ☾ Tema</button></header>
+<main>
+<p class="note">Stesso testo, stessi pesi, sei font. F1-A è l'attuale (Segoe UI). Gli altri sono Google Fonts caricati via link: se offline si vede il fallback Segoe UI. Controlla titolo, testo corrente, cifre e maiuscolo spaziato.</p>
+<div class="grid" id="g"></div>
+</main>
+<script>
+const fonts=[["F1-A","Segoe UI (attuale)","f-a"],["F1-B","Inter","f-b"],["F1-C","Space Grotesk","f-c"],["F1-D","IBM Plex Sans","f-d"],["F1-E","Manrope","f-e"],["F1-F","Sora","f-f"]];
+document.getElementById("g").innerHTML=fonts.map(([c,n,k])=>`<article class="card ${k}"><span class="code">${c}</span><span class="name">${n}</span>
+<p class="eyebrow">Mechatronics engineer</p><h2>Driven by challenges and committed to continuous growth.</h2>
+<h3>Hardware Test Engineer — Daikin Applied Europe</h3>
+<p>Hardware testing, VFD design and validation, project coordination and automated testing.</p>
+<p class="num">0123456789 · 2024 — Present · R290 · IGBT · SiC</p></article>`).join("");
+const t=document.getElementById("t");t.onclick=()=>document.body.dataset.theme=document.body.dataset.theme==="dark"?"light":"dark";
+</script>
+</body>
+</html>

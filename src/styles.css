@@ -1540,10 +1540,10 @@ body[data-theme="light"] .home-personal { background: rgba(99, 88, 190, 0.07); }
 /* ---- Beta 1.2.0: milestone, cue cliccabile/non cliccabile, scheda Daikin ---- */
 :root { --milestone: #ffd166; }
 body[data-theme="light"] { --milestone: #8a5a00; }
-.key-badge { background: var(--milestone); border-color: var(--milestone); color: #1a1300; }
+.key-badge { background: var(--lilac); border-color: var(--lilac); color: #1a1300; }
 body[data-theme="light"] .key-badge { color: #fff; }
 .key-badge::before { content: "\2605\00a0"; }
-.metro-card.is-key { box-shadow: 0 0 0 1px var(--milestone); }
+.metro-card.is-key { box-shadow: 0 0 0 1px var(--lilac); }
 .card-projects { list-style: none; margin: 0.5rem 0 0; padding: 0; }
 .card-projects .card-link { display: block; padding: 0.5rem 0.7rem; border: 1px solid var(--mint); border-radius: 10px; text-decoration: none; min-height: 2.75rem; }
 .card-projects .card-link strong { display: block; color: var(--text, inherit); }
@@ -1561,3 +1561,83 @@ body[data-theme="light"] .key-badge { color: #fff; }
 .cert-list .cert-wip { color: var(--muted); }
 .cert-list .status-chip { margin-right: 0.4rem; }
 .r290 .r-fact b { text-transform: uppercase; }
+
+/* ---- Beta 1.2.1 ---- */
+.lines { white-space: pre-line; }
+.hero-body { max-width: none; }
+.home-personal { max-width: none; }
+.hero-body .hero-lede { max-width: 46rem; }
+
+/* Citazione del CV sotto la foto */
+.life-quote { grid-column: 2; grid-row: 3; margin-top: 0; align-self: start; width: clamp(180px, 24vw, 300px); margin: -0.5rem 0 0; padding: 0.7rem 0 0; border: 0; border-top: 2px solid var(--lilac); text-align: center; justify-self: end; }
+.hero-body { grid-row: 3; grid-column: 1; }
+.life-quote-label { margin: 0 0 0.3rem; color: var(--subtle); font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; }
+.life-quote-text { margin: 0; color: var(--ink); font-size: 1rem; font-style: italic; line-height: 1.45; }
+@media (max-width: 800px) {
+  .hero-body { grid-row: auto; grid-column: 1 / -1; }
+  .life-quote { grid-column: 1 / -1; grid-row: auto; width: auto; justify-self: stretch; margin-top: 0; }
+  .life-quote-label { font-size: 0.75rem; }
+}
+
+/* Certificati: elenco puntato con descrizione */
+.cert-detail { margin-top: 0.8rem; }
+.cert-points { margin: 0; padding-left: 1.2rem; color: var(--muted); font-size: 0.9rem; }
+.cert-points li { margin: 0.35rem 0; }
+.cert-points strong { color: var(--ink); }
+.cert-points strong::after { content: " — "; color: var(--subtle); font-weight: 400; }
+
+/* Progetti: foto intere, senza ritaglio */
+.project-thumb { width: 100%; height: auto; max-height: none; object-fit: contain; background: var(--panel); }
+.thumb-panel { object-position: center; }
+
+/* Barra sezioni (Daikin e Bachelor, come la tesi master) */
+.r290 nav.toc { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 1.2rem 0; }
+.r290 nav.toc a, .thesis-page nav.toc a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+.r290 nav.toc a { border: 1px solid var(--line); border-radius: 999px; padding: 0.2rem 0.8rem; font-size: 0.8rem; color: var(--muted); text-decoration: none; }
+.r290 nav.toc a:hover { color: var(--mint); border-color: var(--mint); }
+.detail-content h2[id^="m-s"], .detail-content h2[id^="b-s"], .detail-content h2[id^="d-s"] { scroll-margin-top: 6.5rem; }
+.r290 figure.inline-photo { margin: 1rem 0; max-width: 560px; }
+.r290 figure.inline-photo img { width: 100%; height: auto; border-radius: 10px; display: block; }
+
+/* Testata con foto a destra (Daikin e Bachelor) */
+.thesis-page .r-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(150px, 230px); gap: 1.5rem; align-items: center; }
+.thesis-page .r-head .hero-photo { margin: 0; padding: 0.5rem; }
+.thesis-page .r-head .hero-photo figcaption { font-size: 0.75rem; }
+.r290 .r-head { grid-template-columns: minmax(0, 1fr) minmax(220px, 340px); }
+.r290 .hero-photo img { height: auto; object-fit: contain; }
+@media (max-width: 760px) {
+  .thesis-page .r-head { grid-template-columns: 1fr; }
+  .thesis-page .r-head .hero-photo { max-width: 260px; }
+}
+
+/* Tesi master: abstract chiuso, link in fondo */
+.thesis-page details > summary, .course-details > summary { list-style: none; }
+.thesis-page details > summary::-webkit-details-marker, .course-details > summary::-webkit-details-marker { display: none; }
+.thesis-page details > summary::before { content: "\25B8"; display: inline-block; margin-right: 0.5rem; transition: transform 150ms ease; }
+.thesis-page details[open] > summary::before { transform: rotate(90deg); }
+
+/* Education: "Show subjects" riconoscibile come comando, spaziatura uniforme */
+.course-details { margin: 0.8rem 0; }
+.course-details > summary { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 2.75rem; padding: 0.3rem 0.95rem; border: 1px solid var(--mint); border-radius: 999px; color: var(--mint); font-size: 0.85rem; font-weight: 700; cursor: pointer; }
+.course-details > summary::before { content: "\25B8"; transition: transform 150ms ease; }
+.course-details[open] > summary::before { transform: rotate(90deg); }
+.course-details > summary:hover { background: rgba(137, 240, 208, 0.08); }
+.education-card .timeline-type { margin: 0 0 0.5rem; }
+.education-card h3 { margin: 0 0 0.6rem; }
+.education-card p { margin: 0 0 0.6rem; color: var(--muted); font-size: 0.88rem; }
+.education-card p:last-child { margin-bottom: 0; }
+.education-card.cert-card { grid-column: 1 / -1; }
+.education-card .cert-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.35rem 2rem; margin: 0; padding-left: 1.1rem; font-size: 0.88rem; }
+.education-card .cert-list li { white-space: nowrap; }
+@media (max-width: 800px) {
+  .education-card .cert-list { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .education-card .cert-list li { white-space: normal; }
+}
+
+/* Tema: tasto grande quanto gli altri elementi su schermi piccoli */
+@media (max-width: 800px) {
+  .theme-toggle { width: 2.75rem; height: 2.75rem; flex: 0 0 auto; font-size: 1.1rem; position: sticky; right: 0; z-index: 2; background: var(--panel); box-shadow: -0.6rem 0 0.6rem var(--panel); }
+  .site-header nav button { min-height: 2.75rem; }
+}

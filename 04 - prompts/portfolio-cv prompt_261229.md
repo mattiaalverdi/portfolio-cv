@@ -145,3 +145,67 @@ inoltre inserisci anche le palette di colori, l'obiettivo è standardizzare una 
 quindi inserisci anche le palette colori a tema chiaro e scuro, con esempi di utilizzo nei riquadri iterativi e non iterativi, in modo da avere una guida completa per il design del portfolio.
 
 **ESITO Quest 2:** eseguita e pubblicata come beta 1.2.0 (vedi CHANGE_LOG it.25, SESSION_LOG modifica17). Aperti: stile riquadri cliccabili, colore badge milestone, foto criostato, fotogramma quadro (nessuno senza aria), stato laghetto tartarughe.
+
+#### q2.1
+ecco i miei feedback:
+- home
+  - titolo vfd for heatpump, uniformiamolo... ![1798559570118](image/portfolio-cvprompt_261229/1798559570118.png)
+  - i certicati li voglio in un elenco puntato nella visualizzazione quando clicco, con una breve descrizione per ciascuno![1798559609055](image/portfolio-cvprompt_261229/1798559609055.png)
+  - ![1798559631988](image/portfolio-cvprompt_261229/1798559631988.png) lo voglio a larghezza piena della pagina.
+- timeline
+  - "From school to Daikin, newest first: the common thread is practice, testing and growth. The legend below explains the lines and branches, with the matching details." vai a capo dopo il punto.
+- projects
+  - le foto dei progetti devono vedere bene,al momento risultano croppate (in modo analogo alla foto profilo ad ai primi commit. fai in modo che siano visualizzate a larghezza piena o con un aspect ratio corretto). ad esempio il quadro e la foto della master thesis sono tagliate e non si vedono interamente.
+  - la data del progetto del vfd per heatpumt è nov 2024-june 2026 e metti i progetti in ordine cronologico inverso (dal più recente al meno recente).
+  - master thesi
+    - nella visualizzazione vorrei che l'abstract intero fosse chiuso, e volendo lo apro, non aperto e volendo lo chiudo.
+    - il link di download della tesi lo voglio alla fine
+  - VFD per heatpump
+    - manterrei come la tesi, all'inizio una line adove posso selezionare le sezioni da visualizzare, quindi 01- project, 02 objective ... così che se clicco mi va li
+    - il video va, approvato.
+    - forse la foto in alto a destra metterei la foto estratta del quadro aperto. e poi sotto nel 01 the project metterei quella del chiller. (fallo)
+  - bachelor thesis
+    - fai una cosa simile agli altri progetti, la foto del drone di fianco a destra del titolo, e un poco più piccola di ora
+    - poi una linea con le sezioni da cliccare e volendo skippare.
+- education
+  - mi sembra che l'interlinea tra titolo e contenuto sia diverso rispetto alle altre sezioni sistema e uniformala.
+  - about the curriculum non sembra una cosa selezionabile, non mi ero nemmeno accorto... idem per show subjects.
+  - la sezione about the curriculum puoi eliminarla.
+  - ottimo il riquadro certificazioni, magari farei in modo che i titoli non vadano a capo, però vedo che non hai messo le date su karte, non metterle nemmeno per gli altri... (così forse non vanno a capo) puoi allargare il riquadro al caso.
+- skills
+  - in engineering mancherebbe electrical design, comunque acquisita nel tempo soprattutto nella tesi magistrale.
+- beyond the work
+  - metterei karate, kung fu, kickboxing e poi in descrizione citi gli stili.
+  - le qualifiche con l'iniziale in maiuscolo.
+  - ogni punto vai a capo, per differenziare meglio le informazioni.
+  - oltre la disciplina come insegnamento anche il rispetto per gli altri e per le regole e l'umiltà di far comprendere quando le cose per te non sono chiare o corrette.
+  - in generale vai a capo dopo un punto per rendere il testo più leggibile e chiaro.
+  - in tourtle pond deve emergere l'engineering e l'ambiente.
+  
+approvato anche da smartphone, il tasto di palette chiara o scura è tanto piccino, uniformalo con gli altri elementi dell'interfaccia.
+
+nella pagina di home sotto la mia foto, vorrei la stessa cit del cv "chi non sa sorridere non sa combattere" analizza il cv per cosa scrivere e come piazzarla.
+
+### Quest 3
+come libreria, proponi più tipologie di riquadri solo informativi.
+poi in questa fase di sviluppo numera o etichetta tutto così quando do le preferenze è più semplice
+- per i riquadri cliccabili mi piace il quadro b con il view detail button.
+- mi piace quello attuale in oro pieno + stella per il punto 3
+- 4: palette approvata
+- 5: le foto sono troppo croppate non capisco bene cosa rappresentino... 
+
+la timeline vorrei che da quella prendessi il prompt che l'ha progettata, in modo da poterla replicare facilmente, non mi interessa tutto il cv progetti etc, solo i source del prompt.
+
+poi per favore amplia un po i test dei riquadri e pulsanti.
+vorrei che prendessi tutti i simboli, i label, i riquadri, le etichette e facessi almeno 4 stili diversi così da avere una varietà sufficiente per scegliere i preferiti e fare la libreria. 
+alcuni punti che dobbiamo decidere:
+1. il font, mi piace ma valutiamone un altro paio per confrontare.
+2. lo stile di visualizzazione della versione e dove posizionarla nell'interfaccia.
+3. i riquadri di passaggio tra le sezioni e il loro stile. ![1798562927534](image/portfolio-cvprompt_261229/1798562927534.png)
+4. i riquadri della timeline, ![1798562959641](image/portfolio-cvprompt_261229/1798562959641.png)
+   1. ad esempio la key milestone mi sembra abbia due colori sovrapposti non è un bel vedere, quindi proponi lo stile key milestone, lo stile normale e come differenziarli chiaramente.
+5. testo iterativo (ad esempio abaut the cv) e come differenziarlo dagli altri testi statici.
+6. i riquadri particolari come le skills e le rappresentazioni grafiche degli atomi, vorrei aggiugnere dettagli, ad esempiuo in ogni skills vorrei che l'atomo avesse x elettroni quanti le skills rappresentate. magari in 3D. 
+   1. considera anche animazioni o interazioni per rendere più chiara la rappresentazione delle skills.
+
+**ESITO Quest 3 e q2.1:** eseguite; sito pubblicato come beta 1.2.1. Libreria: `05 - ui-library\tests\catalogo-componenti.html` e `decisioni-indice.html` (codici F1-A, V2-A, T3-A, K4-A, X5-A, A6-A, P7-A ecc.), `timeline\PROMPT_TIMELINE.md`. Aperti: date bachelor (Jun/Jul 2021), descrizione Home Daikin ('Three-motor drive'), link tesi UNIPD.

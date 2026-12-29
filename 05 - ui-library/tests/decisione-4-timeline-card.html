@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Decisione 4 — Card timeline</title>
+<style>
+:root{--ink:#f3f5ff;--muted:#a7aec4;--base:#0b1020;--panel:#11182a;--line:rgba(191,204,238,.2);--mint:#89f0d0;--lilac:#a69aff;--milestone:#ffd166;--onm:#111}
+body[data-theme=light]{--ink:#0b1020;--muted:#46516b;--base:#edf3f1;--panel:#f8fbfa;--line:rgba(43,67,82,.2);--mint:#066b57;--lilac:#6358be;--milestone:#8a5a00;--onm:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--base);color:var(--ink);font:16px/1.6 "Segoe UI",Arial,sans-serif;overflow-x:hidden}
+.bar{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;padding:1rem 1.25rem;border-bottom:1px solid var(--line)}
+.bar h1{font-size:1.2rem;margin:0}
+.toggle{min-width:44px;min-height:44px;padding:0 1rem;border:1px solid var(--mint);background:transparent;color:var(--mint);border-radius:8px;font:inherit;cursor:pointer}
+main{max-width:1250px;margin:0 auto;padding:1.25rem}
+.note{color:var(--muted);max-width:80ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:1rem}
+.set{border:1px solid var(--line);border-radius:10px;padding:1rem;min-width:0;display:grid;gap:.8rem;align-content:start}
+.set>p{margin:0;color:var(--muted);font-size:.85rem}
+.code{display:inline-block;background:var(--milestone);color:var(--onm);font:700 .85rem monospace;padding:.1rem .55rem;border-radius:99px;margin-right:.5rem}
+.card{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:1rem 1.1rem;min-width:0}
+.card .t{color:var(--lilac);font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin:0}
+.card h3{margin:.15rem 0 .3rem;font-size:1.05rem}
+.card p{margin:.25rem 0;color:var(--muted);font-size:.95rem}
+.card .d{color:var(--ink);font-weight:600;font-size:.85rem}
+.proj{margin-top:.6rem;border:1px solid var(--mint);border-radius:8px;padding:.6rem .8rem}
+.proj b{color:var(--mint);display:block}
+.proj a{color:var(--mint);font-weight:700;display:inline-block;min-height:44px;line-height:44px}
+.badge{display:inline-block;font:700 .72rem/1 "Segoe UI";letter-spacing:.1em;padding:.35rem .6rem;border-radius:99px;margin-bottom:.4rem}
+/* tutte le pietre miliari usano UN solo colore (oro): bordo e badge dello stesso tono, nessuna sovrapposizione con verde/lilla */
+.m1{border:2px solid var(--milestone)}
+.m1 .badge{background:var(--milestone);color:var(--onm)}
+.m1 .t{color:var(--milestone)}
+.m1 .proj{border-color:var(--milestone)}.m1 .proj b,.m1 .proj a{color:var(--milestone)}
+.m2{background:color-mix(in srgb,var(--milestone) 14%,var(--panel));border-color:var(--line)}
+.m2 .badge{border:1px solid var(--milestone);color:var(--milestone)}
+.m2 .t{color:var(--milestone)}
+.m2 .proj{border-color:var(--line);background:var(--panel)}.m2 .proj b,.m2 .proj a{color:var(--ink)}
+.m3{border-color:var(--line);border-left:8px solid var(--milestone)}
+.m3 .badge{padding:0;color:var(--milestone);letter-spacing:.14em}
+.m3 .t{color:var(--muted)}
+.m3 .proj{border-color:var(--line)}.m3 .proj b,.m3 .proj a{color:var(--ink)}
+.m4{border-color:var(--line);padding-top:2.2rem}
+.m4::before{content:"★ KEY MILESTONE";position:absolute;left:0;right:0;top:0;background:var(--milestone);color:var(--onm);font:700 .72rem/1 "Segoe UI";letter-spacing:.12em;padding:.55rem 1.1rem;border-radius:9px 9px 0 0}
+.m4 .badge{display:none}
+.m4 .t{color:var(--muted)}
+.m4 .proj{border-color:var(--line)}.m4 .proj b,.m4 .proj a{color:var(--ink)}
+.m5{border:1px dashed var(--milestone);background:transparent;box-shadow:0 0 0 4px color-mix(in srgb,var(--milestone) 15%,transparent)}
+.m5 .badge{background:transparent;color:var(--milestone);padding-left:0}
+.m5 .t{color:var(--muted)}
+.m5 .proj{border-color:var(--line)}.m5 .proj b,.m5 .proj a{color:var(--ink)}
+.n2{border-left:4px solid var(--lilac)}
+.n3{background:transparent;border-style:dashed}
+</style>
+</head>
+<body data-theme="dark">
+<div class="bar"><h1>Decisione 4 — Card timeline normali vs key milestone (K4-A … K4-F)</h1><button class="toggle" id="t" type="button" aria-label="Tema chiaro/scuro">☀ / ☾ Tema</button></div>
+<main>
+<p class="note">Problema dell'attuale: la key milestone ha bordo oro + barra verde + riquadro progetto verde, quindi due colori si sovrappongono. Regola di tutte le proposte: la pietra miliare usa <b>un solo colore (oro)</b> e si distingue da forma/peso/etichetta; il verde resta solo sulla linea principale e il lilla sul ramo parallelo. K4-A è l'attuale, per confronto. Ogni set mostra card normale, card key milestone con riquadro progetto.</p>
+<div class="grid" id="g"></div>
+</main>
+<script>
+const normal=(x="")=>`<article class="card ${x}"><p class="t" style="text-align:left">Community coaching</p><h3>Amateur kickboxing instructor</h3><p>Coaching teenagers in amateur kickboxing.</p><p class="d">Since Sep 2024</p></article>`;
+const ms=(cls,badge)=>`<article class="card ${cls}">${badge}<p class="t">Career · Daikin Applied Europe</p><h3>Hardware Test Engineer</h3><p>Hardware testing, VFD design and validation, project coordination and automated testing.</p><p class="d">Nov 2024 — Present</p><div class="proj"><b>VFD for heatpump design &amp; testing</b><span>Drive, electrical panel and test bench of the R290 Small Inverter Chiller (EWYK-CZ).</span><br><a href="#">View project details →</a></div></article>`;
+const star='<span class="badge">★ KEY MILESTONE</span>';
+const cur=`<article class="card" style="border:1px solid var(--milestone);border-left:4px solid var(--mint)"><span class="badge" style="background:var(--milestone);color:#111">★ KEY MILESTONE</span><p class="t" style="color:var(--mint)">Career · Daikin Applied Europe</p><h3>Hardware Test Engineer</h3><p>Hardware testing, VFD design and validation.</p><p class="d">Nov 2024 — Present</p><div class="proj"><b>VFD for heatpump design &amp; testing</b><a href="#">View project details →</a></div></article>`;
+const v=[["K4-A","ATTUALE (da non usare): oro + verde sovrapposti",normal()+cur],
+["K4-B","Oro pieno: bordo 2 px + badge pieno + riquadro progetto oro. Normale: bordo sottile",normal()+ms("m1",star)],
+["K4-C","Sfondo caldo tenue, nessun bordo colorato; badge a contorno",normal()+ms("m2",star)],
+["K4-D","Barra oro spessa a sinistra + testo ★ (nessun bordo oro)",normal()+ms("m3",star)],
+["K4-E","Intestazione a nastro oro a tutta larghezza in cima alla card",normal()+ms("m4","")],
+["K4-F","Bordo tratteggiato oro con alone; normale tratteggiato neutro per ramo breve",normal("n3")+ms("m5",star)]];
+document.getElementById("g").innerHTML=v.map(([c,d,h])=>`<div class="set"><p><span class="code">${c}</span>${d}</p>${h}</div>`).join("");
+document.getElementById("t").onclick=()=>document.body.dataset.theme=document.body.dataset.theme==="dark"?"light":"dark";
+</script>
+</body>
+</html>

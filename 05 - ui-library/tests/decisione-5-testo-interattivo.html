@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Decisione 5 — Testo interattivo</title>
+<style>
+:root{--ink:#f3f5ff;--muted:#a7aec4;--base:#0b1020;--panel:#11182a;--line:rgba(191,204,238,.2);--mint:#89f0d0;--lilac:#a69aff;--milestone:#ffd166;--onm:#111}
+body[data-theme=light]{--ink:#0b1020;--muted:#46516b;--base:#edf3f1;--panel:#f8fbfa;--line:rgba(43,67,82,.2);--mint:#066b57;--lilac:#6358be;--milestone:#8a5a00;--onm:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--base);color:var(--ink);font:16px/1.6 "Segoe UI",Arial,sans-serif;overflow-x:hidden}
+.bar{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;padding:1rem 1.25rem;border-bottom:1px solid var(--line)}
+.bar h1{font-size:1.2rem;margin:0}
+.toggle{min-width:44px;min-height:44px;padding:0 1rem;border:1px solid var(--mint);background:transparent;color:var(--mint);border-radius:8px;font:inherit;cursor:pointer}
+main{max-width:1250px;margin:0 auto;padding:1.25rem}
+.note{color:var(--muted);max-width:80ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:1rem}
+.set{border:1px solid var(--line);border-radius:10px;padding:1rem;background:var(--panel);min-width:0}
+.set>p.l{margin:0 0 .8rem;color:var(--muted);font-size:.85rem}
+.code{display:inline-block;background:var(--milestone);color:var(--onm);font:700 .85rem monospace;padding:.1rem .55rem;border-radius:99px;margin-right:.5rem}
+.static{color:var(--muted);margin:.2rem 0 .8rem}
+.hint{font-size:.75rem;color:var(--muted);margin-top:.6rem}
+details{margin:.4rem 0}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:.5rem;list-style:none}
+summary::-webkit-details-marker{display:none}
+details p{color:var(--muted);margin:.3rem 0 .6rem}
+summary:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+/* A attuale-like: sottolineato menta */
+.A summary{color:var(--mint);text-decoration:underline;text-underline-offset:4px}
+/* B pulsante con chevron */
+.B summary{border:1px solid var(--mint);border-radius:8px;padding:0 1rem;color:var(--mint);font-weight:700;justify-content:space-between}
+.B summary::after{content:"▾";transition:transform .2s}.B details[open] summary::after{transform:rotate(180deg)}
+/* C + / − in cerchio */
+.C summary{font-weight:700}
+.C summary::before{content:"+";display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--mint);color:var(--onm);font-size:1.2rem;flex:none}
+.C details[open] summary::before{content:"−"}
+/* D etichetta a pillola con icona i */
+.D summary{width:fit-content;padding:0 1rem 0 .4rem;border-radius:99px;background:color-mix(in srgb,var(--lilac) 18%,transparent);color:var(--ink);font-weight:600}
+.D summary::before{content:"i";display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--lilac);color:#0b1020;font:700 1rem serif;font-style:italic}
+/* E testo con puntinato + freccia */
+.E summary{color:var(--ink);border-bottom:2px dotted var(--mint);width:fit-content}
+.E summary::after{content:"→";color:var(--mint)}
+.E details[open] summary::after{content:"↓"}
+/* F riga a tutta larghezza con filetto laterale */
+.F summary{border-left:4px solid var(--lilac);padding:0 1rem;background:var(--base);font-weight:600;justify-content:space-between}
+.F summary::after{content:"Click to open";color:var(--muted);font-weight:400;font-size:.8rem}
+.F details[open] summary::after{content:"Click to close"}
+</style>
+</head>
+<body data-theme="dark">
+<div class="bar"><h1>Decisione 5 — Testo interattivo vs statico (X5-A … X5-F)</h1><button class="toggle" id="t" type="button" aria-label="Tema chiaro/scuro">☀ / ☾ Tema</button></div>
+<main>
+<p class="note">Ogni set mostra un paragrafo statico (non cliccabile, resta semplice) e l'elemento espandibile "About the curriculum". Clicca per aprire. L'area di tocco è ≥ 44 px.</p>
+<div class="grid" id="g"></div>
+</main>
+<script>
+const body="The bachelor's and master's programmes are summarised in the cards below.";
+const mk=(cls)=>`<div class="${cls}"><p class="static">Testo statico: ${body} Nessun effetto al passaggio del mouse.</p><details><summary>About the curriculum</summary><p>${body}</p></details><p class="hint">Sopra: testo statico · Sotto: elemento interattivo</p></div>`;
+const v=[["X5-A","Sottolineato in colore accento (testo cliccabile classico)","A"],["X5-B","Pulsante con bordo e chevron","B"],["X5-C","Icona + / − in cerchio","C"],["X5-D","Pillola lilla con icona «i»","D"],["X5-E","Puntinato + freccia direzionale","E"],["X5-F","Riga larga con filetto laterale e suggerimento «Click to open»","F"]];
+document.getElementById("g").innerHTML=v.map(([c,d,k])=>`<div class="set"><p class="l"><span class="code">${c}</span>${d}</p>${mk(k)}</div>`).join("");
+document.getElementById("t").onclick=()=>document.body.dataset.theme=document.body.dataset.theme==="dark"?"light":"dark";
+</script>
+</body>
+</html>

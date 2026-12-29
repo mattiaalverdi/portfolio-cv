@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catalogo componenti — portfolio-cv</title>
+<style>
+:root { color-scheme: dark; --ink:#f3f5ff; --muted:#a7aec4; --base:#0b1020; --panel:#11182a; --line:rgba(191,204,238,.16); --mint:#89f0d0; --lilac:#a69aff; --orange:#ffae57; --covid:#ff554d; --gold:#ffd166; --on-acc:#06241c; --on-gold:#1a1300; --on-lilac:#10122a; --on-orange:#2a1700; --tint-m:rgba(137,240,208,.10); --tint-l:rgba(166,154,255,.12); --tint-o:rgba(255,174,87,.12); --tint-g:rgba(255,209,102,.12); }
+body.light { color-scheme: light; --ink:#0b1020; --muted:#46516b; --base:#edf3f1; --panel:#f8fbfa; --line:rgba(43,67,82,.18); --mint:#066b57; --lilac:#6358be; --orange:#c25f00; --covid:#d4332b; --gold:#8a5a00; --on-acc:#fff; --on-gold:#fff; --on-lilac:#fff; --on-orange:#fff; --tint-m:rgba(6,107,87,.09); --tint-l:rgba(99,88,190,.10); --tint-o:rgba(194,95,0,.10); --tint-g:rgba(138,90,0,.10); }
+* { box-sizing:border-box; }
+body { margin:0; padding:1rem 1rem 4rem; background:var(--base); color:var(--ink); font:16px/1.55 "Segoe UI","Helvetica Neue",Arial,sans-serif; overflow-x:hidden; }
+.wrap { max-width:1300px; margin:0 auto; }
+h1 { margin:.2rem 0 .3rem; font-size:1.5rem; padding-right:9rem; }
+h2 { margin:2.4rem 0 .2rem; font-size:1.15rem; color:var(--mint); border-bottom:1px solid var(--line); padding-bottom:.3rem; }
+p.note { color:var(--muted); margin:.2rem 0 .9rem; max-width:80ch; font-size:.92rem; }
+#themeBtn { position:fixed; z-index:50; top:.7rem; right:.7rem; min-height:48px; min-width:48px; padding:.4rem 1rem; border-radius:999px; border:2px solid var(--mint); background:var(--panel); color:var(--ink); font:700 .95rem inherit; font-family:inherit; cursor:pointer; }
+#themeBtn:focus-visible, button:focus-visible, .click:focus-visible { outline:3px solid var(--mint); outline-offset:3px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr)); gap:.9rem; align-items:start; }
+.cell { min-width:0; padding:.7rem; border:1px dashed var(--line); border-radius:12px; }
+.cell > .demo { min-height:2.8rem; display:flex; flex-wrap:wrap; align-items:center; gap:.5rem; margin-bottom:.5rem; }
+.code { display:inline-block; font:700 .75rem/1 ui-monospace,Consolas,monospace; color:#fff; background:#5a35c8; padding:.3rem .45rem; border-radius:6px; margin-bottom:.5rem; letter-spacing:.04em; }
+body.light .code { background:#4527a0; }
+.cell small { display:block; color:var(--muted); font-size:.78rem; line-height:1.35; }
+.ok { outline:2px solid var(--gold); outline-offset:2px; }
+.ok-lab { color:var(--gold); font-weight:700; }
+
+/* R — riquadri informativi (NON cliccabili: nessun hover, nessuna freccia) */
+.r { width:100%; padding:.9rem 1rem; color:var(--ink); }
+.r b { display:block; } .r span.d { color:var(--muted); font-size:.88rem; display:block; }
+.R-A { border-left:3px solid var(--line); }
+.R-B { background:var(--tint-m); border-radius:10px; }
+.R-C { display:flex; gap:.8rem; align-items:flex-start; border:1px solid var(--line); border-radius:12px; background:var(--panel); }
+.R-C i { font-style:normal; width:2.2rem; height:2.2rem; flex:none; display:grid; place-items:center; border-radius:50%; background:var(--tint-m); color:var(--mint); }
+.R-D { text-align:center; border:1px solid var(--line); border-radius:12px; background:var(--panel); }
+.R-D .n { font-size:2.4rem; line-height:1.1; font-weight:800; color:var(--mint); display:block; }
+.R-E { border-left:4px solid var(--lilac); background:var(--tint-l); border-radius:0 10px 10px 0; font-style:italic; }
+.R-E cite { display:block; margin-top:.4rem; font-style:normal; font-size:.8rem; color:var(--muted); }
+.R-F { border-top:3px solid var(--mint); border-bottom:1px solid var(--line); }
+.R-G { background:var(--panel); border-radius:12px; box-shadow:0 1px 0 var(--line), 0 6px 18px rgba(0,0,0,.12); }
+.R-H { border:1px solid var(--line); border-radius:12px; overflow:hidden; padding:0; background:var(--panel); }
+.R-H .hd { background:var(--tint-m); color:var(--mint); font-size:.75rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; padding:.4rem 1rem; }
+.R-H .bd { padding:.8rem 1rem; }
+.R-I { border:1px dotted var(--muted); border-radius:12px; background:transparent; }
+.R-J { background:var(--tint-g); border-radius:10px; border:1px solid var(--gold); }
+
+/* C — riquadri cliccabili */
+.click { display:block; width:100%; text-align:left; font:inherit; color:var(--ink); background:var(--panel); border:1px solid var(--mint); border-radius:12px; padding:.9rem 1rem; cursor:pointer; min-height:44px; text-decoration:none; }
+.click b { display:block; } .click .d { display:block; color:var(--muted); font-size:.88rem; }
+.C-A::after { content:" \2192"; color:var(--mint); float:right; font-weight:700; }
+.C-A:hover { background:var(--tint-m); }
+.C-B::after { content:"View details \2192"; display:block; margin-top:.6rem; color:var(--mint); font-weight:700; font-size:.85rem; }
+.C-B:hover { background:var(--tint-m); }
+.C-C { transition:transform .15s, box-shadow .15s; }
+.C-C:hover { transform:translateY(-3px); box-shadow:0 8px 20px rgba(0,0,0,.3); }
+.C-C::before { content:"\2197"; float:right; color:var(--mint); }
+.C-D { background:var(--mint); color:var(--on-acc); border-color:var(--mint); } .C-D .d { color:inherit; opacity:.85; }
+.C-D::after { content:" \2192"; float:right; font-weight:800; }
+.C-E { border-width:0 0 0 4px; border-radius:0 12px 12px 0; }
+.C-E::after { content:"Open \203A"; display:block; margin-top:.5rem; color:var(--mint); font-weight:700; font-size:.85rem; }
+.C-E:hover { background:var(--tint-m); }
+.C-F { display:flex; align-items:center; justify-content:space-between; gap:.6rem; }
+.C-F .tx { flex:1; min-width:0; }
+.C-F::after { content:"\2192"; flex:none; width:2.2rem; height:2.2rem; display:grid; place-items:center; border-radius:50%; background:var(--mint); color:var(--on-acc); font-weight:800; }
+.C-F:hover::after { transform:translateX(3px); }
+
+/* B — pulsanti */
+.btn { display:inline-flex; align-items:center; justify-content:center; gap:.45rem; min-height:44px; padding:.55rem 1.1rem; font:700 .92rem inherit; font-family:inherit; border-radius:999px; cursor:pointer; text-decoration:none; border:1.5px solid var(--mint); color:var(--ink); background:none; }
+.B1-A { background:var(--mint); color:var(--on-acc); }
+.B1-B { background:var(--tint-m); color:var(--mint); }
+.B1-C { background:var(--mint); color:var(--on-acc); border-radius:10px; box-shadow:0 4px 0 rgba(0,0,0,.28); }
+.B1-C:active { transform:translateY(3px); box-shadow:0 1px 0 rgba(0,0,0,.28); }
+.B1-D { background:linear-gradient(135deg,var(--mint),var(--lilac)); color:var(--on-acc); border-color:transparent; }
+.B1-E { border-radius:0; background:var(--mint); color:var(--on-acc); letter-spacing:.08em; text-transform:uppercase; }
+.B2-A { color:var(--mint); }
+.B2-B { border-color:var(--line); color:var(--muted); }
+.B2-C { border:0; color:var(--mint); text-decoration:underline; text-underline-offset:4px; padding-inline:.4rem; }
+.B2-D { border-color:var(--lilac); color:var(--lilac); border-radius:10px; }
+.B2-E { border-width:0 0 2px; border-radius:0; color:var(--ink); }
+.B3-A { width:44px; padding:0; }
+.B3-B { width:44px; padding:0; background:var(--mint); color:var(--on-acc); border-radius:12px; }
+.B3-C { width:44px; padding:0; border-radius:12px; border-color:var(--line); }
+.B3-D { width:44px; padding:0; border:0; background:var(--tint-l); color:var(--lilac); }
+.B4-A { background:var(--mint); color:var(--on-acc); }
+.B4-A::after { content:"\2193"; }
+.B4-B::after { content:"\2197"; }
+.B4-C { border-radius:10px; }
+.B4-C::before { content:"\2192"; order:2; }
+.B4-D { border:0; border-bottom:2px solid var(--mint); border-radius:0; padding-inline:.2rem; }
+.B4-D::after { content:"\2192"; }
+.btn:hover { filter:brightness(1.12); }
+.btn svg, .R-C svg { width:22px; height:22px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+
+/* S — simboli / icone */
+.ic { display:inline-grid; place-items:center; width:44px; height:44px; color:var(--mint); }
+.ic svg { width:24px; height:24px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+.S-A svg { stroke-width:1.5; }
+.S-B svg { fill:currentColor; stroke:currentColor; stroke-width:1; }
+.S-C { border-radius:50%; background:var(--tint-m); }
+.S-D { border-radius:10px; border:1.5px solid var(--mint); }
+.S-E { border-radius:10px; background:var(--mint); color:var(--on-acc); }
+.S-F { border-radius:50%; border:1.5px dashed var(--lilac); color:var(--lilac); }
+.S-G { border-radius:10px; background:var(--tint-l); color:var(--lilac); }
+.S-H svg { stroke-width:3; }
+
+/* L — label (testo piccolo sopra titoli) */
+.lab { font-size:.75rem; font-weight:700; text-transform:uppercase; }
+.L-A { color:var(--mint); letter-spacing:.14em; }
+.L-A::before { content:""; display:inline-block; width:.55rem; height:.55rem; border-radius:50%; background:var(--mint); margin-right:.5rem; }
+.L-B { color:var(--muted); letter-spacing:.1em; border-bottom:1px solid var(--line); padding-bottom:.2rem; }
+.L-C { color:var(--lilac); letter-spacing:.06em; }
+.L-C::before { content:"// "; }
+.L-D { color:var(--on-acc); background:var(--mint); padding:.15rem .5rem; letter-spacing:.1em; border-radius:3px; }
+.L-E { color:var(--mint); letter-spacing:.12em; display:inline-flex; align-items:center; gap:.5rem; }
+.L-E::before, .L-E::after { content:""; width:1.4rem; height:1px; background:var(--mint); }
+.L-F { color:var(--ink); letter-spacing:.18em; font-weight:800; }
+.L-F::before { content:"01 \2014 "; color:var(--mint); }
+
+/* E — etichette / chip */
+.chip { display:inline-flex; align-items:center; min-height:32px; padding:.2rem .8rem; font:600 .82rem inherit; font-family:inherit; color:var(--ink); }
+.E-A { border:1px solid var(--line); border-radius:999px; background:var(--panel); }
+.E-B { border-radius:999px; background:var(--tint-m); color:var(--mint); }
+.E-C { border:1px solid var(--mint); border-radius:6px; color:var(--mint); }
+.E-D { border-radius:6px; background:var(--lilac); color:var(--on-lilac); }
+.E-E { border-radius:999px; border:1px solid var(--line); }
+.E-E::before { content:""; width:.5rem; height:.5rem; border-radius:50%; background:var(--mint); margin-right:.45rem; }
+.E-F { border-bottom:2px solid var(--mint); border-radius:0; padding-inline:.2rem; }
+.E-G { border-radius:999px; background:var(--panel); border:1px solid var(--line); cursor:pointer; min-height:44px; padding-inline:1rem; }
+.E-G::after { content:"\25BE"; margin-left:.5rem; color:var(--mint); }
+
+/* G — badge (milestone, Now, stato) */
+.bdg { display:inline-flex; align-items:center; gap:.3rem; padding:.2rem .65rem; border-radius:999px; font-size:.72rem; font-weight:800; letter-spacing:.06em; text-transform:uppercase; }
+.G1-A { background:var(--gold); color:var(--on-gold); } .G1-A::before { content:"\2605"; }
+.G1-B { border:1.5px solid var(--gold); color:var(--gold); } .G1-B::before { content:"\2605"; }
+.G1-C { background:var(--tint-g); color:var(--gold); border-radius:4px; border-left:3px solid var(--gold); }
+.G1-D { background:var(--gold); color:var(--on-gold); border-radius:4px 14px 4px 14px; } .G1-D::before { content:"\2726"; }
+.G1-E { background:var(--panel); color:var(--gold); border:1px solid var(--gold); box-shadow:0 0 0 3px var(--tint-g); } .G1-E::before { content:"\25C6"; }
+.G2-A { background:var(--mint); color:var(--on-acc); }
+.G2-B { background:var(--tint-m); color:var(--mint); } .G2-B::before { content:""; width:.5rem; height:.5rem; border-radius:50%; background:var(--mint); }
+.G2-C { border:1.5px solid var(--mint); color:var(--mint); }
+.G2-D { background:var(--panel); border:1px solid var(--line); color:var(--ink); } .G2-D::before { content:""; width:.5rem; height:.5rem; border-radius:50%; background:var(--mint); animation:pulse 1.6s infinite; }
+@keyframes pulse { 50% { opacity:.25; } }
+.G3-A { background:var(--lilac); color:var(--on-lilac); }
+.G3-B { background:var(--tint-o); color:var(--orange); }
+.G3-C { background:var(--covid); color:#fff; }
+.G3-D { border:1.5px solid var(--orange); color:var(--orange); }
+
+/* T — tag */
+.tg { display:inline-block; font-size:.8rem; padding:.2rem .6rem; color:var(--ink); }
+.T-A { background:var(--tint-m); border-radius:4px; }
+.T-A::before { content:"#"; color:var(--mint); }
+.T-B { border:1px solid var(--line); border-radius:4px; background:var(--panel); }
+.T-C { border-left:3px solid var(--mint); background:var(--panel); border-radius:0 4px 4px 0; }
+.T-D { font-family:ui-monospace,Consolas,monospace; color:var(--lilac); background:var(--tint-l); border-radius:4px; }
+.T-E { clip-path:polygon(0 0,calc(100% - 10px) 0,100% 50%,calc(100% - 10px) 100%,0 100%); background:var(--tint-m); padding-right:1.1rem; }
+.T-F { color:var(--muted); padding-inline:0; margin-right:.2rem; } .T-F::before { content:"\2022 "; color:var(--mint); }
+
+/* F — frecce */
+.ar { display:inline-flex; align-items:center; justify-content:center; min-height:44px; min-width:44px; font:700 1.1rem inherit; font-family:inherit; color:var(--mint); background:none; border:0; cursor:pointer; text-decoration:none; }
+.F-A { font-size:1.4rem; }
+.F-B { border:1.5px solid var(--mint); border-radius:50%; }
+.F-C { background:var(--mint); color:var(--on-acc); border-radius:10px; }
+.F-D { gap:.4rem; font-size:.88rem; }
+.F-D span { display:inline-block; width:1.6rem; height:2px; background:currentColor; position:relative; }
+.F-D span::after { content:""; position:absolute; right:0; top:-4px; width:8px; height:8px; border-top:2px solid currentColor; border-right:2px solid currentColor; transform:rotate(45deg); }
+.F-E svg { width:26px; height:26px; fill:none; stroke:currentColor; stroke-width:2.5; stroke-linecap:round; stroke-linejoin:round; }
+.F-F { border:1.5px solid var(--line); border-radius:50%; color:var(--ink); }
+.F-F:hover { border-color:var(--mint); color:var(--mint); }
+
+/* M — bottone tema ; N — lingua */
+.tb { min-height:44px; min-width:44px; display:inline-flex; align-items:center; justify-content:center; gap:.4rem; padding:0 .8rem; font:700 .88rem inherit; font-family:inherit; color:var(--ink); cursor:pointer; background:none; border:0; }
+.M-A { border:1.5px solid var(--line); border-radius:50%; width:44px; padding:0; font-size:1.2rem; }
+.M-B { border:1.5px solid var(--mint); border-radius:999px; color:var(--mint); }
+.M-C { border-radius:10px; background:var(--tint-m); color:var(--mint); width:44px; padding:0; font-size:1.2rem; }
+.M-D { border:1.5px solid var(--line); border-radius:999px; background:var(--panel); padding:0; width:92px; justify-content:flex-start; position:relative; }
+.M-D::before { content:""; position:absolute; left:4px; width:34px; height:34px; border-radius:50%; background:var(--mint); transition:left .2s; }
+.M-D span { position:relative; width:100%; display:flex; justify-content:space-around; font-size:1rem; }
+body.light .M-D::before { left:calc(100% - 38px); }
+.M-E { border:1.5px solid var(--line); border-radius:10px; }
+.N-A { border:1.5px solid var(--line); border-radius:999px; }
+.N-B { border:1.5px solid var(--mint); border-radius:10px; color:var(--mint); }
+.N-C { background:var(--tint-l); color:var(--lilac); border-radius:10px; }
+.seg { display:inline-flex; border:1.5px solid var(--line); border-radius:999px; overflow:hidden; }
+.seg button { min-height:44px; min-width:44px; border:0; background:none; color:var(--muted); font:700 .85rem inherit; font-family:inherit; cursor:pointer; }
+.seg button.on { background:var(--mint); color:var(--on-acc); }
+.N-E { display:inline-flex; gap:.2rem; align-items:center; }
+.N-E button { min-height:44px; min-width:44px; border:0; background:none; color:var(--muted); font:700 .85rem inherit; font-family:inherit; cursor:pointer; }
+.N-E button.on { color:var(--mint); border-bottom:2px solid var(--mint); }
+.N-E i { color:var(--line); font-style:normal; }
+
+/* V — versione */
+.V-A { font:700 .75rem inherit; letter-spacing:.1em; color:var(--mint); border:1px solid var(--mint); border-radius:4px; padding:.15rem .5rem; }
+.V-B { font:.75rem ui-monospace,Consolas,monospace; color:var(--muted); }
+.V-C { font:700 .72rem inherit; background:var(--lilac); color:var(--on-lilac); border-radius:999px; padding:.15rem .6rem; }
+.V-D { display:block; width:100%; text-align:center; font-size:.8rem; padding:.4rem; background:var(--tint-m); color:var(--mint); border-radius:8px; }
+.V-E { font-size:.72rem; color:var(--muted); border-top:1px solid var(--line); padding-top:.3rem; }
+</style>
+</head>
+<body>
+<button id="themeBtn" type="button" aria-label="Cambia tema chiaro/scuro">&#9680; Tema</button>
+<div class="wrap">
+<h1>Catalogo componenti — portfolio-cv</h1>
+<p class="note">Ogni variante ha un <b>codice</b> (viola). Indica le preferenze per codice, ad esempio «R3-D, B1-A, G1-A». Famiglia = lettera + numero, variante = lettera finale. Usa il pulsante Tema in alto a destra per controllare chiaro e scuro. Cornice oro = già approvato dal PM.</p>
+<div id="root"></div>
+</div>
+
+<script>
+const ICONS = {
+  mail:'<path d="M3 6h18v12H3z"/><path d="m3 7 9 7 9-7"/>',
+  link:'<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3A4 4 0 0 0 11 18.7l1-1"/>',
+  chip:'<rect x="6" y="6" width="12" height="12" rx="1"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>',
+  cap:'<path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11.5V16c3 2.5 9 2.5 12 0v-4.5"/>',
+  star:'<path d="m12 3 2.7 5.8 6.3.7-4.7 4.3 1.3 6.2L12 17l-5.6 3 1.3-6.2L3 9.5l6.3-.7z"/>',
+  pin:'<path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/>',
+  flag:'<path d="M5 21V4M5 5h13l-2 4 2 4H5"/>'
+};
+const ico = (n)=>`<svg viewBox="0 0 24 24" aria-hidden="true">${ICONS[n]}</svg>`;
+const sym = (n)=>`<svg viewBox="0 0 24 24" aria-hidden="true">${ICONS[n]}</svg>`;
+const H = (code, inner, note, ok) => `<div class="cell"><span class="code">${code}</span>${ok?' <span class="ok-lab">★ approvato</span>':''}<div class="demo${ok?' ok':''}">${inner}</div>${note?`<small>${note}</small>`:''}</div>`;
+const sections = [];
+const sec = (title, note, cells) => sections.push(`<h2>${title}</h2><p class="note">${note}</p><div class="grid">${cells.join('')}</div>`);
+
+// R — riquadri informativi
+const rBody = '<b>Hardware Test Engineer</b><span class="d">Daikin Applied Europe · Nov 2024</span>';
+sec('R · Riquadri solo informativi (non cliccabili)','Nessuna freccia, nessun hover, cursore normale: servono solo a leggere. 10 stili.',[
+ H('R1-A','<div class="r R-A">'+rBody+'</div>','Piatto con filetto laterale (stile attuale del sito)'),
+ H('R1-B','<div class="r R-B">'+rBody+'</div>','Tinta pallida senza bordo'),
+ H('R1-C','<div class="r R-C"><i>'+ico('cap').replace('<svg','<svg width="18" height="18"')+'</i><div>'+rBody+'</div></div>','Icona + testo'),
+ H('R1-D','<div class="r R-D"><span class="n">3</span><span class="d">motori gestiti dal VFD</span></div>','Statistica / numero grande (esempio)'),
+ H('R1-E','<div class="r R-E">«Chi non sa sorridere non sa combattere»<cite>— dal CV</cite></div>','Citazione con barra lilla'),
+ H('R1-F','<div class="r R-F">'+rBody+'</div>','Filetto superiore + inferiore, senza fondo'),
+ H('R1-G','<div class="r R-G">'+rBody+'</div>','Pannello con ombra morbida'),
+ H('R1-H','<div class="r R-H"><div class="hd">Now</div><div class="bd">'+rBody+'</div></div>','Con testata etichettata'),
+ H('R1-I','<div class="r R-I">'+rBody+'</div>','Bordo punteggiato, solo contorno'),
+ H('R1-J','<div class="r R-J"><b>Key milestone</b><span class="d">Evidenza oro pallido (solo pietre miliari)</span></div>','Tinta oro: riservata a milestone')
+]);
+
+// C — cliccabili
+const cBody = '<b>Project card</b><span class="d">Breve descrizione del progetto</span>';
+const cTx = '<span class="tx"><b>Project card</b><span class="d">Breve descrizione</span></span>';
+sec('C · Riquadri cliccabili','Bordo accento + indicatore esplicito + hover, area di tocco ≥ 44 px. Lo stile C2-B (View details →) è approvato dal PM ed è il riferimento.',[
+ H('C2-A','<a class="click C-A" href="#" onclick="return false">'+cBody+'</a>','Bordo + freccia a destra'),
+ `<div class="cell"><span class="code">C2-B</span> <span class="ok-lab">★ approvato</span><div class="demo ok" style="display:block"><a class="click C-B" href="#" onclick="return false">${cBody}</a></div><small>Bordo accento + «View details →» in fondo</small></div>`,
+ H('C2-C','<a class="click C-C" href="#" onclick="return false">'+cBody+'</a>','Sollevamento in hover (debole su mobile)'),
+ H('C2-D','<a class="click C-D" href="#" onclick="return false">'+cBody+'</a>','Pieno accento (pesante per liste lunghe)'),
+ H('C2-E','<a class="click C-E" href="#" onclick="return false">'+cBody+'</a>','Barra accento sinistra + «Open ›»'),
+ H('C2-F','<a class="click C-F" href="#" onclick="return false">'+cTx+'</a>','Testo + freccia in cerchio a destra')
+]);
+
+// B — pulsanti
+const b = (c,t)=>`<button class="btn ${c}" type="button">${t}</button>`;
+sec('B · Pulsanti','Altezza minima 44 px. B1 = azione primaria, B2 = secondaria, B3 = solo icona, B4 = con freccia.',[
+ H('B1-A',b('B1-A','Explore my journey'),'Primario pieno pillola'),
+ H('B1-B',b('B1-B','Explore my journey'),'Primario tinta pallida'),
+ H('B1-C',b('B1-C','Explore my journey'),'Primario con ombra rialzata'),
+ H('B1-D',b('B1-D','Explore my journey'),'Primario sfumato verde→lilla'),
+ H('B1-E',b('B1-E','Explore'),'Primario squadrato, maiuscolo'),
+ H('B2-A',b('B2-A','Connect on LinkedIn'),'Secondaria contorno'),
+ H('B2-B',b('B2-B','Connect on LinkedIn'),'Secondaria contorno neutro'),
+ H('B2-C',b('B2-C','Connect on LinkedIn'),'Solo testo sottolineato'),
+ H('B2-D',b('B2-D','Connect on LinkedIn'),'Contorno lilla, angoli medi'),
+ H('B2-E',b('B2-E','Connect on LinkedIn'),'Linea inferiore'),
+ H('B3-A',`<button class="btn B3-A" type="button" aria-label="Mail">${ico('mail')}</button>`,'Icona, cerchio contorno'),
+ H('B3-B',`<button class="btn B3-B" type="button" aria-label="Mail">${ico('mail')}</button>`,'Icona, quadrato pieno'),
+ H('B3-C',`<button class="btn B3-C" type="button" aria-label="Mail">${ico('mail')}</button>`,'Icona, quadrato neutro'),
+ H('B3-D',`<button class="btn B3-D" type="button" aria-label="Mail">${ico('mail')}</button>`,'Icona, tinta lilla senza bordo'),
+ H('B4-A',b('B4-A','Explore my journey'),'Pieno + freccia giù'),
+ H('B4-B',b('B4-B','Connect on LinkedIn'),'Contorno + freccia esterna ↗'),
+ H('B4-C',b('B4-C','Back'),'Freccia a sinistra (indietro)'),
+ H('B4-D',b('B4-D','See my career path'),'Text-link con freccia')
+]);
+
+// S — simboli
+const names = ['mail','link','chip','cap','star','pin','flag'];
+const sCls = ['S-A','S-B','S-C','S-D','S-E','S-F','S-G','S-H'];
+const sNote = ['Linea sottile','Pieno','Cerchio tinta','Quadrato contorno','Quadrato pieno','Cerchio tratteggiato lilla','Quadrato tinta lilla','Linea spessa'];
+sec('S · Simboli / icone','Set di 7 icone (mail, link, chip, formazione, stella, luogo, bandiera) in 8 trattamenti.',
+ sCls.map((c,i)=>H('S1-'+'ABCDEFGH'[i], names.map(n=>`<span class="ic ${c}">${ico(n)}</span>`).join(''), sNote[i])));
+
+// L — label
+const lt = 'Mechatronics Engineer';
+sec('L · Label (sopra titoli)','Testo piccolo di apertura sezione.',
+ ['L-A','L-B','L-C','L-D','L-E','L-F'].map((c,i)=>H('L1-'+'ABCDEF'[i],`<span class="lab ${c}">${lt}</span>`,['Punto + spaziato (stile attuale)','Sottolineato neutro','Prefisso // lilla','Su fondo pieno','Filetti laterali','Numerato 01 —'][i])));
+
+// E — etichette/chip
+const ec = ['Karate First-Level Technician','Open Water Diver'];
+sec('E · Etichette / chip','Certificazioni, competenze, categorie. E1-G è un chip espandibile (cliccabile).',
+ ['E-A','E-B','E-C','E-D','E-E','E-F','E-G'].map((c,i)=>H('E1-'+'ABCDEFG'[i], (c==='E-G'?`<button class="chip ${c}" type="button">${ec[0]}</button>`:`<span class="chip ${c}">${ec[0]}</span><span class="chip ${c}">${ec[1]}</span>`), ['Pillola neutra','Pillola tinta verde','Contorno verde angoli lievi','Pieno lilla','Pallino accento','Solo sottolineatura','Espandibile con ▾ (cliccabile)'][i])));
+
+// G — badge
+const gb = (c,t)=>`<span class="bdg ${c}">${t}</span>`;
+sec('G · Badge','G1 = Key milestone (oro riservato alle pietre miliari). G2 = Now / stato. G3 = badge di altro tipo (ramo, COVID).',[
+ `<div class="cell"><span class="code">G1-A</span> <span class="ok-lab">★ approvato</span><div class="demo ok">${gb('G1-A','Key milestone')}</div><small>Oro pieno + stella (approvato)</small></div>`,
+ H('G1-B',gb('G1-B','Key milestone'),'Oro contorno + stella'),
+ H('G1-C',gb('G1-C','Key milestone'),'Tinta oro + barra laterale'),
+ H('G1-D',gb('G1-D','Key milestone'),'Oro pieno, angoli asimmetrici ✦'),
+ H('G1-E',gb('G1-E','Key milestone'),'Alone oro + rombo'),
+ H('G2-A',gb('G2-A','Now'),'Now pieno verde'),
+ H('G2-B',gb('G2-B','Now'),'Now tinta + pallino'),
+ H('G2-C',gb('G2-C','Now'),'Now contorno'),
+ H('G2-D',gb('G2-D','Now'),'Now con pallino pulsante'),
+ H('G3-A',gb('G3-A','Parallel'),'Ramo parallelo (lilla)'),
+ H('G3-B',gb('G3-B','Stage'),'Ramo breve (arancio, tinta)'),
+ H('G3-C',gb('G3-C','COVID-19'),'COVID (rosso pieno)'),
+ H('G3-D',gb('G3-D','Stage'),'Ramo breve (arancio, contorno)')
+]);
+
+// T — tag
+const tt = ['PLC','Modbus','Python'];
+const tn = ['Con # verde','Bordo neutro','Barra laterale','Monospazio lilla','Freccia (cartellino)','Solo elenco puntato'];
+sec('T · Tag (competenze/argomenti, non cliccabili)','Mini-etichette di elenco.',
+ ['T-A','T-B','T-C','T-D','T-E','T-F'].map((c,i)=>H('T1-'+'ABCDEF'[i],tt.map(x=>`<span class="tg ${c}">${x}</span>`).join(''),tn[i])));
+
+// F — frecce
+sec('F · Frecce','Indicatori di azione/direzione, area di tocco ≥ 44 px.',[
+ H('F1-A','<button class="ar F-A" type="button" aria-label="Avanti">→</button><button class="ar F-A" type="button" aria-label="Giù">↓</button><button class="ar F-A" type="button" aria-label="Esterno">↗</button>','Carattere nudo'),
+ H('F1-B','<button class="ar F-B" type="button" aria-label="Avanti">→</button><button class="ar F-B" type="button" aria-label="Giù">↓</button><button class="ar F-B" type="button" aria-label="Esterno">↗</button>','Cerchio contorno'),
+ H('F1-C','<button class="ar F-C" type="button" aria-label="Avanti">→</button><button class="ar F-C" type="button" aria-label="Giù">↓</button><button class="ar F-C" type="button" aria-label="Esterno">↗</button>','Quadrato pieno'),
+ H('F1-D','<button class="ar F-D" type="button">Next <span></span></button>','Freccia disegnata con linea + testo'),
+ H('F1-E','<button class="ar F-E" type="button" aria-label="Avanti"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><button class="ar F-E" type="button" aria-label="Chevron"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>','SVG linea spessa / chevron'),
+ H('F1-F','<button class="ar F-F" type="button" aria-label="Indietro">←</button><button class="ar F-F" type="button" aria-label="Avanti">→</button>','Coppia prev/next neutra, accento in hover')
+]);
+
+// M — tema
+sec('M · Bottone tema chiaro/scuro','Tutti ≥ 44 px (richiesta PM: uniformi agli altri elementi su smartphone). Funzionano davvero.',[
+ H('M1-A','<button class="tb M-A tt" type="button" aria-label="Tema">☀</button>','Cerchio con simbolo (attuale, ma 44 px)'),
+ H('M1-B','<button class="tb M-B tt" type="button">☀ Light</button>','Pillola con testo'),
+ H('M1-C','<button class="tb M-C tt" type="button" aria-label="Tema">◐</button>','Quadrato tinta, simbolo mezzo-pieno'),
+ H('M1-D','<button class="tb M-D tt" type="button" aria-label="Tema"><span><i>☾</i><i>☀</i></span></button>','Interruttore a scorrimento'),
+ H('M1-E','<button class="tb M-E tt" type="button">◐ Theme</button>','Angoli medi + testo')
+]);
+
+// N — lingua
+sec('N · Bottone lingua','Esempio EN / IT (solo estetico in questa pagina).',[
+ H('N1-A','<button class="tb N-A" type="button">EN</button><button class="tb N-A" type="button">IT</button>','Due pillole separate'),
+ H('N1-B','<button class="tb N-B" type="button">EN ▾</button>','Menu a tendina (stile contorno)'),
+ H('N1-C','<button class="tb N-C" type="button">🌐 EN</button>','Globo + codice, tinta lilla'),
+ H('N1-D','<div class="seg"><button class="on" type="button">EN</button><button type="button">IT</button></div>','Segmentato'),
+ H('N1-E','<div class="N-E"><button class="on" type="button">EN</button><i>/</i><button type="button">IT</button></div>','Testo con sottolineatura attiva')
+]);
+
+// V — versione
+sec('V · Versione (decisione 2: stile e posizione)','Proposte per mostrare «BETA 1.2.0»; la posizione consigliabile è indicata nella nota.',[
+ H('V1-A','<span class="V-A">BETA 1.2.0</span>','Etichetta con bordo — vicino al logo, in alto'),
+ H('V1-B','<span class="V-B">v1.2.0-beta</span>','Monospazio discreto — nel footer'),
+ H('V1-C','<span class="V-C">BETA 1.2.0</span>','Pillola lilla — accanto a M.A. nell\'header'),
+ H('V1-D','<span class="V-D">Beta preview · 1.2.0</span>','Fascia a tutta larghezza — sotto l\'header'),
+ H('V1-E','<span class="V-E">Beta 1.2.0 · aggiornato 2026-12-29</span>','Riga con filetto — chiusura della pagina')
+]);
+
+document.getElementById('root').innerHTML = sections.join('');
+const body = document.body;
+const upd = () => { const l = body.classList.contains('light'); document.getElementById('themeBtn').textContent = l ? '☾ Tema scuro' : '☀ Tema chiaro'; };
+const flip = () => { body.classList.toggle('light'); upd(); };
+document.getElementById('themeBtn').onclick = flip;
+document.querySelectorAll('.tt').forEach(x => x.onclick = flip);
+document.querySelectorAll('.seg').forEach(s => s.onclick = e => { if (e.target.tagName==='BUTTON'){ s.querySelectorAll('button').forEach(b=>b.classList.remove('on')); e.target.classList.add('on'); }});
+document.querySelectorAll('.N-E').forEach(s => s.onclick = e => { if (e.target.tagName==='BUTTON'){ s.querySelectorAll('button').forEach(b=>b.classList.remove('on')); e.target.classList.add('on'); }});
+if (location.hash === '#light') body.classList.add('light');
+upd();
+</script>
+</body>
+</html>

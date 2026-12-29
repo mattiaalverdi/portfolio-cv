@@ -8,7 +8,7 @@ Repository pubblica del lavoro `01 - NewCVStructure`.
 
 Per l'anteprima locale, aprire `src\index.html` nel browser.
 
-**Stato:** beta 1.2.0 pubblicata su GitHub Pages (https://mattiaalverdi.github.io/portfolio-cv/). Il sito usa pannelli navigabili, tema chiaro/scuro, timeline a metropolitana (SVG disegnato da JS, date dal CV di ottobre 2024) e contenuti modificabili da `source/content/content.json`. Branch di lavoro locale `master`; il workflow Pages parte da `main` (`git push origin master:main`).
+**Stato:** beta 1.2.1 pubblicata su GitHub Pages (https://mattiaalverdi.github.io/portfolio-cv/). Il sito usa pannelli navigabili, tema chiaro/scuro, timeline a metropolitana (SVG disegnato da JS, date dal CV di ottobre 2024) e contenuti modificabili da `source/content/content.json`. Branch di lavoro locale `master`; il workflow Pages parte da `main` (`git push origin master:main`).
 
 Struttura: `00 - input` (materiale di partenza, non pubblicato su Pages), `01 - log`, `02 - output` (`src` = sito pubblicato, `05 - ui-library` = guida di design e test UI, `06 - archivio-test-validati` = test validati archiviati; `src/media` = video R290), `03 - skills`, `04 - prompts`. Il CV PDF e gli estratti di testo sono esclusi da `.gitignore` (dati personali).
 

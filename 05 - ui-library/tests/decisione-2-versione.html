@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Decisione 2 — Versione beta</title>
+<style>
+:root{--ink:#f3f5ff;--muted:#a7aec4;--base:#0b1020;--panel:#11182a;--line:rgba(191,204,238,.2);--mint:#89f0d0;--lilac:#a69aff;--milestone:#ffd166;--onmint:#07120f}
+body[data-theme=light]{--ink:#0b1020;--muted:#46516b;--base:#edf3f1;--panel:#f8fbfa;--line:rgba(43,67,82,.2);--mint:#066b57;--lilac:#6358be;--milestone:#8a5a00;--onmint:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--base);color:var(--ink);font:16px/1.6 "Segoe UI",Arial,sans-serif;overflow-x:hidden}
+.bar{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;padding:1rem 1.25rem;border-bottom:1px solid var(--line)}
+.bar h1{font-size:1.2rem;margin:0}
+.toggle{min-width:44px;min-height:44px;padding:0 1rem;border:1px solid var(--mint);background:transparent;color:var(--mint);border-radius:8px;font:inherit;cursor:pointer}
+main{max-width:1250px;margin:0 auto;padding:1.25rem}
+.note{color:var(--muted);max-width:75ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:1rem}
+.mock{border:1px solid var(--line);border-radius:10px;background:var(--panel);overflow:hidden;position:relative;min-width:0}
+.label{padding:.5rem .9rem;border-bottom:1px solid var(--line);font-size:.85rem;color:var(--muted)}
+.code{display:inline-block;background:var(--milestone);color:#111;font:700 .85rem monospace;padding:.1rem .55rem;border-radius:99px;margin-right:.5rem}
+.site{position:relative;overflow:hidden;min-height:300px;padding:0 0 3rem}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.7rem .9rem;border-bottom:1px solid var(--line);font-weight:700}
+.hd nav{display:flex;gap:.7rem;font-weight:400;color:var(--muted);font-size:.85rem}
+.hero{padding:1.2rem .9rem}
+.hero h2{margin:.2rem 0;font-size:1.4rem;line-height:1.2}
+.hero p{color:var(--muted);margin:.3rem 0}
+.ft{position:absolute;left:0;right:0;bottom:0;padding:.6rem .9rem;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+.b{font:700 .75rem/1 monospace;letter-spacing:.08em;white-space:nowrap}
+/* A pillola in header */
+.A{border:1px solid var(--lilac);color:var(--lilac);border-radius:99px;padding:.35rem .7rem}
+/* B banner a tutta larghezza */
+.B{display:block;background:color-mix(in srgb,var(--lilac) 18%,transparent);border-bottom:1px solid var(--lilac);padding:.55rem .9rem;font:.85rem "Segoe UI",sans-serif;color:var(--ink);letter-spacing:0}
+/* C fisso in basso a destra */
+.C{position:absolute;right:.7rem;bottom:.7rem;background:var(--lilac);color:#0b1020;padding:.5rem .75rem;border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+/* D footer testuale */
+.D{color:var(--muted);letter-spacing:.04em;font-weight:400}
+/* E nastro angolare */
+.E{position:absolute;top:.9rem;left:-2.3rem;width:9rem;text-align:center;transform:rotate(-45deg);background:var(--milestone);color:#111;padding:.3rem 0;z-index:2}
+/* F accanto al logo */
+.F{background:var(--lilac);color:#0b1020;border-radius:4px;padding:.25rem .45rem;margin-left:.5rem;vertical-align:middle}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--milestone);margin-right:.4rem}
+</style>
+</head>
+<body data-theme="dark">
+<div class="bar"><h1>Decisione 2 — Stile e posizione della versione (V2-A … V2-F)</h1><button class="toggle" id="t" type="button" aria-label="Tema chiaro/scuro">☀ / ☾ Tema</button></div>
+<main>
+<p class="note">Sei combinazioni stile + posizione. Il testo di versione è quello attuale (BETA 1.2.0). Il contenuto dell'avviso beta resta invariato: cambia solo come e dove appare.</p>
+<div class="grid" id="g"></div>
+</main>
+<script>
+const hero=`<div class="hero"><p class="b" style="color:var(--mint)">MECHATRONICS ENGINEER</p><h2>Driven by challenges and committed to continuous growth.</h2><p>This portfolio is a beta preview and is still being reviewed.</p></div>`;
+const hd=(extra="",mid="")=>`<div class="hd"><span>M.A.${mid}</span><nav><span>Home</span><span>Timeline</span><span>Skills</span></nav>${extra}</div>`;
+const v=[
+["V2-A","Pillola nell'header, a destra della navigazione",`<div class="site">${hd('<span class="b A">BETA 1.2.0</span>')}${hero}<div class="ft">© Mattia Alverdi</div></div>`],
+["V2-B","Banner a tutta larghezza sopra l'header (con testo esteso)",`<div class="site"><div class="B"><span class="b" style="color:var(--lilac)">BETA 1.2.0</span> — anteprima in revisione</div>${hd()}${hero}<div class="ft">© Mattia Alverdi</div></div>`],
+["V2-C","Badge fisso in basso a destra (sempre visibile, solido)",`<div class="site">${hd()}${hero}<div class="ft">© Mattia Alverdi</div><span class="b C">BETA 1.2.0</span></div>`],
+["V2-D","Solo footer, testo discreto (versione + data build)",`<div class="site">${hd()}${hero}<div class="ft"><span class="b D"><span class="dot"></span>v1.2.0 beta</span> · © Mattia Alverdi</div></div>`],
+["V2-E","Nastro diagonale nell'angolo (molto evidente)",`<div class="site"><span class="b E">BETA 1.2.0</span>${hd('','')}${hero}<div class="ft">© Mattia Alverdi</div></div>`],
+["V2-F","Tag piccolo accanto al logo (stile software)",`<div class="site">${hd('','<span class="b F">BETA 1.2.0</span>')}${hero}<div class="ft">© Mattia Alverdi</div></div>`]];
+document.getElementById("g").innerHTML=v.map(([c,d,h])=>`<div class="mock"><div class="label"><span class="code">${c}</span>${d}</div>${h}</div>`).join("");
+document.getElementById("t").onclick=()=>document.body.dataset.theme=document.body.dataset.theme==="dark"?"light":"dark";
+</script>
+</body>
+</html>

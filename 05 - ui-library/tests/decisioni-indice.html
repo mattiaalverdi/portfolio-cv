@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Indice decisioni — portfolio-cv</title>
+<style>
+:root{--ink:#f3f5ff;--muted:#a7aec4;--base:#0b1020;--panel:#11182a;--line:rgba(191,204,238,.25);--mint:#89f0d0;--milestone:#ffd166}
+body[data-theme=light]{--ink:#0b1020;--muted:#46516b;--base:#edf3f1;--panel:#f8fbfa;--line:rgba(43,67,82,.28);--mint:#066b57;--milestone:#8a5a00}
+*{box-sizing:border-box}
+body{margin:0;background:var(--base);color:var(--ink);font:16px/1.6 "Segoe UI",Arial,sans-serif;overflow-x:hidden}
+.bar{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;padding:1rem 1.25rem;border-bottom:1px solid var(--line)}
+.bar h1{font-size:1.2rem;margin:0}
+.toggle{min-width:44px;min-height:44px;padding:0 1rem;border:1px solid var(--mint);background:transparent;color:var(--mint);border-radius:8px;font:inherit;cursor:pointer}
+main{max-width:900px;margin:0 auto;padding:1.25rem}
+p{color:var(--muted)}
+a.row{display:flex;gap:1rem;align-items:center;min-height:64px;padding:.8rem 1rem;margin-bottom:.6rem;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink);text-decoration:none}
+a.row:hover,a.row:focus-visible{border-color:var(--mint);outline:none}
+.n{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--milestone);color:#111;font-weight:700}
+a.row small{display:block;color:var(--muted)}
+.cod{margin-left:auto;font:.8rem monospace;color:var(--mint);white-space:nowrap}
+</style>
+</head>
+<body data-theme="dark">
+<div class="bar"><h1>Indice decisioni — Quest 3</h1><button class="toggle" id="t" type="button" aria-label="Tema chiaro/scuro">☀ / ☾ Tema</button></div>
+<main>
+<p>Ogni pagina propone varianti con codice visibile. Rispondi con i codici scelti (es. «1: F1-C, 2: V2-A…»).</p>
+<a class="row" href="decisione-1-font.html"><span class="n">1</span><div><b>Font</b><small>attuale + 5 alternative</small></div><span class="cod">F1-A…F</span></a>
+<a class="row" href="decisione-2-versione.html"><span class="n">2</span><div><b>Versione beta</b><small>stile e posizione</small></div><span class="cod">V2-A…F</span></a>
+<a class="row" href="decisione-3-transizioni.html"><span class="n">3</span><div><b>Riquadri di passaggio tra sezioni</b><small>pulsanti Explore / LinkedIn / CV</small></div><span class="cod">T3-A…F</span></a>
+<a class="row" href="decisione-4-timeline-card.html"><span class="n">4</span><div><b>Card timeline e key milestone</b><small>senza colori sovrapposti</small></div><span class="cod">K4-A…F</span></a>
+<a class="row" href="decisione-5-testo-interattivo.html"><span class="n">5</span><div><b>Testo interattivo vs statico</b><small>About the curriculum</small></div><span class="cod">X5-A…F</span></a>
+<a class="row" href="decisione-6-skills-atomo.html"><span class="n">6</span><div><b>Atomo delle skill</b><small>un elettrone per skill, 2D/3D, hover e click</small></div><span class="cod">A6-A…E</span></a>
+<a class="row" href="decisione-7-foto.html"><span class="n">7</span><div><b>Foto dei progetti senza crop</b><small>contain, galleria, lightbox</small></div><span class="cod">P7-A…E</span></a>
+</main>
+<script>document.getElementById("t").onclick=()=>document.body.dataset.theme=document.body.dataset.theme==="dark"?"light":"dark"</script>
+</body>
+</html>
