@@ -84,3 +84,5 @@ ecco i commenti della review dei contenuti di ieri.
   - nella sezione di lavoro in daikin fai tipo un elenco puntato con i progetti (attualmente solo uno) metti il titolo e una molto breve descrizione con il link di andare ai dettagli ![1798552108500](image/portfolio-cvprompt_261228/1798552108500.png)
   - la scritta key milestone vorrei avesse un colore differente, fai un test di timeline con diversi colori che attenzionano la milestone e anche diversi stili
   - nella master thesis fai capire che hai fatto pure design elettrico e meccanico oltre che automazione (2 frasi in tutto, manteniamo la sintesi)
+- nei project:
+  - belle le foto, in quella della master thesis metterei un criostato per evidenziare meglio l'aspetto sperimentale. quindi metteri la foto 2.7  o la 3.23. fai un test con la preview di entrambe.

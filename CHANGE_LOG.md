@@ -1,5 +1,11 @@
 # CHANGE LOG — NewCVStructure
 
+## Iterazione 23 — 2026-12-29
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| CREA | `02 - output/r290-test/test3` | Q1.2: ruolo, titolo, fase Production, scope of work, norme IEC, video mp4 incorporato. |
+
 ## Iterazione 22 — 2026-12-29
 
 | Azione | File / Percorso | Note |
@@ -17,6 +23,12 @@
 | TEST | Edge headless | 10 pannelli × 2 temi × desktop 1280 / mobile 412x915: nessun overflow orizzontale, nessun errore JS |
 | NOTA | `site-prototype` | Non toccato; pubblicazione in coda |
 
+
+## Iterazione 23 — 2026-12-29
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| CREA | `02 - output/r290-test/test3` | Q1.2: ruolo, titolo, fase Production, scope of work, norme IEC, video mp4 incorporato. |
 
 ## Iterazione 22 — 2026-12-29
 

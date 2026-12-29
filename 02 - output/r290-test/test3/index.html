@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b1020">
+    <title>VFD for heatpump Design &amp; Testing — R290 Small Inverter Chiller (EWYK-CZ)</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+      .r290 h2:not(#r290-title) { font-size: clamp(1.3rem, 3vw, 1.7rem); margin-top: 2rem; }
+      .r290 h2 > span { display: block; margin-bottom: 0.25rem; font-size: 0.7rem; letter-spacing: 0.1em; color: var(--mint); }
+      .r290 .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.8rem; margin: 1.4rem 0; }
+      .r290 .fact { padding: 0.9rem 1rem; border: 1px solid var(--line); border-left: 3px solid var(--mint); border-radius: 10px; background: var(--panel); }
+      .r290 .fact b { display: block; font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--mint); margin-bottom: 0.25rem; }
+      .r290 .phases { list-style: none; margin: 1.2rem 0; padding: 0; display: grid; gap: 0.7rem; counter-reset: ph; }
+      .r290 .phases li { position: relative; padding: 0.8rem 1rem 0.8rem 3.2rem; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); }
+      .r290 .phases li::before { counter-increment: ph; content: counter(ph); position: absolute; left: 0.9rem; top: 0.8rem; width: 1.6rem; height: 1.6rem; border-radius: 50%; border: 2px solid var(--mint); display: grid; place-items: center; font-size: 0.8rem; font-weight: 800; color: var(--mint); }
+      .r290 .phases li.now { border-color: var(--mint); }
+      .r290 .phases strong { display: block; }
+      .r290 .phases span { color: var(--muted); font-size: 0.9rem; }
+      .r290 .roles { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.6rem; list-style: none; padding: 0; margin: 1rem 0; }
+      .r290 .roles li { padding: 0.6rem 0.9rem; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); font-size: 0.9rem; }
+      .r290 .roles li.me { border-color: var(--lilac); }
+      .r290 .roles em { display: block; font-style: normal; color: var(--muted); font-size: 0.8rem; }
+      .r290 .videos { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; margin: 1rem 0; }
+      .r290 .videos figure { margin: 0; }
+      .r290 .hero-video { margin: 1rem 0; max-width: 900px; }
+.r290 .hero-video video { width: 100%; border-radius: 10px; background: #000; display: block; }
+.r290 .videos iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 10px; background: #000; }
+      .r290 .photos { display: grid; grid-template-columns: minmax(240px, 420px); gap: 1rem; margin: 1rem 0; }
+      .r290 .photos img { width: 100%; height: auto; border-radius: 10px; display: block; }
+      .r290 figcaption { color: var(--muted); font-size: 0.8rem; margin-top: 0.35rem; }
+      .r290 .notice { padding: 0.7rem 1rem; border: 1px dashed var(--line); border-radius: 10px; color: var(--muted); font-size: 0.85rem; }
+    </style>
+  </head>
+  <body>
+    <main id="main">
+      <section class="section-shell section-block panel detail-panel is-active r290" aria-labelledby="r290-title">
+        <div class="detail-content">
+          <p class="eyebrow">Projects · Daikin Applied Europe · 2024 — present</p>
+          <h2 id="r290-title">VFD for heatpump Design &amp; Testing</h2>
+          <p class="lede">Design and validation of the Variable Frequency Drive (VFD) and the electrical panel of the Daikin Applied R290 Small Inverter Chiller (EWYK-CZ). My role: design leader of the project, and hardware test &amp; design engineer.</p>
+          <div class="tag-row"><span>VFD design &amp; testing</span><span>Standards compliance</span><span>Test automation</span><span>Electrical panel</span><span>Hardware validation</span><span>R290 safety</span></div>
+
+          <div class="facts">
+            <div class="fact"><b>Chiller</b>R290 Small Inverter Chiller (EWYK-CZ)</div>
+            <div class="fact"><b>Company</b>Daikin Applied Europe</div>
+            <div class="fact"><b>My scope</b>VFD and electrical panel</div>
+            <div class="fact"><b>My role</b>Design leader · Hardware test &amp; design engineer</div>
+          </div>
+
+          <h2><span>01 · THE PROJECT</span>The electronics behind a natural-refrigerant chiller</h2>
+          <p>The R290 Small Inverter Chiller (EWYK-CZ) is a compact air-cooled chiller and heat pump from the new Daikin Applied R290 range, with a dedicated Safety Shield concept for the natural refrigerant. My work covers its electrical heart, not the whole machine: the VFD that controls the compressor, the electrical panel that hosts it, and the test process that proves both.</p>
+
+          <h2><span>02 · OBJECTIVES</span>What the project has to deliver</h2>
+          <ul>
+            <li>Develop and validate the inverter drive and the electrical panel as one system.</li>
+            <li>Define a repeatable test process: functional, electrical and safety checks on every unit.</li>
+            <li>Plan and run the tests needed to certify the product against the applicable safety, EMC and protection-degree standards.</li>
+            <li>Prepare documentation and test equipment for the transition to series production.</li>
+          </ul>
+
+          <h2><span>03 · FROM CONCEPT TO PRODUCTION</span>How the work progressed</h2>
+          <ol class="phases">
+            <li><strong>Concept</strong><span>Requirements, applications and first evaluation of the drive and panel solution.</span></li>
+            <li><strong>Prototype</strong><span>Design and build of the drive and panel prototypes, with the first test plans.</span></li>
+            <li><strong>Validation</strong><span>Testing of panel and drive, test bench development and certification tests against the reference standards.</span></li>
+                      <li><strong>Production</strong><span>Transfer to series production: panel assembly, end-of-line test process and production documentation.</span></li>
+          </ol>
+
+          <h2><span>04 · SCOPE OF WORK</span>What I worked on</h2>
+          <ul class="roles">
+            <li class="me">VFD for the heat pump<em>Design &amp; testing</em></li>
+            <li>Electrical panel<em>Design &amp; manufacturing</em></li>
+            <li>Automated test bench<em>Hardware &amp; software</em></li>
+            <li>Test plan &amp; certification<em>Safety · EMC · IP degree</em></li>
+          </ul>
+
+          <h2><span>05 · MY CONTRIBUTION</span>From design to test bench</h2>
+          <ul>
+            <li>Design leader of the project: coordinated the design of the VFD and the electrical panel, together with partners and suppliers.</li>
+            <li>Took part in the hardware design and in the testing of the panel and the drive, and followed the manufacturing of the electrical panel.</li>
+            <li>Defined the test plan to reach certification against IEC 61800-5-1 (electrical safety), IEC 61800-3 (EMC) and IEC 60529 (IP degree of protection).</li>
+            <li>Prepared the test plan for the panels and kept the electrical schematics aligned with design changes.</li>
+            <li>Developed test software for the automated bench, with operator confirmation steps for the checks that need a person.</li>
+            <li>Collected and sorted wiring and test defects, and sent recaps of decisions and actions to stakeholders.</li>
+          </ul>
+
+          <h2><span>06 · RESULTS</span>What has been achieved</h2>
+          <ul>
+            <li>The project progressed from concept to prototype and validation.</li>
+            <li>Test plans, technical documentation and an automated test bench defined and in use.</li>
+            <li>The electrical panel and the VFD were developed, manufactured and tested for the R290 chiller.</li>
+          </ul>
+          <p class="notice">Results are described at a high level: this page contains only general, non-confidential information.</p>
+
+          <h2><span>07 · THE CHILLER</span>Public videos and pictures from Daikin</h2>
+          <figure class="hero-video"><video controls autoplay muted loop playsinline preload="auto" poster="media/ewa-yk-cz-poster.jpg"><source src="media/ewa-yk-cz.mp4" type="video/mp4"></video><figcaption>Daikin EWA/YK-CZ — official video. Source: <a href="https://www.linkedin.com/posts/daikin-applied-europe_daikin-hvac-heatpump-activity-7477303009513918464-66a0">Daikin Applied Europe on LinkedIn</a>. © Daikin.</figcaption></figure>
+          <div class="videos">
+            <figure><iframe src="https://www.youtube-nocookie.com/embed/n8CHP-T9ljE" title="Daikin Applied R290 Safety Concept" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe><figcaption>Safety Concept — Safety Shield overview. Video: Daikin Applied Europe.</figcaption></figure>
+            <figure><iframe src="https://www.youtube-nocookie.com/embed/SY0pOHoyIno" title="EW(A)YK-CZ chiller and heat pump" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe><figcaption>EW(A)YK-CZ chiller and heat pump. Video: Daikin Applied Europe.</figcaption></figure>
+            <figure><iframe src="https://www.youtube-nocookie.com/embed/w1vGzMCle6M" title="EWA/YK-CZ series explained" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe><figcaption>EWA/YK-CZ series explained. Video: Daikin Applied Europe.</figcaption></figure>
+          </div>
+          <div class="photos">
+            <figure><img loading="lazy" alt="Daikin R290 air-cooled unit installed on a rooftop" src="https://www.daikin-ce.com/en_us/press-releases/2026/r-290-applied-heat-pumps/_jcr_content/root/main_container/content_container/simple_container/twocolumncontainer_9/column-container-2/image.coreimg.jpeg/1773045151852/ewa-y-k-cz-rooftop-800x600.jpeg" onerror="this.closest('figure').hidden=true"><figcaption>EWA(Y)K-CZ on a rooftop. © Daikin.</figcaption></figure>
+          </div>
+          <p class="notice">Sources: <a href="https://www.daikin-ce.com/en_us/press-releases/2026/r-290-applied-heat-pumps.html">Daikin press release on the R290 Applied heat pumps</a>. Video and pictures are official Daikin marketing material.</p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

@@ -73,3 +73,20 @@ questa immagine eliminala, io ho seguito solo queste unità: ![1798552776526](im
 R290 Small Inverter Chiller (EWYK-CZ) con questo nome come titolo sembra che abbia sviluppato il chiller, in realtà ho sviluppato il VFD e fatto il manufactoring del quadro elettrico.. adegua i titoli.
 ---
 **ESITO:** Pagina test 1 aggiornata (`02 - output\r290-test\test1`, non pubblicata): titolo ora 'VFD design & testing' con il chiller R290 SIC (EWYK-CZ) come contesto, perimetro dichiarato = VFD + quadro elettrico; ruolo 'design leader · hardware design & test'; DP e stato rimossi, sostituiti da Concept -> Prototype -> Validation senza dettagli interni; aggiunto il post LinkedIn ufficiale Daikin Applied Europe (embed funzionante, trovato dal testo del post: se intendevi un altro video dimmi il link); eliminata la foto 'industrial site', resta solo quella delle unita' EWA(Y)K-CZ su tetto. Nota: ho tenuto anche i 3 video YouTube - dimmi se toglierne.
+
+#### q1.2
+in my role metteri "test & design" come ordine in my role, quindi Design leader · Hardware test & design engineer
+il titolo nel progetto del portfolio sarà VFD for heatpump Design & Testing
+![1798553954534](image/portfolio-cvprompt_261229/1798553954534.png)
+manca la fase di production (ex dp4)
+
+![1798554061857](image/portfolio-cvprompt_261229/1798554061857.png)
+questa parte non mi piace particolarmente, forse potremmo riformularla o sostituirla con un'altro
+
+![1798554089546](image/portfolio-cvprompt_261229/1798554089546.png)
+inserirei anche il piano di test con il raggiugnimento della certificazione secondo gli standard:
+61800-5-1, 61800-3, 60529: ( quindi sicurezza elettrica, emc, e IP grade)
+
+non vedo il video, lo voglio in chiaro che parta, trova un modo per scaricarlo e incorporarlo.
+e poi linka il post LinkedIn ufficiale Daikin Applied Europe.
+**ESITO:** Nuova versione in `02 - output\r290-test\test3` (test1 e test2 intatti, non pubblicata): ruolo 'Design leader · Hardware test & design engineer'; titolo 'VFD for heatpump Design & Testing'; aggiunta la fase Production (4 fasi: Concept, Prototype, Validation, Production); sezione Team sostituita da 'Scope of work' (VFD, quadro elettrico, banco di test automatico, piano di test e certificazione); aggiunto il piano di test verso IEC 61800-5-1, IEC 61800-3, IEC 60529 (sicurezza elettrica, EMC, grado IP) in obiettivi e contributo; video Daikin EWA/YK-CZ scaricato dal post LinkedIn (mp4 720p, 10,7 MB in `media\`) e incorporato con avvio automatico (muto, loop: i browser bloccano l'audio automatico), con link al post ufficiale. Da verificare: sigle norme con prefisso IEC (hai scritto solo i numeri); la sezione 'Scope of work' e' una proposta, dimmi se la preferisci diversa; i diritti di ridistribuire il video su GitHub Pages sono di Daikin (hai detto che e' pubblicabile).
