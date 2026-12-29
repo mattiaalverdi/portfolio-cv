@@ -56,4 +56,20 @@ quindi sposta la beta attualmente on line nella cartella "src" o "source", metti
 nel mentre preparo la q2 con la review dei contenuti di ieri
 **ESITO:** (1) Sito ufficiale spostato in `src\` (index, styles, cv, profile, img, source/content, README); workflow Pages, README, PROJECT_CONTEXT e build_theses.py aggiornati; la beta resta 1.1.8. (2) Ricerca nella directory ufficiale (sola lettura) e ricerca web pubblica completate. (3) Pagina riassuntiva `R290 Small Inverter Chiller (EWYK-CZ)` in `02 - output\r290-test\test1\index.html` (test 1, NON pubblicata): scopo, obiettivi, fasi DP1-DP4+, team per ruoli, mio contributo, risultati, 3 video YouTube Daikin (embed) e 2 foto marketing con credito. RISERVATEZZA: omessi nomi colleghi, date delle fasi/riunioni, scadenze, fornitori/laboratori, valori tecnici; i nomi dei colleghi sono solo per ruolo. DA VERIFICARE da te: (a) `DP1-DP4+` e lo stato 'DP4+ in corso' sono interni - vanno bene pubblici? (b) 'gate approvato' per DP2/DP3 si basa sulle slide DP; (c) i risultati sono qualitativi perche' non ho trovato esiti quantitativi validati (UNKNOWN); (d) le foto sono linkate dal sito Daikin (non copiate: i diritti di riuso non sono verificati).
 
+#### q1.1
+ottima impostazione della pagina, vorrei che facessi capire meglio che sono stato il design leader/prj leader del progetto R290 Small Inverter Chiller.
+ero design leader del progetto e anche componente del design dell'hardware e dei test. 
+
+i DP non vorrei li mostrassi pubblicamente, però vorrei che mostrassi il concetto che si è partiti dal concept al prototipo e poi alla validazione, senza entrare nei dettagli interni delle fasi e nei nomi ufficiali.
+
+lo status del progetto non lo metteri.
+
+vorrei che inserissi il video che ho trovato su linkedin, è pubblico, quindi pubblicabile
+![1798552741720](image/portfolio-cvprompt_261229/1798552741720.png)
+
+![1798552753435](image/portfolio-cvprompt_261229/1798552753435.png)
+questa immagine eliminala, io ho seguito solo queste unità: ![1798552776526](image/portfolio-cvprompt_261229/1798552776526.png)
+
+R290 Small Inverter Chiller (EWYK-CZ) con questo nome come titolo sembra che abbia sviluppato il chiller, in realtà ho sviluppato il VFD e fatto il manufactoring del quadro elettrico.. adegua i titoli.
 ---
+**ESITO:** Pagina test 1 aggiornata (`02 - output\r290-test\test1`, non pubblicata): titolo ora 'VFD design & testing' con il chiller R290 SIC (EWYK-CZ) come contesto, perimetro dichiarato = VFD + quadro elettrico; ruolo 'design leader · hardware design & test'; DP e stato rimossi, sostituiti da Concept -> Prototype -> Validation senza dettagli interni; aggiunto il post LinkedIn ufficiale Daikin Applied Europe (embed funzionante, trovato dal testo del post: se intendevi un altro video dimmi il link); eliminata la foto 'industrial site', resta solo quella delle unita' EWA(Y)K-CZ su tetto. Nota: ho tenuto anche i 3 video YouTube - dimmi se toglierne.

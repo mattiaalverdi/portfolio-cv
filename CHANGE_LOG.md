@@ -1,5 +1,11 @@
 # CHANGE LOG — NewCVStructure
 
+## Iterazione 22 — 2026-12-29
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| MOD | `02 - output/r290-test/test1/index.html` | Q1.1: titolo VFD design & testing, ruolo design leader, niente DP/status, concept-prototipo-validazione, embed LinkedIn, rimossa foto industrial. |
+
 ## Iterazione 21 — 2026-12-28 (Quest 2, beta 1.2.0 — test6, non pubblicata)
 
 | Azione | File / Percorso | Note |
@@ -11,6 +17,12 @@
 | TEST | Edge headless | 10 pannelli × 2 temi × desktop 1280 / mobile 412x915: nessun overflow orizzontale, nessun errore JS |
 | NOTA | `site-prototype` | Non toccato; pubblicazione in coda |
 
+
+## Iterazione 22 — 2026-12-29
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| MOD | `02 - output/r290-test/test1/index.html` | Q1.1: titolo VFD design & testing, ruolo design leader, niente DP/status, concept-prototipo-validazione, embed LinkedIn, rimossa foto industrial. |
 
 ## Iterazione 21 — 2026-12-29
 

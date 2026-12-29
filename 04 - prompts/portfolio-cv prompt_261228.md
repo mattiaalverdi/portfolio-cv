@@ -74,3 +74,13 @@ prepara il nuovo sito beta con avanzamento di versione a seguito dei feedback de
 **ESITO:** parziale/pronto in test, nulla pubblicato. (1) Logo attuale confermato, nessuna modifica. (2) Diagonale kickboxing e fix mobile S25 confermati: restano in coda e sono già inclusi in test6, da pubblicare insieme alla prossima release. (3) Beta 1.2.0 pronta in `02 - output\timeline-test\test6\` (home, profilo, nuova sezione Beyond work, intro di tutte le pagine; testi e punti aperti in `Questionari\08 - Testi e versioni.md`). Punti da confermare: link Coursera e diario SSI, loghi UNIPD/Marconi, foto, date Daikin, traduzioni materie. (4) Repo privata: GitHub Pages da repo privata richiede un piano Pro/Team/Enterprise; con piano Free il repo deve restare pubblico, e rendendolo privato il sito va offline. Anche con piano a pagamento il sito Pages resta pubblico (solo Enterprise Cloud permette accesso limitato). Non cambiata la visibilità: serve la tua decisione sul piano.
 
 ---
+
+### Quest 2
+ecco i commenti della review dei contenuti di ieri.
+- questa info è sbagliata, sembra che lavori ancora in LEAS quindi non citarla qui. ![1798551916134](image/portfolio-cvprompt_261228/1798551916134.png)
+- nella timeline:
+  -  integra in modo migliore le info scritte con la legenda, sembra una ripetizione ![1798552010833](image/portfolio-cvprompt_261228/1798552010833.png)
+  - prova a chiudere la parte scritta dicendo che sotto c'è la legenda con i dettagli corrispondenti.
+  - nella sezione di lavoro in daikin fai tipo un elenco puntato con i progetti (attualmente solo uno) metti il titolo e una molto breve descrizione con il link di andare ai dettagli ![1798552108500](image/portfolio-cvprompt_261228/1798552108500.png)
+  - la scritta key milestone vorrei avesse un colore differente, fai un test di timeline con diversi colori che attenzionano la milestone e anche diversi stili
+  - nella master thesis fai capire che hai fatto pure design elettrico e meccanico oltre che automazione (2 frasi in tutto, manteniamo la sintesi)
