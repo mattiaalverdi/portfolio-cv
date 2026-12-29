@@ -90,3 +90,20 @@ inserirei anche il piano di test con il raggiugnimento della certificazione seco
 non vedo il video, lo voglio in chiaro che parta, trova un modo per scaricarlo e incorporarlo.
 e poi linka il post LinkedIn ufficiale Daikin Applied Europe.
 **ESITO:** Nuova versione in `02 - output\r290-test\test3` (test1 e test2 intatti, non pubblicata): ruolo 'Design leader · Hardware test & design engineer'; titolo 'VFD for heatpump Design & Testing'; aggiunta la fase Production (4 fasi: Concept, Prototype, Validation, Production); sezione Team sostituita da 'Scope of work' (VFD, quadro elettrico, banco di test automatico, piano di test e certificazione); aggiunto il piano di test verso IEC 61800-5-1, IEC 61800-3, IEC 60529 (sicurezza elettrica, EMC, grado IP) in obiettivi e contributo; video Daikin EWA/YK-CZ scaricato dal post LinkedIn (mp4 720p, 10,7 MB in `media\`) e incorporato con avvio automatico (muto, loop: i browser bloccano l'audio automatico), con link al post ufficiale. Da verificare: sigle norme con prefisso IEC (hai scritto solo i numeri); la sezione 'Scope of work' e' una proposta, dimmi se la preferisci diversa; i diritti di ridistribuire il video su GitHub Pages sono di Daikin (hai detto che e' pubblicabile).
+
+#### q1.3
+ottimo lavoro
+
+![1798554681362](image/portfolio-cvprompt_261229/1798554681362.png)
+aggiugnerei project managment e coordinamento con stakeholders
+aggiugnerei anche documentetazione tecnica e specifiche tecniche
+naturalmente in termini semplici e diretti.
+
+questa immagine la metterei in cima vicino al titolo
+![1798554858251](image/portfolio-cvprompt_261229/1798554858251.png)
+
+eliminerei la sezione di video you tube
+
+ottimo il link del video, dal mio protfolio però il video non parte. Verifica che il video sia correttamente incorporato e che il percorso sia corretto.
+il file mp4 lo vedo a parte ma dal sito no. verifica
+**ESITO:** Nuova versione in `02 - output\r290-test\test4` (test1-3 intatti, non pubblicata): aggiunti 'Project management - coordinamento con stakeholders' e 'Documentazione tecnica - specifiche tecniche' (riquadri Scope of work + punti del contributo, in termini semplici); foto delle unita' su tetto spostata in alto accanto al titolo; sezione video YouTube eliminata. VIDEO: causa probabile del mancato avvio = l'mp4 e' H.264/AAC, codec che alcuni visualizzatori (anteprima di VS Code, basato su Electron) non riproducono, mentre il file apre a parte col lettore di sistema. Ho creato anche una copia WebM (VP9+Opus, 9,3 MB, con ffmpeg gia' presente nel PC, nessuna installazione) e il tag video ora prova prima WebM e poi mp4, con percorsi relativi `media/...` (verificati con server locale: file serviti 200). Se ancora non parte dimmi COME lo apri (file locale, anteprima VS Code, GitHub Pages, altro).

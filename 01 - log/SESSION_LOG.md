@@ -335,3 +335,5 @@ La beta 1.1.5 è pronta per il deploy finale. La fonte bachelor resta aperta; la
 - modifica14: sintesi: le modifiche q1.1 erano finite sovrascrivendo test1; ora sono in test2 e test1 e' ripristinato. extended: convenzione del PM = una cartella testN per ogni iterazione, mai sovrascrivere; pagina in attesa di validazione prima dell'integrazione nel sito.
 
 - modifica15: sintesi: pagina R290 test3 secondo q1.2 (ruolo, titolo, fase Production, norme, video incorporato). extended: mp4 720p ricavato dal data-sources dell'embed LinkedIn pubblico (niente installazioni); sezione Team sostituita da Scope of work; test1/test2 non toccati.
+
+- modifica16: sintesi: test4 secondo q1.3 e fix video (aggiunto WebM). extended: causa ipotizzata H.264 non supportato in anteprima Electron; ffmpeg di ShareX gia' presente usato per transcodifica VP9/Opus; classe CSS hero rinominata r-head per evitare conflitto con styles.css del sito.

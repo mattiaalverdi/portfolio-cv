@@ -86,3 +86,14 @@ ecco i commenti della review dei contenuti di ieri.
   - nella master thesis fai capire che hai fatto pure design elettrico e meccanico oltre che automazione (2 frasi in tutto, manteniamo la sintesi)
 - nei project:
   - belle le foto, in quella della master thesis metterei un criostato per evidenziare meglio l'aspetto sperimentale. quindi metteri la foto 2.7  o la 3.23. fai un test con la preview di entrambe.
+  - in quella di VFD per heatpum metterei il chiller R290 SIC (EWYK-CZ) per evidenziare meglio il contesto del progetto.
+    - magari se dal video riesci ad estrapolare uno screen del quadro elettico aperto inseirei quella, forniscimi una serie di frame che fanno vedere il quadro aperto. sarebbe questa ![1798555113466](image/portfolio-cvprompt_261228/1798555113466.png) però devi eliminare gli effetti celesti del flusso di aria. fai un paio di test di estrapolazione e visualizzazione.
+  - la tesi di caratterizzazione ottima
+  - NOTA GENERALE: FAI CAPIRE QUANDO UN RIQUADRO È CLICCABILE O NO. ad esempio questi sembrano cliccabili ma non lo sono ![1798555202626](image/portfolio-cvprompt_261228/1798555202626.png) sistema!
+  fai un test di ui in cui mi mostri delle serie di riquadri iterativi e altri no e io decido quali vanno bene.
+  - in bachelor thesis elimina i ringraziamenti.
+
+
+Con una skill di ui per siti e di grafica per siti e portfolios fai una nuova cartella in `03 - LAVORI/99 - ExtraWork/portfolio-cv/xx - ui-library` dove inserire i test di UI con i riquadri iterativi e non iterativi, in modo da poter valutare quali vanno bene.
+inoltre inserisci anche le palette di colori, l'obiettivo è standardizzare una mia libreria di stili per il portfolio. e che sia portatile.
+quindi inserisci anche le palette colori a tema chiaro e scuro, con esempi di utilizzo nei riquadri iterativi e non iterativi, in modo da avere una guida completa per il design del portfolio. 
