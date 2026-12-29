@@ -1,5 +1,25 @@
 # CHANGE LOG — NewCVStructure
 
+## Iterazione 21 — 2026-12-28 (Quest 2, beta 1.2.0 — test6, non pubblicata)
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| CREA | `02 - output\timeline-test\test6\` | Copia di test5 (senza screenshots) con le risposte al questionario 07 |
+| MOD | `test6\index.html` | Home (ora, fatti, certificazioni a chip, profilo personale, CTA CV); intro e legenda timeline, card chiave cliccabili; Projects (tipo, miniature, Daikin riservato, "in corso"); Education (intro, dettagli comprimibili, certificazioni, link alle tesi); Skills (core cliccabili → progetto, sezione AI-assisted); nuovo pannello Beyond work; Contact (eyebrow, risposte in IT/EN, nota beta); footer; JS (origine del back nei dettagli, chip, skill cliccabili, CV datato su tutti i pulsanti) |
+| MOD | `test6\styles.css` | Stili della beta 1.2.0 (hero con ritratto compatto, fatti, chip, legenda, card, Beyond, mobile/chiaro/reduced-motion) |
+| MOD | `test6\source\content\content.json` | `beta.label` BETA 1.2.0 e nuove chiavi (hero.*, home.profile.*, timeline.*, projects.*, education.*, skills.*, beyond.*, connect.*, footer.caption) |
+| TEST | Edge headless | 10 pannelli × 2 temi × desktop 1280 / mobile 412x915: nessun overflow orizzontale, nessun errore JS |
+| NOTA | `site-prototype` | Non toccato; pubblicazione in coda |
+
+
+## Iterazione 21 — 2026-12-29
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| MOD | `02 - output/site-prototype` -> `src/` | Sito ufficiale spostato in src (git mv). |
+| MOD | `.github/workflows/pages.yml`, `README.md`, `PROJECT_CONTEXT.md`, `02 - output/build_theses.py` | Percorsi aggiornati a src. |
+| CREA | `02 - output/r290-test/test1` | Pagina R290 Small Inverter Chiller (EWYK-CZ), solo info generali, non pubblicata. |
+
 ## Iterazione 20 — 2026-12-25
 
 | Azione | File / Percorso | Note |

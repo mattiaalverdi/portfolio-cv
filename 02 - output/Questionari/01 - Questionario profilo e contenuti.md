@@ -6,12 +6,12 @@ Compila le caselle e i campi che conosci. Puoi lasciare vuote le risposte da dec
 ## 1. Obiettivo e pubblico — 2 minuti
 
 **Qual è lo scopo principale del portfolio web-CV?**  
-- [ ] Presentare il profilo professionale
+- [x] Presentare il profilo professionale
 - [ ] Cercare una nuova opportunità
-- [ ] Raccogliere progetti e lavori in un unico punto
+- [x] Raccogliere progetti e lavori in un unico punto
 - [ ] Altro: ______________________________________________
 
-**A chi vuoi rivolgerti?** (es. recruiter, responsabili tecnici, clienti)  
+**A chi vuoi rivolgerti?** recruiter e responsabili tecnici
 ____________________________________________________________________
 
 **Ruoli, settori o opportunità di interesse:**  

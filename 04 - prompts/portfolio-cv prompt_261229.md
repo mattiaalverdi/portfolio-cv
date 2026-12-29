@@ -1,0 +1,59 @@
+# portfolio-cv prompt_261229
+
+## Utilizzo (PM)
+Un file = un giorno. Scrivi qui sotto le tue richieste come "quest N"
+(numerazione progressiva nella giornata), separate da una riga vuota.
+Se sotto una quest trovi un blocco "DOMANDE AI (max 6)", rispondi
+scrivendo la risposta subito sotto ogni domanda numerata.
+
+## Utilizzo (AI)
+- Riconosci il pattern `<cartella> prompt_yymmdd.md` in qualsiasi cartella del workspace.
+- Se un file non rispetta questa formattazione (separatori mancanti/errati,
+  quest non numerate progressivamente, header assente), riformattalo
+  secondo questo schema SENZA perdere contenuto (integra, non eliminare,
+  a meno di superamento esplicito di una quest precedente).
+- Se in una quest mancano informazioni per procedere in autonomia, apri un
+  blocco "DOMANDE AI (max 6):" con al massimo 6 domande numerate, e attendi
+  la risposta del PM scritta sotto ogni punto prima di eseguire le parti ambigue.
+- Aggiorna sempre "**ESITO:**" a fine quest quando il lavoro e' completato.
+- **Obsolescenza prompt (dal 17/12/2026):** alla PRIMA iterazione della sessione, nella
+  cartella "04 - prompts" sposta in "04 - prompts\archivio" tutti i prompt log con data
+  precedente a oggi (anche se hanno quest aperte: segnalale al PM). Poi applica la FIFO:
+  se i prompt log presenti in "04 - prompts" (esclusa "archivio") superano 5, elimina i
+  piu' vecchi (per data nel nome) fino a 5; la FIFO vale anche su "archivio" (max 5 file).
+
+> **REGOLA ESITO = STATO QUEST (dal 24/11/2026, non retroattiva)**
+> - APERTA = "**ESITO:**" assente, vuoto o placeholder; CHIUSA = ESITO compilato.
+> - "esegui il prompt": cerca le quest senza esito (parti dall'ultima quest
+>   e risali solo finche' trovi quest aperte; non rileggere tutto il file se
+>   l'ultima ha gia' esito e le precedenti sono chiuse). Non dire "non vedo
+>   quest aperte" senza aver controllato l'esito dell'ultima quest.
+> - A fine di OGNI quest scrivi subito l'"**ESITO:**" (anche parziale o
+>   bloccato, con motivo): senza esito la quest resta aperta.
+>
+> **TRACKER LAVORO (dal 07/12/2026)**
+> - Quando esegui un prompt (e a fine quest dopo aver scritto l'ESITO) lancia
+>   python "08 - IssueTracker\run.py" --aggiorna --attiva "<cartella lavorata>" dalla root del workspace:
+>   registra le quest aperte, archivia quelle con ESITO, aggiorna lo stato (In corso / Stand-by)
+>   e rigenera i fogli in "08 - IssueTracker\src\fogli" (ISSUE_TASK_TRACKER.md, ISSUE_ARCHIVIO.md).
+> - Se la quest indica una scadenza scrivila nel testo ("scadenza: AAAA-MM-GG");
+>   senza scadenza la voce resta "non pianificata". Mail non lette: run.py --mail.
+
+---
+## 29 dicembre 2026
+
+### Quest 1
+a partire dalla directory ufficiale di progetto SIC R290 fai una pagina riassuntiva del progetto descrivendo cosa riguarda, gli obiettivi principali, le fasi di sviluppo, i membri del team coinvolti e i risultati ottenuti.
+ricorda che sono dati aziendali quindi si deve trasferire solo informazioni generali e non riservate.
+inanto fai in output un esempio di visualizzazione del progetto VFD design &testing. 
+ricorda che le informazioni on line e visualizzazioni di marketing come la safety shield dellla nuova pompa di calore R290 di daikin applied la puoi mostrare liberamente.
+quindi voglio che fai una ricerca nella directory ufficiale per raccogliere cosa ho fatto io e i passi. 
+poi fai una ricerca on line per raccogliere informazioni pubblicamente disponibili sul progetto in modo da mostrare qualche foto e video preferibilmente.
+
+poi ristrutturiamo la directory di lavoro, voglio che i sito ufficiale (anche se in beta) sia su una cartella si source o src. e non in output.
+quindi sposta la beta attualmente on line nella cartella "src" o "source", metti il readme e tutti i file necessari per la visualizzazione corretta del sito in quella cartella.
+
+nel mentre preparo la q2 con la review dei contenuti di ieri
+**ESITO:** (1) Sito ufficiale spostato in `src\` (index, styles, cv, profile, img, source/content, README); workflow Pages, README, PROJECT_CONTEXT e build_theses.py aggiornati; la beta resta 1.1.8. (2) Ricerca nella directory ufficiale (sola lettura) e ricerca web pubblica completate. (3) Pagina riassuntiva `R290 Small Inverter Chiller (EWYK-CZ)` in `02 - output\r290-test\test1\index.html` (test 1, NON pubblicata): scopo, obiettivi, fasi DP1-DP4+, team per ruoli, mio contributo, risultati, 3 video YouTube Daikin (embed) e 2 foto marketing con credito. RISERVATEZZA: omessi nomi colleghi, date delle fasi/riunioni, scadenze, fornitori/laboratori, valori tecnici; i nomi dei colleghi sono solo per ruolo. DA VERIFICARE da te: (a) `DP1-DP4+` e lo stato 'DP4+ in corso' sono interni - vanno bene pubblici? (b) 'gate approvato' per DP2/DP3 si basa sulle slide DP; (c) i risultati sono qualitativi perche' non ho trovato esiti quantitativi validati (UNKNOWN); (d) le foto sono linkate dal sito Daikin (non copiate: i diritti di riuso non sono verificati).
+
+---

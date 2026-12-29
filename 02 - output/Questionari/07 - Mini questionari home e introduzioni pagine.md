@@ -42,7 +42,7 @@ Sigle: PM = Project Manager (Mattia, decide); CV = Curriculum Vitae; HR = Human 
 - D. Che ho una personalità curiosa e versatile (lavoro + sport + sub)
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **1.02 — Il titolo hero attuale («Driven by challenges…») resta com'è?**
 - A. Sì, invariato ⭐ Consigliata (scelta n.9 già fatta dal PM)
@@ -51,7 +51,7 @@ Risposta: ____
 - D. Cambiarlo con una frase breve e provocatoria
 - E. Altro
 
-Risposta: ____
+Risposta: a
 
 **1.03 — Come presentare il ruolo attuale (Hardware Test Engineer, Daikin Applied Europe) in Home?**
 - A. Solo nell'eyebrow, come oggi (Mechatronics Engineer)
@@ -60,7 +60,7 @@ Risposta: ____
 - D. Non citarlo in Home, solo in Timeline
 - E. Altro
 
-Risposta: ____
+Risposta: b+c
 
 **1.04 — Quali pulsanti d'azione (CTA) vuoi in Home? (anche più lettere)**
 - A. Explore my journey (Timeline) ⭐
@@ -69,7 +69,7 @@ Risposta: ____
 - D. See selected projects
 - E. Contact / scrivimi
 
-Risposta: ____
+Risposta: a+b+c alla fine però, nel senso a fondo pagina 
 
 **1.05 — Come gestire lo stato di disponibilità («Open to hybrid work and business travel»)?**
 - A. Lasciarlo come nota discreta, come oggi ⭐ Consigliata
@@ -78,7 +78,7 @@ Risposta: ____
 - D. Rimuoverlo
 - E. Altro
 
-Risposta: ____
+Risposta: a, non deve però sembrare che sto cercando lavoro
 
 **1.06 — Quali numeri/prove rapide mostrare in Home (strip di «fatti chiave»)?**
 - A. Nessuno, resta minimale
@@ -87,7 +87,7 @@ Risposta: ____
 - D. 4–5 fatti con icone animate
 - E. Altro
 
-Risposta: ____
+Risposta: b ma metterei le ultime certificazioni prese su coursera, linkerò prossimamente il profilo, così da avere un riferimento aggiornato e completo. ricordatelo nelle quest.
 
 **1.07 — Le certificazioni in Home (oggi: Karate Technician · Open Water Diver)?**
 - A. Restano come riga di testo, come oggi
@@ -96,7 +96,7 @@ Risposta: ____
 - D. Si spostano in Education
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **1.08 — Quanta «scena» (animazioni, effetti futuristici) in Home?**
 - A. Minima: solo transizioni già presenti
@@ -105,7 +105,7 @@ Risposta: ____
 - D. Interattiva: elementi che reagiscono al mouse
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **1.09 — Foto in Home (`profile.png`, ritratto trasparente)?**
 - A. Invariata ⭐ Consigliata
@@ -114,7 +114,7 @@ Risposta: ____
 - D. Rimuoverla
 - E. Altro
 
-Risposta: ____
+Risposta: a, forse ne ridurrei la dimensione, almeno da smartphone è enorme, quindi farei una dimensione tipo in carta di identità perciò più compatta e proporzionata rispetto all'ambiente.
 
 **1.10 — Cosa deve fare il visitatore dopo la Home?**
 - A. Andare in Timeline (storia) ⭐ Consigliata
@@ -123,7 +123,7 @@ Risposta: ____
 - D. Contattarmi subito
 - E. Libero, nessun percorso guidato
 
-Risposta: ____
+Risposta: a
 
 ---
 
@@ -136,7 +136,7 @@ Risposta: ____
 - D. Riscrivere da zero
 - E. Altro
 
-Risposta: ____
+Risposta: c, studiamola assieme per trovare la formulazione migliore, fai una nuova cartella in questionari e inserisci lì tutte le risposte e versioni di testo che modifichiamo da qui in poi.
 
 **1.1.02 — Persona grammaticale?**
 - A. Prima persona («I’m…») ⭐ Consigliata
@@ -145,7 +145,7 @@ Risposta: ____
 - D. Mista
 - E. Altro
 
-Risposta: ____
+Risposta: a
 
 **1.1.03 — Tono?**
 - A. Professionale e sobrio
@@ -154,7 +154,7 @@ Risposta: ____
 - D. Ispirazionale/narrativo
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **1.1.04 — Lunghezza?**
 - A. 1 frase (~25 parole)
@@ -163,7 +163,7 @@ Risposta: ____
 - D. Breve + «read more» espandibile
 - E. Altro
 
-Risposta: ____
+Risposta: b-c
 
 **1.1.05 — Quali tre pilastri citare? (scegli fino a 3)**
 - A. Hardware e validazione ⭐
@@ -172,7 +172,7 @@ Risposta: ____
 - D. Apprendimento continuo
 - E. Sport e disciplina
 
-Risposta: ____
+Risposta: abc
 
 **1.1.06 — Citare i valori personali (disciplina, perseveranza, lavoro di squadra)?**
 - A. No
@@ -181,7 +181,7 @@ Risposta: ____
 - D. Sì, in un elenco di 3 valori
 - E. Altro
 
-Risposta: ____
+Risposta: c
 
 **1.1.07 — Citare la nascita/luogo (Padova, Italia)?**
 - A. No
@@ -190,7 +190,7 @@ Risposta: ____
 - D. Solo in Connect
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **1.1.08 — Link di uscita del blocco?**
 - A. «See my career path» → Timeline, come oggi ⭐ Consigliata
@@ -199,7 +199,7 @@ Risposta: ____
 - D. Nessun link
 - E. Altro
 
-Risposta: ____
+Risposta: a
 
 **1.1.09 — Posizione del blocco nella Home?**
 - A. Dove si trova ora (sotto la hero)
@@ -208,7 +208,8 @@ Risposta: ____
 - D. In un pannello separato
 - E. Altro
 
-Risposta: ____
+Risposta: beh, di fianco alla foto il titolo/frase hero, sotto le descrizioni e il resto.
+
 
 **1.1.10 — Come trattare l'aspetto «vibe coding» (sito costruito con AI)?**
 - A. Non citarlo nel profilo
@@ -217,7 +218,7 @@ Risposta: ____
 - D. Sezione dedicata
 - E. Altro
 
-Risposta: ____
+Risposta: c
 
 ---
 
@@ -230,7 +231,7 @@ Risposta: ____
 - D. Sì, come sotto-sezione di Connect
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **1.2.02 — Quali aree includere? (anche più lettere)**
 - A. Sport da combattimento (karate, kickboxing) ⭐
@@ -239,7 +240,7 @@ Risposta: ____
 - D. Cucina/pizzeria
 - E. Viaggi/altro
 
-Risposta: ____
+Risposta: abc
 
 **1.2.03 — Formato di ogni area?**
 - A. Card con titolo + 2 righe ⭐ Consigliata
@@ -248,7 +249,7 @@ Risposta: ____
 - D. Mini-galleria
 - E. Altro
 
-Risposta: ____
+Risposta: a (anche più righe in base al contenuto)
 
 **1.2.04 — Immagini personali (foto sport/sub)?**
 - A. Nessuna
@@ -257,7 +258,7 @@ Risposta: ____
 - D. Solo icone/illustrazioni
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **1.2.05 — Il diving portfolio esterno e il diario SSI?**
 - A. Solo link diving-portfolio (come oggi)
@@ -266,7 +267,7 @@ Risposta: ____
 - D. Incorporare un riassunto + link
 - E. Altro
 
-Risposta: ____
+Risposta: c
 
 **1.2.06 — Tono della sezione personale?**
 - A. Gemello del resto (sobrio)
@@ -275,7 +276,7 @@ Risposta: ____
 - D. Narrativo (storie brevi)
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **1.2.07 — Collegare sport e competenze professionali (es. disciplina ↔ validazione)?**
 - A. No, tenerli separati
@@ -284,7 +285,7 @@ Risposta: ____
 - D. Solo per il kickboxing (insegnamento)
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **1.2.08 — Titoli e livelli sportivi/sub (cinture, brevetti, anni)?**
 - A. Nessun dettaglio
@@ -293,7 +294,7 @@ Risposta: ____
 - D. Titolo + anni di pratica + ruolo (istruttore)
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **1.2.09 — Progetti personali «work in progress» (laghetto tartarughe)?**
 - A. Non mostrarli
@@ -302,7 +303,7 @@ Risposta: ____
 - D. Inserirli in Projects
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **1.2.10 — Privacy: limiti per i contenuti personali?**
 - A. Nessun limite
@@ -311,7 +312,7 @@ Risposta: ____
 - D. Solo testo, niente foto
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 ---
 
@@ -324,7 +325,7 @@ Risposta: ____
 - D. Sì, più legenda dei colori
 - E. Altro
 
-Risposta: ____
+Risposta: b/c fai una media
 
 **2.1.02 — Messaggio dell'introduzione?**
 - A. Cronologia: dalla scuola superiore a oggi
@@ -333,7 +334,7 @@ Risposta: ____
 - D. Sfide superate lungo il percorso
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **2.1.03 — Spiegare come leggere la timeline (ramo principale vs rami laterali)?**
 - A. No
@@ -342,7 +343,7 @@ Risposta: ____
 - D. Tooltip al passaggio del mouse
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **2.1.04 — Segnalare il periodo COVID-19 (segmento rosso)?**
 - A. Nessuna nota
@@ -351,7 +352,7 @@ Risposta: ____
 - D. Rimuovere il segmento
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **2.1.05 — Ordine?**
 - A. Dal più recente (come ora) ⭐ Consigliata
@@ -360,7 +361,7 @@ Risposta: ____
 - D. Cambia in base al dispositivo
 - E. Altro
 
-Risposta: ____
+Risposta: a
 
 **2.1.06 — Evidenziare le tappe chiave?**
 - A. No
@@ -369,7 +370,7 @@ Risposta: ____
 - D. Filtri (lavoro/studio/community)
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **2.1.07 — I rami extra (kickboxing, pizzeria, scuole): come introdurli?**
 - A. Nessuna presentazione
@@ -378,7 +379,7 @@ Risposta: ____
 - D. Rimuoverli dall'intro e lasciarli solo nei dati
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **2.1.08 — Call to action a fine timeline?**
 - A. Nessuna
@@ -387,7 +388,7 @@ Risposta: ____
 - D. «Contact me»
 - E. Altro
 
-Risposta: ____
+Risposta: b fai in modo che i progetti siano cliccabili dalla timeline e riportino al dettaglio dei progetti
 
 **2.1.09 — Eyebrow «02 / Career history» e numerazione 02–06?**
 - A. Restano ⭐ Consigliata
@@ -396,7 +397,7 @@ Risposta: ____
 - D. Aggiungere un indicatore di progresso
 - E. Altro
 
-Risposta: ____
+Risposta: a
 
 **2.1.10 — Lunghezza massima dell'introduzione?**
 - A. 20 parole
@@ -405,7 +406,7 @@ Risposta: ____
 - D. 100 parole
 - E. Nessun limite
 
-Risposta: ____
+Risposta: b
 
 ---
 
@@ -418,7 +419,7 @@ Risposta: ____
 - D. Sì, con riga di criteri di selezione
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **2.2.02 — Messaggio?**
 - A. «Tre progetti, tre livelli di complessità» ⭐ Consigliata
@@ -427,7 +428,7 @@ Risposta: ____
 - D. Competenze tecniche usate
 - E. Altro
 
-Risposta: ____
+Risposta: a
 
 **2.2.03 — Ordine delle card?**
 - A. Dal più recente (Daikin, master, bachelor)
@@ -436,7 +437,7 @@ Risposta: ____
 - D. Libero
 - E. Altro
 
-Risposta: ____
+Risposta: c
 
 **2.2.04 — Cosa mostrare su ogni card?**
 - A. Titolo + 1 frase
@@ -445,7 +446,7 @@ Risposta: ____
 - D. Titolo + immagine
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **2.2.05 — Progetti riservati (Daikin): come presentarli?**
 - A. Solo descrizione generica già presente
@@ -454,7 +455,7 @@ Risposta: ____
 - D. Pagina dettaglio con soli dati pubblici
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **2.2.06 — Immagini nelle card?**
 - A. Nessuna
@@ -463,7 +464,7 @@ Risposta: ____
 - D. Illustrazioni stilizzate
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **2.2.07 — Aggiungere un'etichetta di tipo (Thesis / Industry / Personal)?**
 - A. No
@@ -472,7 +473,7 @@ Risposta: ____
 - D. Solo colore
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **2.2.08 — Progetti personali/«work in progress» in questa pagina?**
 - A. No (vanno in 1.2)
@@ -481,7 +482,7 @@ Risposta: ____
 - D. Solo con foto/risultati
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **2.2.09 — Link a codice o repository (GitHub) dalle card?**
 - A. Nessuno
@@ -490,7 +491,7 @@ Risposta: ____
 - D. Link a un repository vetrina dedicato
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **2.2.10 — Call to action a fine pagina?**
 - A. Nessuna
@@ -499,7 +500,7 @@ Risposta: ____
 - D. «Go to Skills»
 - E. Altro
 
-Risposta: ____
+Risposta: c
 
 ---
 
@@ -512,7 +513,7 @@ Risposta: ____
 - D. Sì, con riepilogo numerico (anni, esami, tesi)
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **2.3.02 — Messaggio?**
 - A. Percorso lineare: diploma → bachelor → master ⭐ Consigliata
@@ -521,7 +522,7 @@ Risposta: ____
 - D. Lingue e formazione extra
 - E. Altro
 
-Risposta: ____
+Risposta: a
 
 **2.3.03 — Liste complete delle materie (con codici)?**
 - A. Restano complete e visibili
@@ -530,7 +531,7 @@ Risposta: ____
 - D. Rimuovere i codici, tenere i nomi
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **2.3.04 — Lingua delle materie (oggi italiano, sito in inglese)?**
 - A. Lasciare italiano
@@ -539,7 +540,7 @@ Risposta: ____
 - D. Solo materie chiave tradotte
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **2.3.05 — Voti e durata?**
 - A. Non mostrare voti ⭐ Consigliata
@@ -548,7 +549,7 @@ Risposta: ____
 - D. Mostrare solo la media
 - E. Altro
 
-Risposta: ____
+Risposta: a
 
 **2.3.06 — Collegare ogni titolo alla relativa tesi/progetto?**
 - A. No
@@ -557,7 +558,7 @@ Risposta: ____
 - D. Solo per il master
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **2.3.07 — Certificazioni e formazione non accademica (karate, SSI, altro)?**
 - A. Non in Education
@@ -566,7 +567,7 @@ Risposta: ____
 - D. Solo nella sezione personale
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **2.3.08 — Lingue: restano in Skills o anche in Education?**
 - A. Solo in Skills ⭐ Consigliata
@@ -575,7 +576,7 @@ Risposta: ____
 - D. In Connect
 - E. Altro
 
-Risposta: ____
+Risposta: a
 
 **2.3.09 — Mostrare università e istituti con logo?**
 - A. Nessun logo ⭐ Consigliata
@@ -584,7 +585,7 @@ Risposta: ____
 - D. Solo nome
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **2.3.10 — Call to action a fine pagina?**
 - A. Nessuna
@@ -593,7 +594,7 @@ Risposta: ____
 - D. «Download CV»
 - E. Altro
 
-Risposta: ____
+Risposta: contact me
 
 ---
 
@@ -608,7 +609,7 @@ L'intro attuale (atomo/elettroni) è già presente: le domande verificano se ten
 - D. Spostato sotto il diagramma
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **2.4.02 — Come presentare il livello delle competenze?**
 - A. Nessun livello, solo elenco ⭐ Consigliata
@@ -617,7 +618,7 @@ Risposta: ____
 - D. Anni di esperienza
 - E. Altro
 
-Risposta: ____
+Risposta: a
 
 **2.4.03 — Raggruppamento attuale (Engineering, Validation & control, Software & data, Project delivery)?**
 - A. Resta ⭐ Consigliata
@@ -626,7 +627,7 @@ Risposta: ____
 - D. Riorganizzare per progetto
 - E. Altro
 
-Risposta: ____
+Risposta: a
 
 **2.4.04 — Evidenziare 3–5 competenze di punta?**
 - A. No
@@ -635,7 +636,7 @@ Risposta: ____
 - D. Sì, con tooltip ed esempio
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **2.4.05 — Collegare le competenze ai progetti?**
 - A. No
@@ -644,7 +645,7 @@ Risposta: ____
 - D. Solo testo «used in…»
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **2.4.06 — Strumenti/software (TIA Portal, WinCC, Python…)?**
 - A. Elenco unico
@@ -653,7 +654,7 @@ Risposta: ____
 - D. Con logo
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **2.4.07 — Skill di AI/vibe coding?**
 - A. Non mostrarle
@@ -662,7 +663,7 @@ Risposta: ____
 - D. Solo nota nel footer
 - E. Altro
 
-Risposta: ____
+Risposta: c
 
 **2.4.08 — Lingue (IT C1, EN B2, FR A1)?**
 - A. Restano come riquadro atomico ⭐ Consigliata
@@ -671,7 +672,7 @@ Risposta: ____
 - D. Spostare in Education
 - E. Altro
 
-Risposta: ____
+Risposta: a
 
 **2.4.09 — Accessibilità/riduzione del movimento sul diagramma atomico?**
 - A. Nessuna cura extra
@@ -680,7 +681,7 @@ Risposta: ____
 - D. Rimuovere l'animazione
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **2.4.10 — Call to action a fine pagina?**
 - A. Nessuna
@@ -689,7 +690,7 @@ Risposta: ____
 - D. «Download CV»
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 ---
 
@@ -702,7 +703,7 @@ Risposta: ____
 - D. Let's talk
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **2.5.02 — Testo introduttivo («Find me on professional and personal platforms.»)?**
 - A. Resta
@@ -711,7 +712,7 @@ Risposta: ____
 - D. Due frasi (professionale + personale)
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **2.5.03 — Canale di contatto principale?**
 - A. LinkedIn ⭐ Consigliata (evita di esporre l'e-mail ai robot)
@@ -720,7 +721,7 @@ Risposta: ____
 - D. Telefono
 - E. Altro
 
-Risposta: ____
+Risposta: a
 
 **2.5.04 — E-mail pubblica?**
 - A. Non mostrarla ⭐ Consigliata
@@ -729,7 +730,7 @@ Risposta: ____
 - D. Solo nel PDF
 - E. Altro
 
-Risposta: ____
+Risposta: a
 
 **2.5.05 — Telefono/indirizzo (presenti nel CV PDF)?**
 - A. Solo nel PDF scaricabile ⭐ Consigliata
@@ -738,7 +739,7 @@ Risposta: ____
 - D. Rimuoverli anche dal PDF
 - E. Altro
 
-Risposta: ____
+Risposta: a
 
 **2.5.06 — Link da mostrare? (anche più lettere)**
 - A. LinkedIn ⭐
@@ -747,7 +748,7 @@ Risposta: ____
 - D. Diario SSI
 - E. Altro
 
-Risposta: ____
+Risposta: abc
 
 **2.5.07 — Download CV?**
 - A. Un solo CV in PDF (attuale) ⭐ Consigliata
@@ -756,7 +757,7 @@ Risposta: ____
 - D. Rimuovere il download
 - E. Altro
 
-Risposta: ____
+Risposta: a
 
 **2.5.08 — Messaggio sulla risposta (tempi/lingua)?**
 - A. Nessuno
@@ -765,7 +766,7 @@ Risposta: ____
 - D. Fasce orarie
 - E. Altro
 
-Risposta: ____
+Risposta: b
 
 **2.5.09 — Segnalare la natura beta/draft del sito vicino ai contatti?**
 - A. No (già nel banner e nel footer)
@@ -774,7 +775,7 @@ Risposta: ____
 - D. Sì, con invito a segnalare errori
 - E. Altro
 
-Risposta: ____
+Risposta: c
 
 **2.5.10 — Call to action finale?**
 - A. Nessuna
@@ -783,4 +784,4 @@ Risposta: ____
 - D. «Send me a message»
 - E. Altro
 
-Risposta: ____
+Risposta: b

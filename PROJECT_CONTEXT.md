@@ -36,7 +36,7 @@ portfolio-cv/
 ├── 01 - log/                          # SESSION_LOG.md (sessioni) + PROMPT_SINTESI.md (sintesi dei prompt archiviati)
 ├── 02 - output/
 │   ├── 01…04 Questionari *.md, 05 Piano preliminare di sviluppo.md, 06 Questionario approfondimento Quest 5.md
-│   ├── site-prototype/                # SITO PUBBLICATO (unico codice di produzione)
+│   ├── ../src/                          # SITO PUBBLICATO (unico codice di produzione)
 │   │   ├── index.html                 # struttura + JS inline (tema, pannelli, download CV, loader JSON)
 │   │   ├── styles.css                 # ~1360 righe: temi, layout, timeline Git, atomi
 │   │   ├── source/content/content.json  # blocchi di testo modificabili (176 chiavi)
@@ -154,7 +154,7 @@ Fonti: `CHANGE_LOG.md`, `01 - log/SESSION_LOG.md`, prompt log.
 - Lingua: italiano per comunicazione/documentazione; il sito è in inglese.
 - Ogni revisione del sito incrementa la label beta in `index.html` e `content.json`; ogni modifica va in `CHANGE_LOG.md` (prima del commit) e `SESSION_LOG.md`.
 - Pubblicare (commit/push su `main`) solo dopo conferma esplicita del PM; i test visivi vanno in `02 - output/` separati e non pubblicati.
-- Anteprima locale: dalla cartella `02 - output/site-prototype`, `py -m http.server 8000` (serve HTTP, non `file://`, per il JSON).
+- Anteprima locale: dalla cartella `src`, `py -m http.server 8000` (serve HTTP, non `file://`, per il JSON).
 - Nessuna installazione di software di sistema senza permesso del PM.
 
 
@@ -163,3 +163,7 @@ Fonti: `CHANGE_LOG.md`, `01 - log/SESSION_LOG.md`, prompt log.
 - Education con insegnamenti reali (codice + nome, senza CFU/voti); Prof.ssa Michieletto.
 - Linea COVID = stato di emergenza in Italia 31/01/2020 - 31/03/2022 (2 anni e 2 mesi).
 - 1.1.8: timeline mobile con pallini allineati, linea COVID su scala temporale reale.
+
+## Aggiornamento 28/12/2026 (beta 1.2.0 in test6, non pubblicata)
+- Applicate le risposte del questionario 07: Home con 'Now', fatti e certificazioni; Beyond work; intro di tutte le pagine; Contact con nota beta.
+- Aperti: link profilo Coursera e ultimi certificati (chip nascosto), link diario SSI, loghi ufficiali UNIPD/ITIS (da fornire), foto Beyond/Projects, verifica traduzioni materie, pubblicazione in coda.

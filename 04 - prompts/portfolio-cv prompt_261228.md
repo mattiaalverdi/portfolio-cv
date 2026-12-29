@@ -61,4 +61,16 @@ prepara dei mini questionari da 10 domande su cosa voglio far vedere in:
 
 **ESITO:** completato in test (nulla pubblicato). Logo test 3: `02 - output\logo-test\test3\index.html` (attuale + 5 varianti). Mobile: diagonale verso Amateur kickboxing instructor in `timeline-test\test5` (letto come ramo della riga "now"; i rami arancioni LEAS/Sports restano a ventaglio). Test S25 Ultra dell'intero sito: report `08 - Report test mobile S25 Ultra.md`, fix piccoli (tap target, font, contrasto chiaro) solo in test5; il tema chiaro cambia un po' anche su desktop. Questionari: `07 - Mini questionari home e introduzioni pagine.md` (8 x 10 domande). Screenshot S25 ~100 MB da eliminare dopo revisione. Prompt 261224 archiviato (ESITO già compilato).
 
+### Quest 2
+loco confermo la variante attuale.
+la visuale da smartphone risulta leggibile e ben disposta, confermando la diagonale verso l'istruttore di kick boxing. procederei con la pubblicazione quando possibile. (senza fare mille pubblicazioni tienila in coda e quando pubblichiamo altro inseriscila)
+
+ho compilato il 07 miniquestionario
+
+poi vorrei fare la repo del cv privata ma il link pages pubblico rimane accessibile a tutti.
+
+prepara il nuovo sito beta con avanzamento di versione a seguito dei feedback del miniquestionario.
+
+**ESITO:** parziale/pronto in test, nulla pubblicato. (1) Logo attuale confermato, nessuna modifica. (2) Diagonale kickboxing e fix mobile S25 confermati: restano in coda e sono già inclusi in test6, da pubblicare insieme alla prossima release. (3) Beta 1.2.0 pronta in `02 - output\timeline-test\test6\` (home, profilo, nuova sezione Beyond work, intro di tutte le pagine; testi e punti aperti in `Questionari\08 - Testi e versioni.md`). Punti da confermare: link Coursera e diario SSI, loghi UNIPD/Marconi, foto, date Daikin, traduzioni materie. (4) Repo privata: GitHub Pages da repo privata richiede un piano Pro/Team/Enterprise; con piano Free il repo deve restare pubblico, e rendendolo privato il sito va offline. Anche con piano a pagamento il sito Pages resta pubblico (solo Enterprise Cloud permette accesso limitato). Non cambiata la visibilità: serve la tua decisione sul piano.
+
 ---

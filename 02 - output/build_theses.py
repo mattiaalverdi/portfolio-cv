@@ -1,7 +1,7 @@
 import re, shutil, os, sys
 sys.stdout.reconfigure(encoding="utf-8")
 root = os.path.dirname(os.path.abspath(__file__))
-site = os.path.join(root, "site-prototype")
+site = os.path.join(os.path.dirname(root), "src")
 idx_path = os.path.join(site, "index.html")
 html = open(idx_path, encoding="utf-8").read()
 

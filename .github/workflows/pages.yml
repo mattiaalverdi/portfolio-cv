@@ -5,12 +5,12 @@ on:
     branches:
       - main
     paths:
-      - "02 - output/site-prototype/index.html"
-      - "02 - output/site-prototype/styles.css"
-      - "02 - output/site-prototype/cv_04.pdf"
-      - "02 - output/site-prototype/profile.png"
-      - "02 - output/site-prototype/source/content/content.json"
-      - "02 - output/site-prototype/img/**"
+      - "src/index.html"
+      - "src/styles.css"
+      - "src/cv_04.pdf"
+      - "src/profile.png"
+      - "src/source/content/content.json"
+      - "src/img/**"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 
@@ -39,13 +39,13 @@ jobs:
       - name: Prepare public site files
         run: |
           mkdir -p public
-          cp "02 - output/site-prototype/index.html" public/
-          cp "02 - output/site-prototype/styles.css" public/
-          cp "02 - output/site-prototype/cv_04.pdf" public/
-          cp "02 - output/site-prototype/profile.png" public/
-          cp -r "02 - output/site-prototype/img" public/img
+          cp "src/index.html" public/
+          cp "src/styles.css" public/
+          cp "src/cv_04.pdf" public/
+          cp "src/profile.png" public/
+          cp -r "src/img" public/img
           mkdir -p public/source/content
-          cp "02 - output/site-prototype/source/content/content.json" public/source/content/
+          cp "src/source/content/content.json" public/source/content/
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
