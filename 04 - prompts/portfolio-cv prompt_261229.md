@@ -107,3 +107,41 @@ eliminerei la sezione di video you tube
 ottimo il link del video, dal mio protfolio però il video non parte. Verifica che il video sia correttamente incorporato e che il percorso sia corretto.
 il file mp4 lo vedo a parte ma dal sito no. verifica
 **ESITO:** Nuova versione in `02 - output\r290-test\test4` (test1-3 intatti, non pubblicata): aggiunti 'Project management - coordinamento con stakeholders' e 'Documentazione tecnica - specifiche tecniche' (riquadri Scope of work + punti del contributo, in termini semplici); foto delle unita' su tetto spostata in alto accanto al titolo; sezione video YouTube eliminata. VIDEO: causa probabile del mancato avvio = l'mp4 e' H.264/AAC, codec che alcuni visualizzatori (anteprima di VS Code, basato su Electron) non riproducono, mentre il file apre a parte col lettore di sistema. Ho creato anche una copia WebM (VP9+Opus, 9,3 MB, con ffmpeg gia' presente nel PC, nessuna installazione) e il tag video ora prova prima WebM e poi mp4, con percorsi relativi `media/...` (verificati con server locale: file serviti 200). Se ancora non parte dimmi COME lo apri (file locale, anteprima VS Code, GitHub Pages, altro).
+
+
+### Quest 2
+ecco i commenti della review dei contenuti di ieri.
+- questa info è sbagliata, sembra che lavori ancora in LEAS quindi non citarla qui. ![1798551916134](image/portfolio-cvprompt_261228/1798551916134.png)
+- nella timeline:
+  -  integra in modo migliore le info scritte con la legenda, sembra una ripetizione ![1798552010833](image/portfolio-cvprompt_261228/1798552010833.png)
+  - prova a chiudere la parte scritta dicendo che sotto c'è la legenda con i dettagli corrispondenti.
+  - nella sezione di lavoro in daikin fai tipo un elenco puntato con i progetti (attualmente solo uno) metti il titolo e una molto breve descrizione con il link di andare ai dettagli ![1798552108500](image/portfolio-cvprompt_261228/1798552108500.png)
+  - la scritta key milestone vorrei avesse un colore differente, fai un test di timeline con diversi colori che attenzionano la milestone e anche diversi stili
+  - nella master thesis fai capire che hai fatto pure design elettrico e meccanico oltre che automazione (2 frasi in tutto, manteniamo la sintesi)
+- nei project:
+  - belle le foto, in quella della master thesis metterei un criostato per evidenziare meglio l'aspetto sperimentale. quindi metteri la foto 2.7  o la 3.23. fai un test con la preview di entrambe.
+  - in quella di VFD per heatpum metterei il chiller R290 SIC (EWYK-CZ) per evidenziare meglio il contesto del progetto.
+    - magari se dal video riesci ad estrapolare uno screen del quadro elettico aperto inseirei quella, forniscimi una serie di frame che fanno vedere il quadro aperto. sarebbe questa ![1798555113466](image/portfolio-cvprompt_261228/1798555113466.png) però devi eliminare gli effetti celesti del flusso di aria. fai un paio di test di estrapolazione e visualizzazione.
+  - la tesi di caratterizzazione ottima
+  - NOTA GENERALE: FAI CAPIRE QUANDO UN RIQUADRO È CLICCABILE O NO. ad esempio questi sembrano cliccabili ma non lo sono ![1798555202626](image/portfolio-cvprompt_261228/1798555202626.png) sistema!
+  fai un test di ui in cui mi mostri delle serie di riquadri iterativi e altri no e io decido quali vanno bene.
+  - in bachelor thesis elimina i ringraziamenti.
+- in education fai in modo di parafrasare meglio la intro. devo ancora vedere le frasi a parte ma questa non va bene ![1798555607410](image/portfolio-cvprompt_261228/1798555607410.png)
+- ma scusa dal mio profilo linkedin non hai preso le certificazioni? eccole ![1798555702435](image/portfolio-cvprompt_261228/1798555702435.png) citale.. e metti work in progress: 
+  - Google Project Management
+  - High-Impact Workplace Communication Certification
+- skills
+  - ottima frase di apertura
+  - sistema i core strenght, invece che vfd systems metterei custom PCB design, e anche thermal management/validation che puntano al vfd per heatpump (quelle in evidenza)
+  - tutte quelle in project delivery mettile che puntano al vfd per heatpump
+- beyond the work
+  - nella parte di karate aggiungi questa descrizione, sistemala un po ma con questi contenuti: karate stile gojuryu lo faccio da quando ero bambino e ora sono cintura nera secondo dan, con qualifica di shidoin, e continuo a praticarlo regolarmente. da adolescente ho cominciato kug fu Wing Chun, che pratico ancora oggi e sono fascia marrone con qualifica di tai-sidai, e da qualche anno ho inserirto la kickboxing, che pratico e insegno.
+  - aggiugni un minimo di descrizione anche per il diving: mi sono sempre piaciuti gli sprort acquatici e il contatto con il mare e il silenzio che si prova sott'acqua. dal 2022 ho scoperto il diving e continuo a praticarlo, non quanto spesso voglia
+  - per il pond delle tartarughe inserisci che do due tartarughe trachemys scripta scripta, specificando che si tratta di tartarughe d'acqua dolce e che mi prendo cura di loro regolarmente.
+
+
+Con una skill di ui per siti e di grafica per siti e portfolios fai una nuova cartella in `03 - LAVORI/99 - ExtraWork/portfolio-cv/xx - ui-library` dove inserire i test di UI con i riquadri iterativi e non iterativi, in modo da poter valutare quali vanno bene.
+inoltre inserisci anche le palette di colori, l'obiettivo è standardizzare una mia libreria di stili per il portfolio. e che sia portatile.
+quindi inserisci anche le palette colori a tema chiaro e scuro, con esempi di utilizzo nei riquadri iterativi e non iterativi, in modo da avere una guida completa per il design del portfolio.
+
+**ESITO Quest 2:** eseguita e pubblicata come beta 1.2.0 (vedi CHANGE_LOG it.25, SESSION_LOG modifica17). Aperti: stile riquadri cliccabili, colore badge milestone, foto criostato, fotogramma quadro (nessuno senza aria), stato laghetto tartarughe.

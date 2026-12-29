@@ -1,5 +1,14 @@
 # CHANGE LOG — NewCVStructure
 
+## Iterazione 25 — 2026-12-29
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| MOD | `src/index.html`, `src/styles.css`, `src/source/content/content.json` | Beta 1.2.0: promossa la versione test6 in `src` + Quest 2 (fatti Home, chip Google, card progetto Daikin, tesi, skills, Beyond work, pagina R290 in detail-3). |
+| CREA | `src/media/`, `src/img/daikin/quadro-aperto.jpg` | Video R290 (mp4/webm/poster) e foto quadro aperto dal fotogramma 64,75 s. |
+| MOD | `.github/workflows/pages.yml` | Aggiunto `src/media` a paths e copia. |
+| CREA | `05 - ui-library/` | README guida design, test UI, palette, logo, timeline, fotogrammi. |
+| MOD | `06 - archivio-test-validati/` | Archiviati i test validati (r290 test3/test4 copiati: cartella originale bloccata da VS Code). |
 ## Iterazione 24 — 2026-12-29
 
 | Azione | File / Percorso | Note |

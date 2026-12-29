@@ -167,3 +167,7 @@ Fonti: `CHANGE_LOG.md`, `01 - log/SESSION_LOG.md`, prompt log.
 ## Aggiornamento 28/12/2026 (beta 1.2.0 in test6, non pubblicata)
 - Applicate le risposte del questionario 07: Home con 'Now', fatti e certificazioni; Beyond work; intro di tutte le pagine; Contact con nota beta.
 - Aperti: link profilo Coursera e ultimi certificati (chip nascosto), link diario SSI, loghi ufficiali UNIPD/ITIS (da fornire), foto Beyond/Projects, verifica traduzioni materie, pubblicazione in coda.
+
+## Aggiornamento 29/12/2026 (beta 1.2.0 pubblicata)
+
+- 1.2.0 = test6 promosso in `src` + Quest 2 (pagina R290 in detail-3, media in `src/media`). Nuove cartelle: `05 - ui-library`, `06 - archivio-test-validati`. Le sezioni sopra con 1.1.x sono storiche.

@@ -20,7 +20,8 @@
         <button type="button" data-panel="projects" data-content-key="nav.projects">Projects</button>
         <button type="button" data-panel="education" data-content-key="nav.education">Education</button>
         <button type="button" data-panel="skills" data-content-key="nav.skills">Skills</button>
-        <button type="button" data-panel="connect" data-content-key="nav.connect">Connect</button>
+        <button type="button" data-panel="beyond" data-content-key="nav.beyond">Beyond work</button>
+        <button type="button" data-panel="connect" data-content-key="nav.connect">Contact</button>
         <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch to light theme" aria-pressed="false">
           <span aria-hidden="true">☀</span>
         </button>
@@ -30,30 +31,65 @@
     <main id="main" class="panel-stack" tabindex="-1">
       <section class="hero section-shell panel is-active" id="home" data-panel-view="home" aria-labelledby="hero-title">
         <aside class="beta-banner" role="note" aria-label="Beta preview notice">
-          <span class="beta-label" data-content-key="beta.label">BETA 1.1.8</span>
+          <span class="beta-label" data-content-key="beta.label">BETA 1.2.0</span>
           <p data-content-key="beta.notice">This portfolio is a beta preview and is still being reviewed.</p>
         </aside>
         <div class="hero-copy">
           <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> <span data-content-key="hero.role">MECHATRONICS ENGINEER</span></p>
           <h1 id="hero-title"><span data-content-key="hero.title.first">Driven by challenges</span><br><span data-content-key="hero.title.second">and committed to continuous growth.</span></h1>
+        </div>
+        <figure class="profile-portrait">
+          <img src="profile.png" alt="Mattia Alverdi in a professional profile portrait" width="638" height="895">
+        </figure>
+        <div class="hero-body">
           <p class="hero-lede" data-content-key="hero.lede">
             I enjoy tackling practical engineering challenges, learning through testing, and growing through
             hands-on work across design, validation and technical delivery.
           </p>
+          <div class="hero-now">
+            <span class="now-badge" data-content-key="hero.now.badge">Now</span>
+            <p data-content-key="hero.now.text">Hardware Test Engineer at Daikin Applied Europe · since Nov 2024</p>
+          </div>
+          <p class="hero-note" data-content-key="hero.note">Based in Italy · Open to hybrid work and business travel</p>
+          <ul class="fact-strip" aria-label="Key facts">
+            <li class="fact is-static">
+              <span class="fact-value" data-content-key="hero.fact1.value">Nov 2024</span>
+              <span class="fact-text" data-content-key="hero.fact1.text">Hardware Test Engineer at Daikin Applied Europe: VFD design, validation and test automation.</span>
+            </li>
+            <li class="fact is-link">
+              <a href="#detail-2" data-panel="detail-2">
+                <span class="fact-value" data-content-key="hero.fact2.value">INFN-LNL</span>
+                <span class="fact-text" data-content-key="hero.fact2.text">Master’s thesis: PLC control system for a cryogenic test station. →</span>
+              </a>
+            </li>
+            <li class="fact is-link">
+              <a href="#detail-3" data-panel="detail-3">
+                <span class="fact-value" data-content-key="hero.fact3.value">VFD</span>
+                <span class="fact-text" data-content-key="hero.fact3.text">Three-motor drive for heat pumps: design and validation at Daikin. →</span>
+              </a>
+            </li>
+          </ul>
+          <div class="cert-block">
+            <p class="cert-label" data-content-key="hero.certs.label">Certifications</p>
+            <div class="cert-row">
+              <button type="button" class="cert-chip" aria-expanded="false" aria-controls="cert-karate" data-content-key="hero.cert.karate">Karate First-Level Technician</button>
+              <button type="button" class="cert-chip" aria-expanded="false" aria-controls="cert-diver" data-content-key="hero.cert.diver">Open Water Diver</button>
+              <button type="button" class="cert-chip" aria-expanded="false" aria-controls="cert-coursera" data-content-key="hero.cert.coursera">Google certificates</button>
+            </div>
+            <p class="cert-detail" id="cert-karate" hidden data-content-key="hero.cert.karate.detail">Sports qualification behind my work as a karate instructor in primary schools.</p>
+            <p class="cert-detail" id="cert-diver" hidden data-content-key="hero.cert.diver.detail">Scuba diving certification (SSI). My dives are logged in my diving portfolio.</p>
+            <p class="cert-detail" id="cert-coursera" hidden data-content-key="hero.cert.coursera.detail">Foundations of Project Management, Introduction to Git and GitHub and Crash Course on Python, all from Google. Google Project Management and a workplace-communication certification are in progress.</p>
+          </div>
+          <div class="home-personal" aria-label="Personal profile">
+            <p class="eyebrow" data-content-key="home.profile.eyebrow">Personal profile</p>
+            <p data-content-key="home.profile.text">I’m a Mechatronics Engineer and Hardware Test Engineer who turns complex engineering challenges into tested, practical solutions. I combine hardware validation, PLC-based controls and project leadership with a continuous-learning mindset. Karate and kickboxing taught me discipline, perseverance and teamwork, and I bring the same habits to every test bench. Outside work, I coach kickboxing and go diving.</p>
+            <button type="button" class="text-link" data-panel="timeline"><span data-content-key="home.profile.link">See my career path</span> <span aria-hidden="true">→</span></button>
+          </div>
           <div class="hero-actions">
             <button class="button button-primary" type="button" data-panel="timeline"><span data-content-key="hero.explore">Explore my journey</span> <span aria-hidden="true">↓</span></button>
             <a class="button button-quiet" href="https://www.linkedin.com/in/mattia-alverdi-13dec1999/" target="_blank" rel="noopener noreferrer"><span data-content-key="hero.linkedin">Connect on LinkedIn</span> <span aria-hidden="true">↗</span></a>
+            <a class="button button-quiet cv-download" href="cv_04.pdf" download="CV_20261220_AlverdiMattia.pdf"><span data-content-key="hero.download">Download CV (PDF)</span> <span aria-hidden="true">↓</span></a>
           </div>
-          <p class="hero-note" data-content-key="hero.note">Based in Italy · Open to hybrid work and business travel</p>
-          <p class="hero-note" data-content-key="hero.certs">Certifications: Karate First-Level Technician · Open Water Diver</p>
-        </div>
-        <figure class="profile-portrait">
-          <img src="profile.png" alt="Mattia Alverdi in a professional profile portrait">
-        </figure>
-        <div class="home-personal" aria-label="Personal profile">
-          <p class="eyebrow">Personal profile</p>
-          <p>I’m a Mechatronics Engineer and Hardware Test Engineer who enjoys turning complex engineering challenges into tested, practical solutions. I combine hardware, controls and project leadership with a continuous-learning mindset.</p>
-          <button type="button" class="text-link" data-panel="timeline">See my career path <span aria-hidden="true">→</span></button>
         </div>
       </section>
 
@@ -62,16 +98,23 @@
         <div class="section-heading">
           <p class="eyebrow" data-content-key="timeline.eyebrow">02 / Career history</p>
           <h2 id="timeline-title" data-content-key="timeline.title">A timeline of learning by doing.</h2>
+          <p class="section-lede" data-content-key="timeline.intro">From school to Daikin, newest first: the common thread is practice, testing and growth. The legend below explains the lines and branches, with the matching details.</p>
         </div>
+        <ul class="metro-legend" aria-label="How to read the timeline">
+          <li><i class="sw sw-main" aria-hidden="true"></i><span data-content-key="timeline.legend.main">Main line: career and education</span></li>
+          <li><i class="sw sw-lilac" aria-hidden="true"></i><span data-content-key="timeline.legend.lilac">Parallel branch: work and community</span></li>
+          <li><i class="sw sw-orange" aria-hidden="true"></i><span data-content-key="timeline.legend.orange">Short branch: internship and school sports</span></li>
+          <li><i class="sw sw-covid" aria-hidden="true"></i><span data-content-key="timeline.legend.covid">COVID-19: Italian state of emergency, Jan 2020 – Mar 2022</span></li>
+        </ul>
         <div class="metro" id="metro" aria-label="Career and education history">
           <svg class="metro-lines" id="metro-svg" aria-hidden="true"></svg>
           <div class="metro-rows" id="metro-rows">
             <div class="metro-row" data-row="now">
-              <article class="metro-card" data-lane="0"><p class="kind" data-content-key="timeline.now.main.kind">Career · Daikin Applied Europe</p><h3 data-content-key="timeline.now.main.title">Hardware Test Engineer</h3><p class="d" data-content-key="timeline.now.main.text">Hardware testing, VFD design and validation, project coordination and automated testing.</p><time data-content-key="timeline.now.main.date">Nov 2024 — Present</time></article>
+              <article class="metro-card is-key" data-lane="0"><span class="key-badge" data-content-key="timeline.key">Key milestone</span><p class="kind" data-content-key="timeline.now.main.kind">Career · Daikin Applied Europe</p><h3 data-content-key="timeline.now.main.title">Hardware Test Engineer</h3><p class="d" data-content-key="timeline.now.main.text">Hardware testing, VFD design and validation, project coordination and automated testing.</p><time data-content-key="timeline.now.main.date">Nov 2024 — Present</time><ul class="card-projects" aria-label="Projects at Daikin"><li><a class="card-link" href="#detail-3" data-panel="detail-3"><strong data-content-key="timeline.now.proj1.title">VFD for heatpump design &amp; testing</strong><span class="proj-desc" data-content-key="timeline.now.proj1.text">Drive, electrical panel and test bench of the R290 Small Inverter Chiller (EWYK-CZ).</span><span class="proj-go"><span data-content-key="timeline.link">View project details</span> →</span></a></li></ul></article>
               <article class="metro-card" data-lane="1"><p class="kind" data-content-key="timeline.now.kick.kind">Community coaching</p><h3 data-content-key="timeline.now.kick.title">Amateur kickboxing instructor</h3><p class="d" data-content-key="timeline.now.kick.text">Coaching teenagers in amateur kickboxing.</p><time data-content-key="timeline.now.kick.date">Since Sep 2024</time></article>
             </div>
             <div class="metro-row" data-row="thesis">
-              <article class="metro-card" data-lane="0"><p class="kind" data-content-key="timeline.thesis.main.kind">Master’s thesis · INFN-LNL</p><h3 data-content-key="timeline.thesis.main.title">TWPA cryostat control system</h3><p class="d" data-content-key="timeline.thesis.main.text">PLC-based real-time control, safety and experimental automation.</p><time data-content-key="timeline.thesis.main.date">Mar — Sep 2024</time></article>
+              <article class="metro-card is-key" data-lane="0"><span class="key-badge" data-content-key="timeline.key">Key milestone</span><p class="kind" data-content-key="timeline.thesis.main.kind">Master’s thesis · INFN-LNL</p><h3 data-content-key="timeline.thesis.main.title">TWPA cryostat control system</h3><p class="d" data-content-key="timeline.thesis.main.text">I designed the automation panel, electrically and mechanically. I then built the PLC control, safety logic and experimental automation.</p><time data-content-key="timeline.thesis.main.date">Mar — Sep 2024</time><a class="card-link" href="#detail-2" data-panel="detail-2"><span data-content-key="timeline.link">View project details</span> →</a></article>
             </div>
             <div class="metro-row" data-row="leas">
               <article class="metro-card" data-lane="2"><p class="kind" data-content-key="timeline.leas.stage.kind">Internship · L.E.A.S.</p><h3 data-content-key="timeline.leas.stage.title">Junior Engineer</h3><p class="d" data-content-key="timeline.leas.stage.text">Electrical and mechanical design of robotic islands for Industry 4.0, and robot programming.</p><time data-content-key="timeline.leas.stage.date">Oct — Dec 2023</time></article>
@@ -84,7 +127,7 @@
               <article class="metro-card" data-lane="1"><p class="kind" data-content-key="timeline.master.rider.kind">Parallel work · Pizzeria del Corso</p><h3 data-content-key="timeline.master.rider.title">Food management</h3><p class="d" data-content-key="timeline.master.rider.text">Promoted from rider to customer and food manager.</p><time data-content-key="timeline.master.rider.date">Sep 2021 — Sep 2024</time></article>
             </div>
             <div class="metro-row" data-row="bthesis">
-              <article class="metro-card" data-lane="0"><p class="kind">Bachelor’s thesis · University of Padua</p><h3>Characterization of a drone thruster</h3><p class="d">Test bench for thrust measurement, built within the HEXA-DRONE student team.</p><time>Jun — Sep 2021</time></article>
+              <article class="metro-card is-key" data-lane="0"><span class="key-badge" data-content-key="timeline.key">Key milestone</span><p class="kind">Bachelor’s thesis · University of Padua</p><h3>Characterization of a drone thruster</h3><p class="d">Test bench for thrust measurement, built within the HEXA-DRONE student team.</p><time>Jun — Sep 2021</time><a class="card-link" href="#detail-1" data-panel="detail-1"><span data-content-key="timeline.link">View project details</span> →</a></article>
             </div>
             <div class="metro-row" data-row="rider">
               <article class="metro-card" data-lane="1"><p class="kind" data-content-key="timeline.bachelor.rider.kind">Parallel work · Pizzeria del Corso</p><h3 data-content-key="timeline.bachelor.rider.title">Rider</h3><p class="d" data-content-key="timeline.bachelor.rider.text">First work experience, as a rider.</p><time data-content-key="timeline.bachelor.rider.date">May 2019 — Sep 2021</time></article>
@@ -97,6 +140,9 @@
             </div>
           </div>
         </div>
+        <div class="panel-cta">
+          <button class="button button-primary" type="button" data-panel="projects"><span data-content-key="timeline.cta">See selected projects</span> <span aria-hidden="true">→</span></button>
+        </div>
       </section>
 
       <section class="section-shell section-block projects-section panel" id="projects" data-panel-view="projects" aria-labelledby="projects-title" hidden>
@@ -104,11 +150,43 @@
         <div class="section-heading">
           <p class="eyebrow" data-content-key="projects.eyebrow">03 / Selected projects</p>
           <h2 id="projects-title"><span data-content-key="projects.title.first">From concept</span><br><span data-content-key="projects.title.second">to validation.</span></h2>
+          <p class="section-lede" data-content-key="projects.intro">Three projects, three levels of complexity: a drone thruster test bench, a PLC control system for a cryogenic station, and a three-motor drive validated in industry.</p>
         </div>
         <div class="project-list">
-          <a class="project-card thesis-card project-trigger" href="#detail-1" data-panel="detail-1" aria-label="Open bachelor thesis details">
+          <a class="project-card thesis-card project-trigger" href="#detail-2" data-panel="detail-2" aria-label="Open master thesis details">
+            <img class="project-thumb" src="img/thesis/fig2_7.png" alt="Cryostat of the QUAX experiment, the setting of the master’s thesis" loading="lazy">
             <div class="project-topline">
               <span class="project-number">01</span>
+              <span class="type-badge" data-content-key="projects.type.thesis">Thesis</span>
+              <span class="project-date" data-content-key="projects.master.date">Master’s thesis</span>
+            </div>
+            <h3 data-content-key="projects.master.title">Design, development, and testing of the control system of a characterization station for TWPA amplifiers.</h3>
+            <p class="project-subtitle" data-content-key="projects.master.subtitle">Legnaro National Laboratories · INFN</p>
+            <p data-content-key="projects.master.description">Designed and implemented PLC-based real-time control for a helium dilution cryostat test station, using a PLC, WinCC HMI, C/Python, safety relays and serial communications. I also did the electrical and mechanical design of the automation panel. The work automated safety, supported faster experimental campaigns and included leading commissioning.</p>
+            <div class="tag-row" aria-label="Project themes">
+              <span data-content-key="projects.master.tag1">Real-time control</span><span data-content-key="projects.master.tag2">Cryostat</span><span data-content-key="projects.master.tag3">PLC</span>
+            </div>
+          </a>
+          <a class="project-card thesis-card project-trigger" href="#detail-3" data-panel="detail-3" aria-label="Open Daikin project details">
+            <img class="project-thumb thumb-panel" src="img/daikin/quadro-aperto.jpg" alt="Open electrical panel of the R290 chiller, frame from the official Daikin video" loading="lazy">
+            <div class="project-topline">
+              <span class="project-number">02</span>
+              <span class="type-badge" data-content-key="projects.type.industry">Industry</span>
+              <span class="project-date"><time datetime="2024-11" data-content-key="projects.daikin.start">Nov 2024</time> — <time data-content-key="projects.daikin.end">Present</time></span>
+            </div>
+            <h3 data-content-key="projects.daikin.title">VFD for heatpump Design &amp; Testing</h3>
+            <p class="project-subtitle" data-content-key="projects.daikin.subtitle">Daikin Applied Europe</p>
+            <p data-content-key="projects.daikin.description">Design and validation of the drive and the electrical panel of the R290 Small Inverter Chiller (EWYK-CZ), as design leader and hardware test &amp; design engineer.</p>
+            <p class="confidential-note" data-content-key="projects.daikin.note">Details are confidential.</p>
+            <div class="tag-row" aria-label="Project themes">
+              <span data-content-key="projects.daikin.tag1">Power electronics</span><span data-content-key="projects.daikin.tag2">Hardware validation</span><span data-content-key="projects.daikin.tag3">Thermal testing</span>
+            </div>
+          </a>
+          <a class="project-card thesis-card project-trigger" href="#detail-1" data-panel="detail-1" aria-label="Open bachelor thesis details">
+            <img class="project-thumb" src="img/bachelor/drone.jpg" alt="Hexacopter drone developed by the student team" loading="lazy">
+            <div class="project-topline">
+              <span class="project-number">03</span>
+              <span class="type-badge" data-content-key="projects.type.thesis">Thesis</span>
               <span class="project-date" data-content-key="projects.bachelor.date">Bachelor’s thesis</span>
             </div>
             <h3 data-content-key="projects.bachelor.title">Characterization of a drone’s Thruster.</h3>
@@ -122,37 +200,18 @@
               <span data-content-key="projects.bachelor.tag1">Experimental testing</span><span data-content-key="projects.bachelor.tag2">Brushless motors</span><span data-content-key="projects.bachelor.tag3">PWM control</span>
             </div>
           </a>
-          <a class="project-card thesis-card project-trigger" href="#detail-2" data-panel="detail-2" aria-label="Open master thesis details">
-            <div class="project-topline">
-              <span class="project-number">02</span>
-              <span class="project-date" data-content-key="projects.master.date">Master’s thesis</span>
-            </div>
-            <h3 data-content-key="projects.master.title">Design, development, and testing of the control system of a characterization station for TWPA amplifiers.</h3>
-            <p class="project-subtitle" data-content-key="projects.master.subtitle">Legnaro National Laboratories · INFN</p>
-            <p data-content-key="projects.master.description">
-              Designed and implemented PLC-based real-time control for a helium dilution cryostat test station,
-              using a PLC, WinCC HMI, C/Python, safety relays and serial communications. The work automated
-              safety, supported faster experimental campaigns and included leading commissioning.
-            </p>
-            <div class="tag-row" aria-label="Project themes">
-              <span data-content-key="projects.master.tag1">Real-time control</span><span data-content-key="projects.master.tag2">Cryostat</span><span data-content-key="projects.master.tag3">PLC</span>
-            </div>
-          </a>
-          <a class="project-card thesis-card project-trigger" href="#detail-3" data-panel="detail-3" aria-label="Open Daikin project details">
-            <div class="project-topline">
-              <span class="project-number">03</span>
-              <span class="project-date"><time datetime="2024-11" data-content-key="projects.daikin.start">Nov 2024</time> — <time datetime="2026-03" data-content-key="projects.daikin.end">Mar 2026</time></span>
-            </div>
-            <h3 data-content-key="projects.daikin.title">VFD Design &amp; Testing: 3-Motor Drive for Heat Pumps</h3>
-            <p class="project-subtitle" data-content-key="projects.daikin.subtitle">Daikin Applied Europe</p>
-            <p data-content-key="projects.daikin.description">
-              Contributed to an innovative three-motor PCB design, with thermal and performance validation,
-              weekly visual-board updates and R&amp;D reviews.
-            </p>
-            <div class="tag-row" aria-label="Project themes">
-              <span data-content-key="projects.daikin.tag1">Power electronics</span><span data-content-key="projects.daikin.tag2">Hardware validation</span><span data-content-key="projects.daikin.tag3">Thermal testing</span>
-            </div>
-          </a>
+        </div>
+        <div class="in-progress">
+          <p class="eyebrow" data-content-key="projects.progress.eyebrow">In progress</p>
+          <article class="beyond-card">
+            <div class="beyond-meta"><span class="type-badge" data-content-key="projects.type.personal">Personal</span><span class="status-chip" data-content-key="beyond.status">In progress</span></div>
+            <h3 data-content-key="projects.progress.title">Turtle pond</h3>
+            <p data-content-key="projects.progress.text">A personal project around the pond for my two freshwater turtles (Trachemys scripta scripta). Photos and details will follow.</p>
+            <button type="button" class="text-link" data-panel="beyond"><span data-content-key="projects.progress.link">More in Beyond work</span> <span aria-hidden="true">→</span></button>
+          </article>
+        </div>
+        <div class="panel-cta">
+          <button class="button button-primary" type="button" data-panel="connect"><span data-content-key="projects.cta">Contact me</span> <span aria-hidden="true">→</span></button>
         </div>
       </section>
 
@@ -162,12 +221,17 @@
           <p class="eyebrow" data-content-key="education.eyebrow">04 / Education</p>
           <h2 id="education-title" data-content-key="education.title">A foundation in mechatronics.</h2>
         </div>
-        <p class="education-overview" data-content-key="education.overview">The bachelor’s and master’s curricula form a continuous system: core mathematics, physics and computing support mechanics, electronics, electrical systems, sensors, actuators, drives and automation controls. Laboratory work develops the ability to integrate mechanical, electronic and software components. The master’s degree deepens mechatronic and industrial system design through modelling, optimisation, robotics, power electronics and real-time control. Independent projects and experimental validation prepare students to design and commission complete automated systems.</p>
+        <p class="section-lede" data-content-key="education.intro">Three steps in one direction: a technical diploma in electronics, then bachelor’s and master’s degrees in Mechatronics Engineering, moving from the basics of electronics to drives and real-time control.</p>
+        <details class="edu-overview"><summary data-content-key="education.overview.summary">About the curriculum</summary><p class="education-overview" data-content-key="education.overview">The bachelor’s and master’s curricula form a continuous system: core mathematics, physics and computing support mechanics, electronics, electrical systems, sensors, actuators, drives and automation controls. Laboratory work develops the ability to integrate mechanical, electronic and software components. The master’s degree deepens mechatronic and industrial system design through modelling, optimisation, robotics, power electronics and real-time control. Independent projects and experimental validation prepare students to design and commission complete automated systems.</p></details>
         <div class="education-cards">
           <article class="timeline-card education-card"><p class="timeline-type" data-content-key="education.diploma.type">2013 — 2018 · Diploma</p><h3 data-content-key="education.diploma.title">Electronics and Electrotechnology</h3><p data-content-key="education.diploma.description">G. Marconi Technical Institute, Padua.</p><p><strong>Thesis:</strong> LEGO elevator model controlled by Ladder programmable logic.</p></article>
-          <article class="timeline-card education-card"><p class="timeline-type" data-content-key="education.bachelor.type">2018 — 2021 · Bachelor’s degree</p><h3 data-content-key="education.bachelor.title">Mechatronics Engineering</h3><p>University of Padua.</p><div class="course-years"><h4 class="course-year">Year 1</h4><ul class="subject-list"><li><span class="code">IN10100190</span> Analisi matematica 1</li><li><span class="code">INP7078339</span> Fisica generale</li><li><span class="code">IN08122537</span> Fondamenti di algebra lineare e geometria</li><li><span class="code">INP7078338</span> Fondamenti di analisi matematica 2</li><li><span class="code">IN18103361</span> Fondamenti di informatica</li><li><span class="code">INP7078358</span> Elementi di metallurgia</li></ul><h4 class="course-year">Year 2</h4><ul class="subject-list"><li><span class="code">IN08101661</span> Controlli automatici</li><li><span class="code">IN09111793</span> Elettronica analogica</li><li><span class="code">IN19102562</span> Elettrotecnica</li><li><span class="code">IN12103169</span> Fisica tecnica</li><li><span class="code">INP7078637</span> Fondamenti di progettazione strutturale</li><li><span class="code">INP7078397</span> Meccanica applicata alle macchine</li><li><span class="code">INO2043715</span> Segnali e sistemi</li></ul><h4 class="course-year">Year 3</h4><ul class="subject-list"><li><span class="code">INP7078641</span> Controllori e reti di comunicazione industriali</li><li><span class="code">INM0017897</span> Economia e organizzazione aziendale</li><li><span class="code">IN08103834</span> Impianti meccanici</li><li><span class="code">INP7078577</span> Macchine e azionamenti elettrici</li><li><span class="code">IN01121789</span> Misure per l’automazione</li><li><span class="code">INO2043057</span> Sicurezza elettrica nei sistemi meccatronici</li><li><span class="code">INP8084618</span> Teoria dei circuiti digitali, microcontrollori e DSP (C.I.)</li></ul><h4 class="course-year">Other</h4><ul class="subject-list"><li><span class="code">INN1031400</span> Lingua inglese B2 (abilità ricettive)</li><li><span class="code">INM0014874</span> Prova finale</li></ul></div><p><strong>Thesis:</strong> Characterization of a drone’s thruster.</p></article>
-          <article class="timeline-card education-card"><p class="timeline-type" data-content-key="education.master.type">2021 — 2024 · Master’s degree</p><h3 data-content-key="education.master.title">Mechatronics Engineering</h3><p>University of Padua.</p><div class="course-years"><h4 class="course-year">Year 1</h4><ul class="subject-list"><li><span class="code">INQ0090758</span> Azionamenti per l’industria e la mobilità elettrica</li><li><span class="code">IN01101595</span> Complementi di matematica</li><li><span class="code">IN01122553</span> Gestione degli impianti industriali</li><li><span class="code">INP4068317</span> Lingua inglese B2 (abilità produttive)</li><li><span class="code">IN05105686</span> Meccanica delle vibrazioni</li><li><span class="code">IN01122661</span> Programmazione di sistemi embedded</li><li><span class="code">INP5070926</span> Teoria dei sistemi e controllo ottimo e adattativo (C.I.)</li></ul><h4 class="course-year">Year 2</h4><ul class="subject-list"><li><span class="code">INL1001809</span> Controllo dei sistemi meccanici</li><li><span class="code">IN03102547</span> Elettronica di potenza</li><li><span class="code">INQ0090759</span> Elettronica per l’energia e la mobilità elettrica</li><li><span class="code">INP4062559</span> Laboratorio di azionamenti elettrici</li><li><span class="code">INO2043163</span> Progettazione di sistemi di controllo</li><li><span class="code">INL1000874</span> Robotica industriale</li><li><span class="code">INL1004103</span> Tirocinio</li></ul><h4 class="course-year">Other</h4><ul class="subject-list"><li><span class="code">INL1003827</span> Prova finale</li></ul></div><p><strong>Thesis:</strong> Design, development and testing of the control system for a TWPA amplifier characterisation station.</p></article>
-          <button class="button button-quiet" type="button" data-panel="projects"><span data-content-key="education.projects">View selected projects</span> <span aria-hidden="true">→</span></button>
+          <article class="timeline-card education-card"><p class="timeline-type" data-content-key="education.bachelor.type">2018 — 2021 · Bachelor’s degree</p><h3 data-content-key="education.bachelor.title">Mechatronics Engineering</h3><p>University of Padua.</p><details class="course-details"><summary data-content-key="education.subjects.toggle">Show subjects</summary><div class="course-years"><h4 class="course-year">Year 1</h4><ul class="subject-list"><li><span class="code">IN10100190</span> Mathematical Analysis 1</li><li><span class="code">INP7078339</span> General Physics</li><li><span class="code">IN08122537</span> Fundamentals of Linear Algebra and Geometry</li><li><span class="code">INP7078338</span> Fundamentals of Mathematical Analysis 2</li><li><span class="code">IN18103361</span> Fundamentals of Computer Science</li><li><span class="code">INP7078358</span> Elements of Metallurgy</li></ul><h4 class="course-year">Year 2</h4><ul class="subject-list"><li><span class="code">IN08101661</span> Automatic Control</li><li><span class="code">IN09111793</span> Analog Electronics</li><li><span class="code">IN19102562</span> Electrical Engineering</li><li><span class="code">IN12103169</span> Technical Physics</li><li><span class="code">INP7078637</span> Fundamentals of Structural Design</li><li><span class="code">INP7078397</span> Applied Mechanics of Machines</li><li><span class="code">INO2043715</span> Signals and Systems</li></ul><h4 class="course-year">Year 3</h4><ul class="subject-list"><li><span class="code">INP7078641</span> Industrial Controllers and Communication Networks</li><li><span class="code">INM0017897</span> Business Economics and Organisation</li><li><span class="code">IN08103834</span> Mechanical Plants</li><li><span class="code">INP7078577</span> Electrical Machines and Drives</li><li><span class="code">IN01121789</span> Measurements for Automation</li><li><span class="code">INO2043057</span> Electrical Safety in Mechatronic Systems</li><li><span class="code">INP8084618</span> Digital Circuit Theory, Microcontrollers and DSP (integrated course)</li></ul><h4 class="course-year">Other</h4><ul class="subject-list"><li><span class="code">INN1031400</span> English language B2 (receptive skills)</li><li><span class="code">INM0014874</span> Final exam</li></ul></div></details><p><strong>Thesis:</strong> <a class="inline-link" href="#detail-1" data-panel="detail-1">Characterization of a drone’s thruster →</a></p></article>
+          <article class="timeline-card education-card"><p class="timeline-type" data-content-key="education.master.type">2021 — 2024 · Master’s degree</p><h3 data-content-key="education.master.title">Mechatronics Engineering</h3><p>University of Padua.</p><details class="course-details"><summary data-content-key="education.subjects.toggle">Show subjects</summary><div class="course-years"><h4 class="course-year">Year 1</h4><ul class="subject-list"><li><span class="code">INQ0090758</span> Drives for Industry and Electric Mobility</li><li><span class="code">IN01101595</span> Complements of Mathematics</li><li><span class="code">IN01122553</span> Industrial Plant Management</li><li><span class="code">INP4068317</span> English language B2 (productive skills)</li><li><span class="code">IN05105686</span> Mechanics of Vibrations</li><li><span class="code">IN01122661</span> Embedded Systems Programming</li><li><span class="code">INP5070926</span> Systems Theory and Optimal and Adaptive Control (integrated course)</li></ul><h4 class="course-year">Year 2</h4><ul class="subject-list"><li><span class="code">INL1001809</span> Control of Mechanical Systems</li><li><span class="code">IN03102547</span> Power Electronics</li><li><span class="code">INQ0090759</span> Electronics for Energy and Electric Mobility</li><li><span class="code">INP4062559</span> Electric Drives Laboratory</li><li><span class="code">INO2043163</span> Control Systems Design</li><li><span class="code">INL1000874</span> Industrial Robotics</li><li><span class="code">INL1004103</span> Internship</li></ul><h4 class="course-year">Other</h4><ul class="subject-list"><li><span class="code">INL1003827</span> Final exam</li></ul></div></details><p><strong>Thesis:</strong> <a class="inline-link" href="#detail-2" data-panel="detail-2">Control system for a TWPA amplifier characterisation station →</a></p></article>
+          <article class="timeline-card education-card"><p class="timeline-type" data-content-key="education.cert.type">Certifications</p><h3 data-content-key="education.cert.title">Beyond the degrees</h3><ul class="cert-list"><li data-content-key="hero.cert.karate">Karate First-Level Technician</li><li data-content-key="hero.cert.diver">Open Water Diver</li><li>Foundations of Project Management · Google · Nov 2026</li><li>Introduction to Git and GitHub · Google · Jul 2026</li><li>Crash Course on Python · Google · Apr 2026</li><li class="cert-wip"><span class="status-chip">In progress</span> Google Project Management</li><li class="cert-wip"><span class="status-chip">In progress</span> High-Impact Workplace Communication Certification</li></ul></article>
+          <div class="panel-cta">
+            <button class="button button-quiet" type="button" data-panel="projects"><span data-content-key="education.projects">View selected projects</span> <span aria-hidden="true">→</span></button>
+            <button class="button button-primary" type="button" data-panel="connect"><span data-content-key="education.cta">Contact me</span> <span aria-hidden="true">→</span></button>
+          </div>
         </div>
       </section>
 
@@ -237,7 +301,7 @@
 </ul>
 
 <h2><span>06 · OUTCOME</span>What I took from it</h2>
-<p>Hands-on experimentation, teamwork inside the HEXA-DRONE team, and working alongside more experienced people. Thanks to Prof. Oboe, Prof.ssa Michieletto and the team.</p>
+<p>Hands-on experimentation, teamwork inside the HEXA-DRONE team, and working alongside more experienced people.</p>
 
 <p class="source-note">Source: thesis presentation “Caratterizzazione di un thruster per drone”, 21 September 2021 (translated and condensed). Figures are cropped from the presentation.</p>
 </div>
@@ -344,7 +408,77 @@
 
       <section class="section-shell section-block panel detail-panel" id="detail-3" data-panel-view="detail-3" aria-labelledby="detail-3-title" hidden>
         <button class="panel-back" type="button" data-back="projects" data-content-key="back.projects.daikin">← Projects</button>
-        <div class="detail-content"><p class="eyebrow" data-content-key="detail.daikin.eyebrow">Daikin Applied Europe · 2024 — present</p><h2 id="detail-3-title" data-content-key="detail.daikin.title">VFD design &amp; testing: 3-motor drive for heat pumps</h2><p data-content-key="detail.daikin.description">Contributed to an innovative three-motor PCB design, with thermal and performance validation, weekly visual-board updates and R&amp;D reviews.</p><div class="tag-row"><span data-content-key="detail.daikin.tag1">Power electronics</span><span data-content-key="detail.daikin.tag2">Hardware validation</span><span data-content-key="detail.daikin.tag3">Thermal testing</span></div></div>
+        <div class="detail-content r290">
+          <div class="r-head">
+            <div class="r-head-text">
+            <p class="eyebrow">Projects · Daikin Applied Europe · 2024 — present</p>
+          <h2 id="detail-3-title">VFD for heatpump Design &amp; Testing</h2>
+          <p class="lede">Design and validation of the Variable Frequency Drive (VFD) and the electrical panel of the Daikin Applied R290 Small Inverter Chiller (EWYK-CZ). My role: design leader of the project, and hardware test &amp; design engineer.</p>
+          <div class="tag-row"><span>VFD design &amp; testing</span><span>Standards compliance</span><span>Test automation</span><span>Electrical panel</span><span>Hardware validation</span><span>R290 safety</span></div>
+            </div>
+            <figure class="hero-photo"><img alt="Daikin R290 air-cooled units installed on a rooftop" src="https://www.daikin-ce.com/en_us/press-releases/2026/r-290-applied-heat-pumps/_jcr_content/root/main_container/content_container/simple_container/twocolumncontainer_9/column-container-2/image.coreimg.jpeg/1773045151852/ewa-y-k-cz-rooftop-800x600.jpeg" onerror="this.closest('figure').hidden=true"><figcaption>EWA(Y)K-CZ on a rooftop. © Daikin.</figcaption></figure>
+          </div>
+
+          <div class="r-facts">
+            <div class="r-fact"><b>Chiller</b>R290 Small Inverter Chiller (EWYK-CZ)</div>
+            <div class="r-fact"><b>Company</b>Daikin Applied Europe</div>
+            <div class="r-fact"><b>My scope</b>VFD and electrical panel</div>
+            <div class="r-fact"><b>My role</b>Design leader · Hardware test &amp; design engineer</div>
+          </div>
+
+          <h2><span>01 · THE PROJECT</span>The electronics behind a natural-refrigerant chiller</h2>
+          <p>The R290 Small Inverter Chiller (EWYK-CZ) is a compact air-cooled chiller and heat pump from the new Daikin Applied R290 range, with a dedicated Safety Shield concept for the natural refrigerant. My work covers its electrical heart, not the whole machine: the VFD that controls the compressor, the electrical panel that hosts it, and the test process that proves both.</p>
+
+          <h2><span>02 · OBJECTIVES</span>What the project has to deliver</h2>
+          <ul>
+            <li>Develop and validate the inverter drive and the electrical panel as one system.</li>
+            <li>Define a repeatable test process: functional, electrical and safety checks on every unit.</li>
+            <li>Plan and run the tests needed to certify the product against the applicable safety, EMC and protection-degree standards.</li>
+            <li>Prepare documentation and test equipment for the transition to series production.</li>
+          </ul>
+
+          <h2><span>03 · FROM CONCEPT TO PRODUCTION</span>How the work progressed</h2>
+          <ol class="phases">
+            <li><strong>Concept</strong><span>Requirements, applications and first evaluation of the drive and panel solution.</span></li>
+            <li><strong>Prototype</strong><span>Design and build of the drive and panel prototypes, with the first test plans.</span></li>
+            <li><strong>Validation</strong><span>Testing of panel and drive, test bench development and certification tests against the reference standards.</span></li>
+                      <li><strong>Production</strong><span>Transfer to series production: panel assembly, end-of-line test process and production documentation.</span></li>
+          </ol>
+
+          <h2><span>04 · SCOPE OF WORK</span>What I worked on</h2>
+          <ul class="roles">
+            <li class="me">VFD for the heat pump<em>Design &amp; testing</em></li>
+            <li>Electrical panel<em>Design &amp; manufacturing</em></li>
+            <li>Automated test bench<em>Hardware &amp; software</em></li>
+            <li>Test plan &amp; certification<em>Safety · EMC · IP degree</em></li>
+            <li>Project management<em>Coordination with stakeholders</em></li>
+            <li>Technical documentation<em>Technical specifications</em></li>
+          </ul>
+
+          <h2><span>05 · MY CONTRIBUTION</span>From design to test bench</h2>
+          <ul>
+            <li>Design leader of the project: coordinated the design of the VFD and the electrical panel, together with partners and suppliers.</li>
+            <li>Took part in the hardware design and in the testing of the panel and the drive, and followed the manufacturing of the electrical panel.</li>
+            <li>Defined the test plan to reach certification against IEC 61800-5-1 (electrical safety), IEC 61800-3 (EMC) and IEC 60529 (IP degree of protection).</li>
+            <li>Prepared the test plan for the panels and kept the electrical schematics aligned with design changes.</li>
+            <li>Developed test software for the automated bench, with operator confirmation steps for the checks that need a person.</li>
+            <li>Managed the project and kept stakeholders aligned with regular updates and shared decisions.</li>
+            <li>Wrote technical documentation and technical specifications for the drive and the panel.</li>
+            <li>Collected and sorted wiring and test defects, and sent recaps of decisions and actions.</li>
+          </ul>
+
+          <h2><span>06 · RESULTS</span>What has been achieved</h2>
+          <ul>
+            <li>The project progressed from concept to prototype and validation.</li>
+            <li>Test plans, technical documentation and an automated test bench defined and in use.</li>
+            <li>The electrical panel and the VFD were developed, manufactured and tested for the R290 chiller.</li>
+          </ul>
+          <p class="notice">Results are described at a high level: this page contains only general, non-confidential information.</p>
+
+          <h2><span>07 · THE CHILLER</span>The product in a video from Daikin</h2>
+          <figure class="hero-video"><video controls autoplay muted loop playsinline preload="auto" poster="media/ewa-yk-cz-poster.jpg"><source src="media/ewa-yk-cz.webm" type="video/webm"><source src="media/ewa-yk-cz.mp4" type="video/mp4"></video><figcaption>Daikin EWA/YK-CZ — official video. Source: <a href="https://www.linkedin.com/posts/daikin-applied-europe_daikin-hvac-heatpump-activity-7477303009513918464-66a0">Daikin Applied Europe on LinkedIn</a>. © Daikin.</figcaption></figure>
+          <p class="notice">Sources: <a href="https://www.linkedin.com/posts/daikin-applied-europe_daikin-hvac-heatpump-activity-7477303009513918464-66a0">Daikin Applied Europe on LinkedIn</a> and <a href="https://www.daikin-ce.com/en_us/press-releases/2026/r-290-applied-heat-pumps.html">Daikin press release on the R290 Applied heat pumps</a>. Video and picture are official Daikin marketing material.</p>
+        </div>
       </section>
 
       <section class="section-shell section-block skills-section panel" id="skills" data-panel-view="skills" aria-labelledby="skills-title" hidden>
@@ -352,49 +486,70 @@
         <div class="section-heading">
           <p class="eyebrow" data-content-key="skills.eyebrow">05 / Toolkit</p>
           <h2 id="skills-title"><span data-content-key="skills.title.first">Tools for making</span><br><span data-content-key="skills.title.second">systems work.</span></h2>
-          <p class="section-intro" data-content-key="skills.intro">Skills are the foundations of my engineering profile. Each category acts like an atom; individual skills are electrons, connected by tools, methods and real experience. Together they form a coherent capability that grows through study, experimentation and project responsibility.</p>
+          <p class="section-intro" data-content-key="skills.intro">Skills are the foundations of my engineering profile: each category is an atom, each skill an electron, held together by tools, methods and real project experience. They keep growing through study, experimentation and responsibility.</p>
+        </div>
+        <div class="core-skills">
+          <p class="eyebrow" data-content-key="skills.core.eyebrow">Core strengths</p>
+          <ul class="core-list">
+            <li data-project="detail-3" tabindex="0" role="link" data-content-key="skills.core.1">Power electronics</li>
+            <li data-project="detail-3" tabindex="0" role="link" data-content-key="skills.core.2">Custom PCB design</li>
+            <li data-project="detail-3" tabindex="0" role="link" data-content-key="skills.core.3">Hardware validation</li>
+            <li data-project="detail-3" tabindex="0" role="link" data-content-key="skills.core.6">Thermal management and validation</li>
+            <li data-project="detail-2" tabindex="0" role="link" data-content-key="skills.core.4">PLC and real-time control</li>
+            <li data-project="detail-2" tabindex="0" role="link" data-content-key="skills.core.5">Python</li>
+          </ul>
+          <p class="core-hint" data-content-key="skills.hint">Select a skill to see where I used it.</p>
         </div>
         <div class="skill-groups" role="group" aria-label="Skills molecule: each category is an atom and each listed skill is an electron">
           <section class="skill-group">
             <h3 data-content-key="skills.engineering.title">Engineering</h3>
             <ul class="skill-electrons">
-              <li data-content-key="skills.engineering.1">Power electronics</li>
-              <li data-content-key="skills.engineering.2">Variable Frequency Drive (VFD) systems</li>
-              <li data-content-key="skills.engineering.3">Hardware design</li>
-              <li data-content-key="skills.engineering.4">Test benches</li>
-              <li data-content-key="skills.engineering.5">Electrical drives</li>
+              <li data-project="detail-3" data-content-key="skills.engineering.1">Power electronics</li>
+              <li data-project="detail-3" data-content-key="skills.engineering.2">Variable Frequency Drive (VFD) systems</li>
+              <li data-project="detail-3" data-content-key="skills.engineering.3">Hardware design</li>
+              <li data-project="detail-1" data-content-key="skills.engineering.4">Test benches</li>
+              <li data-project="detail-3" data-content-key="skills.engineering.5">Electrical drives</li>
             </ul>
           </section>
           <section class="skill-group">
             <h3 data-content-key="skills.validation.title">Validation &amp; control</h3>
             <ul class="skill-electrons">
-              <li data-content-key="skills.validation.1">Instrumentation</li>
-              <li data-content-key="skills.validation.2">Functional testing</li>
-              <li data-content-key="skills.validation.3">Thermal performance</li>
-              <li data-content-key="skills.validation.4">Programmable Logic Controller (PLC)</li>
-              <li data-content-key="skills.validation.5">Real-time control</li>
+              <li data-project="detail-1" data-content-key="skills.validation.1">Instrumentation</li>
+              <li data-project="detail-3" data-content-key="skills.validation.2">Functional testing</li>
+              <li data-project="detail-3" data-content-key="skills.validation.3">Thermal performance</li>
+              <li data-project="detail-2" data-content-key="skills.validation.4">Programmable Logic Controller (PLC)</li>
+              <li data-project="detail-2" data-content-key="skills.validation.5">Real-time control</li>
             </ul>
           </section>
           <section class="skill-group">
             <h3 data-content-key="skills.software.title">Software &amp; data</h3>
             <ul class="skill-electrons">
-              <li data-content-key="skills.software.1">Python</li>
+              <li data-project="detail-2" data-content-key="skills.software.1">Python</li>
               <li data-content-key="skills.software.2">C++</li>
-              <li data-content-key="skills.software.3">MATLAB</li>
-              <li data-content-key="skills.software.4">Simulink</li>
-              <li data-content-key="skills.software.5">TIA Portal</li>
-              <li data-content-key="skills.software.6">WinCC</li>
+              <li data-project="detail-1" data-content-key="skills.software.3">MATLAB</li>
+              <li data-project="detail-1" data-content-key="skills.software.4">Simulink</li>
+              <li data-project="detail-2" data-content-key="skills.software.5">TIA Portal</li>
+              <li data-project="detail-2" data-content-key="skills.software.6">WinCC</li>
               <li data-content-key="skills.software.7">GitHub</li>
             </ul>
           </section>
           <section class="skill-group">
             <h3 data-content-key="skills.delivery.title">Project delivery</h3>
             <ul class="skill-electrons">
-              <li data-content-key="skills.delivery.1">Requirements analysis</li>
-              <li data-content-key="skills.delivery.2">Design reviews</li>
-              <li data-content-key="skills.delivery.3">Planning</li>
-              <li data-content-key="skills.delivery.4">Cross-functional coordination</li>
-              <li data-content-key="skills.delivery.5">Technical communication</li>
+              <li data-project="detail-3" data-content-key="skills.delivery.1">Requirements analysis</li>
+              <li data-project="detail-3" data-content-key="skills.delivery.2">Design reviews</li>
+              <li data-project="detail-3" data-content-key="skills.delivery.3">Planning</li>
+              <li data-project="detail-3" data-content-key="skills.delivery.4">Cross-functional coordination</li>
+              <li data-project="detail-3" data-content-key="skills.delivery.5">Technical communication</li>
+            </ul>
+          </section>
+          <section class="skill-group">
+            <h3 data-content-key="skills.ai.title">AI-assisted development</h3>
+            <ul class="skill-electrons">
+              <li data-content-key="skills.ai.1">AI-assisted coding (vibe coding)</li>
+              <li data-content-key="skills.ai.2">Prompt design</li>
+              <li data-content-key="skills.ai.3">Reviewing and testing generated code</li>
+              <li data-content-key="skills.ai.4">GitHub Pages delivery</li>
             </ul>
           </section>
         </div>
@@ -403,14 +558,51 @@
           <ul class="language-list"><li><span data-content-key="languages.italian">Italian</span><strong>C1</strong></li><li><span data-content-key="languages.english">English</span><strong>B2</strong></li><li><span data-content-key="languages.french">French</span><strong>A1</strong></li></ul>
           <p class="language-caption" data-content-key="languages.caption">Levels as reported in the CV; Common European Framework of Reference for Languages (CEFR).</p>
         </aside>
+        <div class="panel-cta">
+          <button class="button button-primary" type="button" data-panel="connect"><span data-content-key="skills.cta">Contact me</span> <span aria-hidden="true">→</span></button>
+        </div>
+      </section>
+
+      <section class="section-shell section-block beyond-section panel" id="beyond" data-panel-view="beyond" aria-labelledby="beyond-title" hidden>
+        <button class="panel-back" type="button" data-back="home" data-content-key="back.home.beyond">← Home</button>
+        <div class="section-heading">
+          <p class="eyebrow" data-content-key="beyond.eyebrow">Beyond work</p>
+          <h2 id="beyond-title" data-content-key="beyond.title">The habits behind the engineer.</h2>
+          <p class="section-lede" data-content-key="beyond.intro">Away from the test bench I train, teach, dive and look after my turtles. Showing up, repeating and improving: the same habits, in a different place.</p>
+        </div>
+        <div class="beyond-cards">
+          <article class="beyond-card">
+            <div class="beyond-meta"><span class="type-badge" data-content-key="beyond.sport.badge">Black belt 2nd dan · Shidoin</span></div>
+            <h3 data-content-key="beyond.sport.title">Karate, Wing Chun and kickboxing</h3>
+            <p data-content-key="beyond.sport.text">I have practised Gojuryu karate since I was a child: I am now a black belt, 2nd dan, with the shidoin qualification, and I still train regularly. As a teenager I started Wing Chun kung fu, which I still practise: brown belt, with the tai-sidai qualification. For some years I have also practised and taught kickboxing.</p>
+            <p class="beyond-link" data-content-key="beyond.sport.work">They taught me discipline, perseverance and teamwork. At work it shows as patience with repetition: test, measure, improve.</p>
+          </article>
+          <article class="beyond-card">
+            <div class="beyond-meta"><span class="type-badge" data-content-key="beyond.dive.badge">Open Water Diver</span></div>
+            <h3 data-content-key="beyond.dive.title">Diving</h3>
+            <p data-content-key="beyond.dive.text">I have always loved water sports, the contact with the sea and the silence you find underwater. I discovered diving in 2022 and I keep practising it, less often than I would like. I keep a personal portfolio of my dives.</p>
+            <p class="beyond-link" data-content-key="beyond.dive.work">The same mindset as a good validation plan: prepare, check, then go.</p>
+            <a class="text-link" href="https://mattiaalverdi.github.io/diving-portfolio/" target="_blank" rel="noopener noreferrer"><span data-content-key="beyond.dive.link">Diving portfolio</span> <span aria-hidden="true">↗</span></a>
+            <!-- UNKNOWN: link pubblico al diario SSI da fornire dal PM; aggiungere qui un secondo text-link -->
+          </article>
+          <article class="beyond-card">
+            <div class="beyond-meta"><span class="type-badge" data-content-key="projects.type.personal">Personal</span><span class="status-chip" data-content-key="beyond.status">In progress</span></div>
+            <h3 data-content-key="beyond.pond.title">Turtle pond</h3>
+            <p data-content-key="beyond.pond.text">I look after two Trachemys scripta scripta, a freshwater turtle species, and take care of them regularly.</p>
+            <p class="beyond-link" data-content-key="beyond.pond.work">Care, observation, small improvements: the engineering loop, at home.</p>
+          </article>
+        </div>
+        <!-- UNKNOWN: foto personali (max 1 per area, nessun minore né nome di terzi) da fornire dal PM -->
       </section>
 
       <section class="section-shell section-block connect-section panel" id="connect" data-panel-view="connect" aria-labelledby="connect-title" hidden>
         <button class="panel-back" type="button" data-back="home" data-content-key="back.home.connect">← Home</button>
         <div class="connect-panel">
-          <p class="eyebrow" data-content-key="connect.eyebrow">06 / Connect</p>
+          <p class="eyebrow" data-content-key="connect.eyebrow">06 / Contact</p>
           <h2 id="connect-title"><span data-content-key="connect.title.first">Let’s keep</span><br><span data-content-key="connect.title.second">the conversation going.</span></h2>
-          <p data-content-key="connect.intro">Find me on professional and personal platforms.</p>
+          <p data-content-key="connect.intro">The best way to reach me is LinkedIn. Open to hybrid roles and business travel.</p>
+          <p class="contact-reply" data-content-key="connect.reply">Replies in Italian or English.</p>
+          <p class="contact-beta" data-content-key="connect.beta">This site is in beta: some content is still being reviewed.</p>
           <div class="social-links">
             <a href="https://www.linkedin.com/in/mattia-alverdi-13dec1999/" target="_blank" rel="noopener noreferrer">
               <span data-content-key="connect.linkedin">LinkedIn</span><span aria-hidden="true">↗</span>
@@ -432,7 +624,7 @@
 
     <footer class="site-footer section-shell">
       <span>© <span>2026</span> Mattia Alverdi</span>
-      <span data-content-key="footer.caption">Engineering portfolio · Draft preview</span>
+      <span data-content-key="footer.caption">Engineering portfolio · Draft preview · Built with AI-assisted coding</span>
       <button class="footer-home" type="button" data-panel="home"><span data-content-key="footer.home">Back to Home</span> ↑</button>
     </footer>
     <script>
@@ -460,9 +652,10 @@
       const today = new Date();
       const pad = (value) => String(value).padStart(2, "0");
       const datedName = `CV_${today.getFullYear()}${pad(today.getMonth() + 1)}${pad(today.getDate())}_AlverdiMattia.pdf`;
-      const cvDownload = document.getElementById("cv-download");
-      cvDownload.download = datedName;
-      cvDownload.setAttribute("aria-label", `Download ${datedName}`);
+      document.querySelectorAll(".cv-download").forEach((link) => {
+        link.download = datedName;
+        link.setAttribute("aria-label", `Download ${datedName}`);
+      });
 
       const panels = [...document.querySelectorAll("[data-panel-view]")];
       const triggers = [...document.querySelectorAll("[data-panel]")];
@@ -470,6 +663,7 @@
       const panelHistory = ["home"];
       let activePanel = "home";
       let transitionToken = 0;
+      const originLabels = { timeline: "← Timeline", skills: "← Skills", education: "← Education", projects: "← Projects", home: "← Projects" };
 
       function showPanel(id, direction = "forward", remember = true) {
         const nextPanel = panels.find((panel) => panel.dataset.panelView === id);
@@ -477,6 +671,13 @@
         if (remember) panelHistory.push(id);
 
         const previousPanel = panels.find((panel) => panel.dataset.panelView === activePanel);
+        // Il dettaglio di un progetto torna alla pagina da cui è stato aperto (Timeline, Skills, Education o Projects)
+        if (id.startsWith("detail-") && direction === "forward") {
+          const origin = originLabels[activePanel] && activePanel !== "home" ? activePanel : "projects";
+          const backButton = nextPanel.querySelector("[data-back]");
+          backButton.dataset.back = origin;
+          backButton.textContent = originLabels[origin];
+        }
         previousPanel.hidden = true;
         previousPanel.classList.remove("is-active", "enter-from-left", "enter-from-right");
         nextPanel.hidden = false;
@@ -528,6 +729,33 @@
           if (panelHistory.length > 1) panelHistory.pop();
           if (panelHistory[panelHistory.length - 1] !== destination) panelHistory.push(destination);
           showPanel(destination, "back", false);
+        });
+      });
+
+      document.querySelectorAll(".cert-chip").forEach((chip) => {
+        chip.addEventListener("click", () => {
+          const detail = document.getElementById(chip.getAttribute("aria-controls"));
+          const open = detail.hidden;
+          document.querySelectorAll(".cert-chip").forEach((other) => {
+            other.setAttribute("aria-expanded", "false");
+            document.getElementById(other.getAttribute("aria-controls")).hidden = true;
+          });
+          detail.hidden = !open;
+          chip.setAttribute("aria-expanded", String(open));
+        });
+      });
+
+      document.querySelectorAll("[data-project]").forEach((skill) => {
+        skill.setAttribute("tabindex", "0");
+        skill.setAttribute("role", "link");
+        skill.setAttribute("title", "See the related project");
+        const open = () => showPanel(skill.dataset.project, "forward");
+        skill.addEventListener("click", open);
+        skill.addEventListener("keydown", (event) => {
+          if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            open();
+          }
         });
       });
 
@@ -609,7 +837,15 @@
           const bx = x[branch.lane];
           const dx = Math.abs(x[0] - bx);
           const dy = dx * (branch.slope || 1);
-          const yb = y[branch.from];
+          let yb = y[branch.from];
+          if (mobile && branch.toTop) {
+            // Su mobile le card sono impilate: la diagonale deve raggiungere il pallino della card del ramo, non il centro riga
+            const branchCard = metroRows.querySelector(`.metro-row[data-row="${branch.from}"] .metro-card[data-lane="${branch.lane}"]`);
+            if (branchCard) {
+              const r = branchCard.getBoundingClientRect();
+              yb = r.top - box.top + r.height / 2;
+            }
+          }
           let d = `M${x[0]} ${yb + dy} L${bx} ${yb}`;
           if (branch.toTop) {
             d += ` V${top + 4}`;

@@ -1,0 +1,324 @@
+{
+ "home_dark": {
+  "res": {
+   "vw": 412,
+   "sw": 412,
+   "bw": 412,
+   "h": 1889
+  },
+  "over": [],
+  "small": [],
+  "low": [],
+  "tap": [],
+  "imgs": [
+   "test5/profile.png nat=638 w=330"
+  ],
+  "clip": [],
+  "wide": [],
+  "theme_attr": "dark",
+  "bg": "rgb(11, 16, 32)"
+ },
+ "timeline_dark": {
+  "res": {
+   "vw": 412,
+   "sw": 412,
+   "bw": 412,
+   "h": 2601
+  },
+  "over": [],
+  "small": [],
+  "low": [],
+  "tap": [],
+  "imgs": [],
+  "clip": [],
+  "wide": [],
+  "theme_attr": "dark",
+  "bg": "rgb(11, 16, 32)"
+ },
+ "projects_dark": {
+  "res": {
+   "vw": 412,
+   "sw": 412,
+   "bw": 412,
+   "h": 1968
+  },
+  "over": [],
+  "small": [],
+  "low": [],
+  "tap": [],
+  "imgs": [],
+  "clip": [],
+  "wide": [],
+  "theme_attr": "dark",
+  "bg": "rgb(11, 16, 32)"
+ },
+ "education_dark": {
+  "res": {
+   "vw": 412,
+   "sw": 412,
+   "bw": 412,
+   "h": 3721
+  },
+  "over": [],
+  "small": [],
+  "low": [],
+  "tap": [],
+  "imgs": [],
+  "clip": [],
+  "wide": [],
+  "theme_attr": "dark",
+  "bg": "rgb(11, 16, 32)"
+ },
+ "skills_dark": {
+  "res": {
+   "vw": 412,
+   "sw": 412,
+   "bw": 412,
+   "h": 1917
+  },
+  "over": [],
+  "small": [],
+  "low": [],
+  "tap": [],
+  "imgs": [],
+  "clip": [],
+  "wide": [],
+  "theme_attr": "dark",
+  "bg": "rgb(11, 16, 32)"
+ },
+ "connect_dark": {
+  "res": {
+   "vw": 412,
+   "sw": 412,
+   "bw": 412,
+   "h": 927
+  },
+  "over": [],
+  "small": [],
+  "low": [],
+  "tap": [],
+  "imgs": [],
+  "clip": [],
+  "wide": [],
+  "theme_attr": "dark",
+  "bg": "rgb(11, 16, 32)"
+ },
+ "detail-1_dark": {
+  "res": {
+   "vw": 412,
+   "sw": 412,
+   "bw": 412,
+   "h": 5602
+  },
+  "over": [],
+  "small": [],
+  "low": [],
+  "tap": [],
+  "imgs": [
+   "bachelor/drone.jpg nat=421 w=354",
+   "bachelor/scope_diagram.jpg nat=916 w=354",
+   "bachelor/bench.jpg nat=1136 w=354",
+   "bachelor/cell_steps.jpg nat=567 w=354",
+   "bachelor/cell_curve.jpg nat=590 w=354"
+  ],
+  "clip": [],
+  "wide": [],
+  "theme_attr": "dark",
+  "bg": "rgb(11, 16, 32)"
+ },
+ "detail-2_dark": {
+  "res": {
+   "vw": 412,
+   "sw": 412,
+   "bw": 412,
+   "h": 8947
+  },
+  "over": [],
+  "small": [],
+  "low": [],
+  "tap": [],
+  "imgs": [],
+  "clip": [],
+  "wide": [],
+  "theme_attr": "dark",
+  "bg": "rgb(11, 16, 32)"
+ },
+ "detail-3_dark": {
+  "res": {
+   "vw": 412,
+   "sw": 412,
+   "bw": 412,
+   "h": 927
+  },
+  "over": [],
+  "small": [],
+  "low": [],
+  "tap": [],
+  "imgs": [],
+  "clip": [],
+  "wide": [],
+  "theme_attr": "dark",
+  "bg": "rgb(11, 16, 32)"
+ },
+ "home_light": {
+  "res": {
+   "vw": 412,
+   "sw": 412,
+   "bw": 412,
+   "h": 1889
+  },
+  "over": [],
+  "small": [],
+  "low": [],
+  "tap": [],
+  "imgs": [
+   "test5/profile.png nat=638 w=330"
+  ],
+  "clip": [],
+  "wide": [],
+  "theme_attr": "light",
+  "bg": "rgb(237, 243, 241)"
+ },
+ "timeline_light": {
+  "res": {
+   "vw": 412,
+   "sw": 412,
+   "bw": 412,
+   "h": 2601
+  },
+  "over": [],
+  "small": [],
+  "low": [],
+  "tap": [],
+  "imgs": [],
+  "clip": [],
+  "wide": [],
+  "theme_attr": "light",
+  "bg": "rgb(237, 243, 241)"
+ },
+ "projects_light": {
+  "res": {
+   "vw": 412,
+   "sw": 412,
+   "bw": 412,
+   "h": 1968
+  },
+  "over": [],
+  "small": [],
+  "low": [],
+  "tap": [],
+  "imgs": [],
+  "clip": [],
+  "wide": [],
+  "theme_attr": "light",
+  "bg": "rgb(237, 243, 241)"
+ },
+ "education_light": {
+  "res": {
+   "vw": 412,
+   "sw": 412,
+   "bw": 412,
+   "h": 3721
+  },
+  "over": [],
+  "small": [],
+  "low": [],
+  "tap": [],
+  "imgs": [],
+  "clip": [],
+  "wide": [],
+  "theme_attr": "light",
+  "bg": "rgb(237, 243, 241)"
+ },
+ "skills_light": {
+  "res": {
+   "vw": 412,
+   "sw": 412,
+   "bw": 412,
+   "h": 1917
+  },
+  "over": [],
+  "small": [],
+  "low": [],
+  "tap": [],
+  "imgs": [],
+  "clip": [],
+  "wide": [],
+  "theme_attr": "light",
+  "bg": "rgb(237, 243, 241)"
+ },
+ "connect_light": {
+  "res": {
+   "vw": 412,
+   "sw": 412,
+   "bw": 412,
+   "h": 927
+  },
+  "over": [],
+  "small": [],
+  "low": [],
+  "tap": [],
+  "imgs": [],
+  "clip": [],
+  "wide": [],
+  "theme_attr": "light",
+  "bg": "rgb(237, 243, 241)"
+ },
+ "detail-1_light": {
+  "res": {
+   "vw": 412,
+   "sw": 412,
+   "bw": 412,
+   "h": 5602
+  },
+  "over": [],
+  "small": [],
+  "low": [],
+  "tap": [],
+  "imgs": [
+   "bachelor/drone.jpg nat=421 w=354",
+   "bachelor/scope_diagram.jpg nat=916 w=354",
+   "bachelor/bench.jpg nat=1136 w=354",
+   "bachelor/cell_steps.jpg nat=567 w=354",
+   "bachelor/cell_curve.jpg nat=590 w=354"
+  ],
+  "clip": [],
+  "wide": [],
+  "theme_attr": "light",
+  "bg": "rgb(237, 243, 241)"
+ },
+ "detail-2_light": {
+  "res": {
+   "vw": 412,
+   "sw": 412,
+   "bw": 412,
+   "h": 8947
+  },
+  "over": [],
+  "small": [],
+  "low": [],
+  "tap": [],
+  "imgs": [],
+  "clip": [],
+  "wide": [],
+  "theme_attr": "light",
+  "bg": "rgb(237, 243, 241)"
+ },
+ "detail-3_light": {
+  "res": {
+   "vw": 412,
+   "sw": 412,
+   "bw": 412,
+   "h": 927
+  },
+  "over": [],
+  "small": [],
+  "low": [],
+  "tap": [],
+  "imgs": [],
+  "clip": [],
+  "wide": [],
+  "theme_attr": "light",
+  "bg": "rgb(237, 243, 241)"
+ }
+}

@@ -11,6 +11,7 @@ on:
       - "src/profile.png"
       - "src/source/content/content.json"
       - "src/img/**"
+      - "src/media/**"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 
@@ -44,6 +45,7 @@ jobs:
           cp "src/cv_04.pdf" public/
           cp "src/profile.png" public/
           cp -r "src/img" public/img
+          cp -r "src/media" public/media
           mkdir -p public/source/content
           cp "src/source/content/content.json" public/source/content/
       - name: Upload Pages artifact

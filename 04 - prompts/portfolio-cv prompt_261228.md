@@ -92,6 +92,18 @@ ecco i commenti della review dei contenuti di ieri.
   - NOTA GENERALE: FAI CAPIRE QUANDO UN RIQUADRO È CLICCABILE O NO. ad esempio questi sembrano cliccabili ma non lo sono ![1798555202626](image/portfolio-cvprompt_261228/1798555202626.png) sistema!
   fai un test di ui in cui mi mostri delle serie di riquadri iterativi e altri no e io decido quali vanno bene.
   - in bachelor thesis elimina i ringraziamenti.
+- in education fai in modo di parafrasare meglio la intro. devo ancora vedere le frasi a parte ma questa non va bene ![1798555607410](image/portfolio-cvprompt_261228/1798555607410.png)
+- ma scusa dal mio profilo linkedin non hai preso le certificazioni? eccole ![1798555702435](image/portfolio-cvprompt_261228/1798555702435.png) citale.. e metti work in progress: 
+  - Google Project Management
+  - High-Impact Workplace Communication Certification
+- skills
+  - ottima frase di apertura
+  - sistema i core strenght, invece che vfd systems metterei custom PCB design, e anche thermal management/validation che puntano al vfd per heatpump (quelle in evidenza)
+  - tutte quelle in project delivery mettile che puntano al vfd per heatpump
+- beyond the work
+  - nella parte di karate aggiungi questa descrizione, sistemala un po ma con questi contenuti: karate stile gojuryu lo faccio da quando ero bambino e ora sono cintura nera secondo dan, con qualifica di shidoin, e continuo a praticarlo regolarmente. da adolescente ho cominciato kug fu Wing Chun, che pratico ancora oggi e sono fascia marrone con qualifica di tai-sidai, e da qualche anno ho inserirto la kickboxing, che pratico e insegno.
+  - aggiugni un minimo di descrizione anche per il diving: mi sono sempre piaciuti gli sprort acquatici e il contatto con il mare e il silenzio che si prova sott'acqua. dal 2022 ho scoperto il diving e continuo a praticarlo, non quanto spesso voglia
+  - per il pond delle tartarughe inserisci che do due tartarughe trachemys scripta scripta, specificando che si tratta di tartarughe d'acqua dolce e che mi prendo cura di loro regolarmente.
 
 
 Con una skill di ui per siti e di grafica per siti e portfolios fai una nuova cartella in `03 - LAVORI/99 - ExtraWork/portfolio-cv/xx - ui-library` dove inserire i test di UI con i riquadri iterativi e non iterativi, in modo da poter valutare quali vanno bene.
