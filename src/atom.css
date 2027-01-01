@@ -1,0 +1,32 @@
+/* Atomo "Core strengths" (sezione Skills): stile del blocco canvas + legenda. Logica in atom.js. */
+body { --atom-nucleus: #ffd166; }
+body[data-theme="light"] { --atom-nucleus: #8a5a00; }
+
+.core-skills.atom-core { min-width: 0; max-width: 100%; box-sizing: border-box; }
+.atom-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.2rem; align-items: center; }
+.atom-stage { position: relative; width: 100%; aspect-ratio: 1 / 1; max-width: 364px; margin: 0 auto; }
+.atom-stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: manipulation; cursor: pointer; }
+.atom-side { min-width: 0; }
+.atom-cap { min-height: 2.8em; margin: 0 0 0.4rem; font-weight: 700; display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.8rem; }
+.atom-cap-name { color: var(--c, var(--muted)); }
+.atom-open { min-height: 44px; padding: 0 0.9rem; border: 1px solid var(--line); border-radius: 999px; background: transparent; color: var(--ink); font: inherit; font-size: 0.9rem; cursor: pointer; }
+.atom-open[hidden] { display: none; }
+.atom-open:hover { border-color: var(--mint); }
+
+.core-list.atom-list { display: grid; gap: 0.55rem; margin: 0.6rem 0; padding: 0; list-style: none; }
+.core-list.atom-list li { display: block; min-height: 0; padding: 0; border: 0; border-radius: 0; color: inherit; font-weight: inherit; cursor: default; }
+.atom-list button { width: 100%; min-height: 48px; display: flex; align-items: center; gap: 0.7rem; text-align: left; padding: 0.5rem 0.9rem; border: 1px solid var(--line); border-left: 6px solid var(--c); border-radius: 10px; background: var(--panel); color: var(--ink); font: inherit; font-weight: 600; font-size: 0.95rem; line-height: 1.3; cursor: pointer; }
+.atom-list .num { flex: 0 0 auto; width: 1.7rem; height: 1.7rem; display: inline-grid; place-items: center; border-radius: 50%; background: var(--c); color: #fff; font-size: 0.8rem; }
+.atom-list button.on, .atom-list button:hover { background: color-mix(in srgb, var(--c) 14%, var(--panel)); border-color: var(--c); }
+.atom-list button:focus-visible, .atom-open:focus-visible { outline: 3px solid var(--c, var(--mint)); outline-offset: 2px; }
+
+/* Atomi animati nelle card dei gruppi (atom-mini.js): sostituiscono le ellissi CSS, 70% della dimensione precedente */
+.skills-section .skill-group::before, .skills-section .skill-group::after { display: none; }
+.skill-group .mini-atom { position: absolute; top: 0.6rem; right: 0.7rem; width: 2.4rem; height: 2.4rem; pointer-events: none; }
+
+@media (max-width: 860px) {
+  .atom-layout { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .core-skills.atom-core { padding: 0.9rem 0.6rem; }
+}

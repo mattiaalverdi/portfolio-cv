@@ -1,0 +1,33 @@
+/* Integrazioni della pagina di prova skills-test/test1: il resto dello stile e' in src/styles.css (riferito, non copiato). */
+:root { --milestone: #ffd166; }
+body[data-theme="light"] { --milestone: #8a5a00; }
+
+.skills-section { display: block; }
+.skills-section > * { max-width: 100%; }
+.test-bar { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; justify-content: space-between; }
+.test-bar .wordmark { font-weight: 700; text-decoration: none; }
+.test-bar .theme-toggle { min-height: 44px; min-width: 44px; }
+
+.atom-core { margin: 1.2rem 0; padding: 1.1rem 1.25rem; border: 1px solid var(--line); background: rgba(137, 240, 208, 0.05); min-width: 0; }
+.atom-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.2rem; align-items: center; }
+.atom-stage { position: relative; width: 100%; aspect-ratio: 1 / 1; max-width: 520px; margin: 0 auto; }
+.atom-stage canvas { width: 100%; height: 100%; display: block; touch-action: manipulation; }
+.atom-cap { min-height: 2.6em; text-align: center; font-weight: 700; margin: 0.4rem 0 0; }
+.atom-cap small { display: block; color: var(--muted); font-weight: 400; }
+.atom-side { min-width: 0; }
+.atom-list { list-style: none; margin: 0.6rem 0; padding: 0; display: grid; gap: 0.55rem; }
+.atom-list button { width: 100%; min-height: 48px; display: flex; align-items: center; gap: 0.7rem; text-align: left; padding: 0.5rem 0.9rem; border: 1px solid var(--line); border-left: 6px solid var(--c); border-radius: 10px; background: var(--panel); color: var(--ink); font: 600 0.95rem/1.3 inherit; font-family: inherit; cursor: pointer; }
+.atom-list .num { flex: 0 0 auto; width: 1.7rem; height: 1.7rem; display: inline-grid; place-items: center; border-radius: 50%; background: var(--c); color: #fff; font-size: 0.8rem; }
+.atom-list button.on, .atom-list button:hover { background: color-mix(in srgb, var(--c) 14%, var(--panel)); border-color: var(--c); }
+.atom-list button:focus-visible { outline: 3px solid var(--c); outline-offset: 2px; }
+.atom-tools { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+.atom-tools button { min-height: 44px; padding: 0 1rem; border: 1px solid var(--line); border-radius: 99px; background: transparent; color: var(--ink); font: inherit; cursor: pointer; }
+.atom-tools button.on { border-color: var(--mint); background: var(--tint-m, rgba(137, 240, 208, 0.14)); }
+
+@media (max-width: 860px) {
+  .atom-layout { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .atom-core { padding: 0.9rem 0.8rem; }
+  .skill-electrons li { white-space: normal; }
+}

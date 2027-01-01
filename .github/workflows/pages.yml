@@ -10,6 +10,11 @@ on:
       - "src/cv_04.pdf"
       - "src/profile.png"
       - "src/source/content/content.json"
+      - "src/source/content/content.it.json"
+      - "src/atom.js"
+      - "src/atom.css"
+      - "src/atom-mini.js"
+      - "src/i18n-data.js"
       - "src/img/**"
       - "src/media/**"
       - ".github/workflows/pages.yml"
@@ -44,10 +49,11 @@ jobs:
           cp "src/styles.css" public/
           cp "src/cv_04.pdf" public/
           cp "src/profile.png" public/
+          cp src/atom.js src/atom.css src/atom-mini.js src/i18n-data.js public/
           cp -r "src/img" public/img
           cp -r "src/media" public/media
           mkdir -p public/source/content
-          cp "src/source/content/content.json" public/source/content/
+          cp src/source/content/content.json src/source/content/content.it.json public/source/content/
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:

@@ -8,14 +8,15 @@
     <title>Mattia Alverdi — Engineering Portfolio</title>
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27 fill=%27none%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27%3E%3Cpath d=%27M16 72V34L34 62%27 stroke=%27%23a69aff%27 stroke-width=%2710%27/%3E%3Cpath d=%27M34 62L50 30L66 62%27 stroke=%27%2389f0d0%27 stroke-width=%2710%27/%3E%3Ccircle cx=%2750%27 cy=%2750%27 r=%278%27 fill=%27%23ffd24a%27/%3E%3C/svg%3E">
     <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="atom.css">
   </head>
   <body>
     <a class="skip-link" href="#main" data-content-key="accessibility.skip">Skip to content</a>
 
     <header class="site-header">
-      <a class="wordmark" href="#home" data-panel="home" aria-label="Mattia Alverdi, home"><svg class="logo-mark" viewBox="0 0 100 100" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 72V34L34 62" stroke="#a69aff" stroke-width="8"/><path d="M34 62L50 30L66 62" stroke="#89f0d0" stroke-width="8"/><circle cx="50" cy="50" r="6" fill="#ffd24a"/></svg><b>M<span>.</span>A<span>.</span></b></a>
-      <span class="beta-label" data-content-key="beta.label" title="Beta preview">BETA 1.2.2</span>
-      <nav aria-label="Main navigation">
+      <a data-content-attr="aria-label:header.aria.01" class="wordmark" href="#home" data-panel="home" aria-label="Mattia Alverdi, home"><svg class="logo-mark" viewBox="0 0 100 100" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 72V34L34 62" stroke="#a69aff" stroke-width="8"/><path d="M34 62L50 30L66 62" stroke="#89f0d0" stroke-width="8"/><circle cx="50" cy="50" r="6" fill="#ffd24a"/></svg><b>M<span>.</span>A<span>.</span></b></a>
+      <span data-content-attr="title:header.title.01" class="beta-label" data-content-key="beta.label" title="Beta preview">BETA 1.2.3</span>
+      <nav data-content-attr="aria-label:header.aria.02" aria-label="Main navigation">
         <button type="button" data-panel="home" aria-current="page" data-content-key="nav.home">Home</button>
         <button type="button" data-panel="timeline" data-content-key="nav.timeline">Timeline</button>
         <button type="button" data-panel="projects" data-content-key="nav.projects">Projects</button>
@@ -23,15 +24,16 @@
         <button type="button" data-panel="skills" data-content-key="nav.skills">Skills</button>
         <button type="button" data-panel="beyond" data-content-key="nav.beyond">Beyond work</button>
         <button type="button" data-panel="connect" data-content-key="nav.connect">Contact</button>
-        <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch to light theme" aria-pressed="false">
-          <span aria-hidden="true">◐</span><span class="theme-text">Theme</span>
-        </button>
       </nav>
+      <button class="theme-toggle lang-toggle" type="button" id="lang-toggle" aria-label="Switch to Italian" lang="en"><span aria-hidden="true">🌐</span><span class="lang-code">IT</span></button>
+      <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch to light theme" aria-pressed="false">
+        <span aria-hidden="true">◐</span><span data-content-key="header.sp.01" class="theme-text">Theme</span>
+      </button>
     </header>
 
     <main id="main" class="panel-stack" tabindex="-1">
       <section class="hero section-shell panel is-active" id="home" data-panel-view="home" aria-labelledby="hero-title">
-        <aside class="beta-banner" role="note" aria-label="Beta preview notice">
+        <aside data-content-attr="aria-label:home.aria.01" class="beta-banner" role="note" aria-label="Beta preview notice">
           <p data-content-key="beta.notice">This portfolio is a beta preview and is still being reviewed.</p>
         </aside>
         <div class="hero-copy">
@@ -39,7 +41,7 @@
           <h1 id="hero-title"><span data-content-key="hero.title.first">Driven by challenges</span><br><span data-content-key="hero.title.second">and committed to continuous growth.</span></h1>
         </div>
         <figure class="profile-portrait">
-          <img src="profile.png" alt="Mattia Alverdi in a professional profile portrait" width="638" height="895">
+          <img data-content-attr="alt:home.alt.01" src="profile.png" alt="Mattia Alverdi in a professional profile portrait" width="638" height="895">
         </figure>
         <blockquote class="life-quote">
           <p class="life-quote-label" data-content-key="hero.quote.label">My life philosophy</p>
@@ -55,7 +57,7 @@
             <p data-content-key="hero.now.text">Hardware Test Engineer at Daikin Applied Europe · since Nov 2024</p>
           </div>
           <p class="hero-note" data-content-key="hero.note">Based in Italy · Open to hybrid work and business travel</p>
-          <ul class="fact-strip" aria-label="Key facts">
+          <ul data-content-attr="aria-label:home.aria.02" class="fact-strip" aria-label="Key facts">
             <li class="fact is-static">
               <span class="fact-value" data-content-key="hero.fact1.value">Nov 2024</span>
               <span class="fact-text" data-content-key="hero.fact1.text">Hardware Test Engineer at Daikin Applied Europe: VFD design, validation and test automation.</span>
@@ -82,7 +84,7 @@
             </div>
             <div class="cert-detail" id="cert-karate" hidden>
               <ul class="cert-points">
-                <li><strong data-content-key="hero.cert.karate">Karate First-Level Technician</strong><span data-content-key="hero.cert.karate.detail">Sports qualification behind my work as a karate instructor in primary schools.</span></li>
+                <li><strong data-content-key="hero.cert.karate">Karate First-Level Technician</strong><span data-content-key="hero.cert.karate.detail">First-level technician qualification in karate.</span></li>
               </ul>
             </div>
             <div class="cert-detail" id="cert-diver" hidden>
@@ -100,7 +102,7 @@
               </ul>
             </div>
           </div>
-          <div class="home-personal" aria-label="Personal profile">
+          <div data-content-attr="aria-label:home.profile.eyebrow" class="home-personal" aria-label="Personal profile">
             <p class="eyebrow" data-content-key="home.profile.eyebrow">Personal profile</p>
             <p class="lines" data-content-key="home.profile.text">I’m a Mechatronics Engineer and Hardware Test Engineer who turns complex engineering challenges into tested, practical solutions.
 I combine hardware validation, PLC-based controls and project leadership with a continuous-learning mindset.
@@ -124,17 +126,17 @@ Outside work, I coach kickboxing and go diving.</p>
           <p class="section-lede lines" data-content-key="timeline.intro">From school to Daikin, newest first: the common thread is practice, testing and growth.
 The legend below explains the lines and branches, with the matching details.</p>
         </div>
-        <ul class="metro-legend" aria-label="How to read the timeline">
+        <ul data-content-attr="aria-label:timeline.aria.01" class="metro-legend" aria-label="How to read the timeline">
           <li><i class="sw sw-main" aria-hidden="true"></i><span data-content-key="timeline.legend.main">Main line: career and education</span></li>
           <li><i class="sw sw-lilac" aria-hidden="true"></i><span data-content-key="timeline.legend.lilac">Parallel branch: work and community</span></li>
           <li><i class="sw sw-orange" aria-hidden="true"></i><span data-content-key="timeline.legend.orange">Short branch: internship and school sports</span></li>
           <li><i class="sw sw-covid" aria-hidden="true"></i><span data-content-key="timeline.legend.covid">COVID-19: Italian state of emergency, Jan 2020 – Mar 2022</span></li>
         </ul>
-        <div class="metro" id="metro" aria-label="Career and education history">
+        <div data-content-attr="aria-label:timeline.aria.02" class="metro" id="metro" aria-label="Career and education history">
           <svg class="metro-lines" id="metro-svg" aria-hidden="true"></svg>
           <div class="metro-rows" id="metro-rows">
             <div class="metro-row" data-row="now">
-              <article class="metro-card is-key" data-lane="0"><span class="key-badge" data-content-key="timeline.key">Key milestone</span><p class="kind" data-content-key="timeline.now.main.kind">Career · Daikin Applied Europe</p><h3 data-content-key="timeline.now.main.title">Hardware Test Engineer</h3><p class="d" data-content-key="timeline.now.main.text">Hardware testing, VFD design and validation, project coordination and automated testing.</p><time data-content-key="timeline.now.main.date">Nov 2024 — Present</time><ul class="card-projects" aria-label="Projects at Daikin"><li><a class="card-link" href="#detail-3" data-panel="detail-3"><strong data-content-key="timeline.now.proj1.title">VFD for heatpump Design &amp; Testing</strong><span class="proj-desc" data-content-key="timeline.now.proj1.text">Drive, electrical panel and test bench of the R290 Small Inverter Chiller (EWYK-CZ).</span><span class="proj-go"><span data-content-key="timeline.link">View project details</span> →</span></a></li></ul></article>
+              <article class="metro-card is-key" data-lane="0"><span class="key-badge" data-content-key="timeline.key">Key milestone</span><p class="kind" data-content-key="timeline.now.main.kind">Career · Daikin Applied Europe</p><h3 data-content-key="timeline.now.main.title">Hardware Test Engineer</h3><p class="d" data-content-key="timeline.now.main.text">Hardware testing, VFD design and validation, project coordination and automated testing.</p><time data-content-key="timeline.now.main.date">Nov 2024 — Present</time><ul data-content-attr="aria-label:timeline.aria.03" class="card-projects" aria-label="Projects at Daikin"><li><a class="card-link" href="#detail-3" data-panel="detail-3"><strong data-content-key="timeline.now.proj1.title">VFD for heatpump Design &amp; Testing</strong><span class="proj-desc" data-content-key="timeline.now.proj1.text">Drive, electrical panel and test bench of the R290 Small Inverter Chiller (EWYK-CZ).</span><span class="proj-go"><span data-content-key="timeline.link">View project details</span> →</span></a></li></ul></article>
               <article class="metro-card" data-lane="1"><p class="kind" data-content-key="timeline.now.kick.kind">Community coaching</p><h3 data-content-key="timeline.now.kick.title">Amateur kickboxing instructor</h3><p class="d" data-content-key="timeline.now.kick.text">Coaching teenagers in amateur kickboxing.</p><time data-content-key="timeline.now.kick.date">Since Sep 2024</time></article>
             </div>
             <div class="metro-row" data-row="thesis">
@@ -151,7 +153,7 @@ The legend below explains the lines and branches, with the matching details.</p>
               <article class="metro-card" data-lane="1"><p class="kind" data-content-key="timeline.master.rider.kind">Parallel work · Pizzeria del Corso</p><h3 data-content-key="timeline.master.rider.title">Food management</h3><p class="d" data-content-key="timeline.master.rider.text">Promoted from rider to customer and food manager.</p><time data-content-key="timeline.master.rider.date">Sep 2021 — Sep 2024</time></article>
             </div>
             <div class="metro-row" data-row="bthesis">
-              <article class="metro-card is-key" data-lane="0"><span class="key-badge" data-content-key="timeline.key">Key milestone</span><p class="kind">Bachelor’s thesis · University of Padua</p><h3>Characterization of a drone thruster</h3><p class="d">Test bench for thrust measurement, built within the HEXA-DRONE student team.</p><time>Jun — Sep 2021</time><a class="card-link" href="#detail-1" data-panel="detail-1"><span data-content-key="timeline.link">View project details</span> →</a></article>
+              <article class="metro-card is-key" data-lane="0"><span class="key-badge" data-content-key="timeline.key">Key milestone</span><p data-content-key="timeline.bthesis.main.kind" class="kind">Bachelor’s thesis · University of Padua</p><h3 data-content-key="timeline.bthesis.main.title">Characterization of a drone thruster</h3><p data-content-key="timeline.bthesis.main.text" class="d">Test bench for thrust measurement, built within the HEXA-DRONE student team.</p><time data-content-key="timeline.bthesis.main.date">Jun — Sep 2021</time><a class="card-link" href="#detail-1" data-panel="detail-1"><span data-content-key="timeline.link">View project details</span> →</a></article>
             </div>
             <div class="metro-row" data-row="rider">
               <article class="metro-card" data-lane="1"><p class="kind" data-content-key="timeline.bachelor.rider.kind">Parallel work · Pizzeria del Corso</p><h3 data-content-key="timeline.bachelor.rider.title">Rider</h3><p class="d" data-content-key="timeline.bachelor.rider.text">First work experience, as a rider.</p><time data-content-key="timeline.bachelor.rider.date">May 2019 — Sep 2021</time></article>
@@ -177,8 +179,8 @@ The legend below explains the lines and branches, with the matching details.</p>
           <p class="section-lede" data-content-key="projects.intro">Three projects, three levels of complexity: a drive for heat pumps validated in industry, a PLC control system for a cryogenic station, and a drone thruster test bench.</p>
         </div>
         <div class="project-list">
-          <a class="project-card thesis-card project-trigger" href="#detail-3" data-panel="detail-3" aria-label="Open Daikin project details">
-            <img class="project-thumb" src="img/daikin/quadro-aperto.jpg" alt="Open electrical panel of the R290 chiller, frame from the official Daikin video" loading="lazy">
+          <a data-content-attr="aria-label:projects.aria.01" class="project-card thesis-card project-trigger" href="#detail-3" data-panel="detail-3" aria-label="Open Daikin project details">
+            <img data-content-attr="alt:projects.alt.01" class="project-thumb" src="img/daikin/quadro-aperto.jpg" alt="Open electrical panel of the R290 chiller, frame from the official Daikin video" loading="lazy">
             <div class="project-topline">
               <span class="project-number">01</span>
               <span class="type-badge" data-content-key="projects.type.industry">Industry</span>
@@ -188,12 +190,13 @@ The legend below explains the lines and branches, with the matching details.</p>
             <p class="project-subtitle" data-content-key="projects.daikin.subtitle">Daikin Applied Europe</p>
             <p data-content-key="projects.daikin.description">Design and validation of the drive and the electrical panel of the R290 Small Inverter Chiller (EWYK-CZ), as design leader and hardware test &amp; design engineer.</p>
             <p class="confidential-note" data-content-key="projects.daikin.note">Details are confidential.</p>
-            <div class="tag-row" aria-label="Project themes">
+            <div data-content-attr="aria-label:projects.aria.02" class="tag-row" aria-label="Project themes">
               <span data-content-key="projects.daikin.tag1">Power electronics</span><span data-content-key="projects.daikin.tag2">Hardware validation</span><span data-content-key="projects.daikin.tag3">Thermal testing</span>
             </div>
+            <span class="card-cta"><span data-content-key="projects.view">View details</span> <span aria-hidden="true">→</span></span>
           </a>
-          <a class="project-card thesis-card project-trigger" href="#detail-2" data-panel="detail-2" aria-label="Open master thesis details">
-            <img class="project-thumb" src="img/thesis/frontpanel.jpeg" alt="Finished automation panel with the Siemens HMI, built for the master’s thesis" loading="lazy">
+          <a data-content-attr="aria-label:projects.aria.03" class="project-card thesis-card project-trigger" href="#detail-2" data-panel="detail-2" aria-label="Open master thesis details">
+            <img data-content-attr="alt:projects.alt.02" class="project-thumb" src="img/thesis/frontpanel.jpeg" alt="Finished automation panel with the Siemens HMI, built for the master’s thesis" loading="lazy">
             <div class="project-topline">
               <span class="project-number">02</span>
               <span class="type-badge" data-content-key="projects.type.thesis">Thesis</span>
@@ -202,12 +205,13 @@ The legend below explains the lines and branches, with the matching details.</p>
             <h3 data-content-key="projects.master.title">Design, development, and testing of the control system of a characterization station for TWPA amplifiers.</h3>
             <p class="project-subtitle" data-content-key="projects.master.subtitle">Legnaro National Laboratories · INFN</p>
             <p data-content-key="projects.master.description">Designed and implemented PLC-based real-time control for a helium dilution cryostat test station, using a PLC, WinCC HMI, C/Python, safety relays and serial communications. I also did the electrical and mechanical design of the automation panel. The work automated safety, supported faster experimental campaigns and included leading commissioning.</p>
-            <div class="tag-row" aria-label="Project themes">
+            <div data-content-attr="aria-label:projects.aria.02" class="tag-row" aria-label="Project themes">
               <span data-content-key="projects.master.tag1">Real-time control</span><span data-content-key="projects.master.tag2">Cryostat</span><span data-content-key="projects.master.tag3">PLC</span>
             </div>
+            <span class="card-cta"><span data-content-key="projects.view">View details</span> <span aria-hidden="true">→</span></span>
           </a>
-          <a class="project-card thesis-card project-trigger" href="#detail-1" data-panel="detail-1" aria-label="Open bachelor thesis details">
-            <img class="project-thumb" src="img/bachelor/drone.jpg" alt="Hexacopter drone developed by the student team" loading="lazy">
+          <a data-content-attr="aria-label:projects.aria.04" class="project-card thesis-card project-trigger" href="#detail-1" data-panel="detail-1" aria-label="Open bachelor thesis details">
+            <img data-content-attr="alt:projects.alt.03" class="project-thumb" src="img/bachelor/drone.jpg" alt="Hexacopter drone developed by the student team" loading="lazy">
             <div class="project-topline">
               <span class="project-number">03</span>
               <span class="type-badge" data-content-key="projects.type.thesis">Thesis</span>
@@ -220,9 +224,10 @@ The legend below explains the lines and branches, with the matching details.</p>
               2-DOF force sensors, RPM sensors and soft startup. The work produced an accurate thrust–RPM
               correlation and contributed to a full drone project.
             </p>
-            <div class="tag-row" aria-label="Project themes">
+            <div data-content-attr="aria-label:projects.aria.02" class="tag-row" aria-label="Project themes">
               <span data-content-key="projects.bachelor.tag1">Experimental testing</span><span data-content-key="projects.bachelor.tag2">Brushless motors</span><span data-content-key="projects.bachelor.tag3">PWM control</span>
             </div>
+            <span class="card-cta"><span data-content-key="projects.view">View details</span> <span aria-hidden="true">→</span></span>
           </a>
         </div>
         <div class="in-progress">
@@ -249,10 +254,10 @@ Photos and details will follow.</p>
           <p class="section-lede" data-content-key="education.intro">Three steps in one direction: a technical diploma in electronics, then bachelor’s and master’s degrees in Mechatronics Engineering, moving from the basics of electronics to drives and real-time control.</p>
         </div>
         <div class="education-cards">
-          <article class="timeline-card education-card"><p class="timeline-type" data-content-key="education.diploma.type">2013 — 2018 · Diploma</p><h3 data-content-key="education.diploma.title">Electronics and Electrotechnology</h3><p data-content-key="education.diploma.description">G. Marconi Technical Institute, Padua.</p><p><strong>Thesis:</strong> LEGO elevator model controlled by Ladder programmable logic.</p></article>
-          <article class="timeline-card education-card"><p class="timeline-type" data-content-key="education.bachelor.type">2018 — 2021 · Bachelor’s degree</p><h3 data-content-key="education.bachelor.title">Mechatronics Engineering</h3><p>University of Padua.</p><details class="course-details"><summary data-content-key="education.subjects.toggle">Show subjects</summary><div class="course-years"><h4 class="course-year">Year 1</h4><ul class="subject-list"><li><span class="code">IN10100190</span> Mathematical Analysis 1</li><li><span class="code">INP7078339</span> General Physics</li><li><span class="code">IN08122537</span> Fundamentals of Linear Algebra and Geometry</li><li><span class="code">INP7078338</span> Fundamentals of Mathematical Analysis 2</li><li><span class="code">IN18103361</span> Fundamentals of Computer Science</li><li><span class="code">INP7078358</span> Elements of Metallurgy</li></ul><h4 class="course-year">Year 2</h4><ul class="subject-list"><li><span class="code">IN08101661</span> Automatic Control</li><li><span class="code">IN09111793</span> Analog Electronics</li><li><span class="code">IN19102562</span> Electrical Engineering</li><li><span class="code">IN12103169</span> Technical Physics</li><li><span class="code">INP7078637</span> Fundamentals of Structural Design</li><li><span class="code">INP7078397</span> Applied Mechanics of Machines</li><li><span class="code">INO2043715</span> Signals and Systems</li></ul><h4 class="course-year">Year 3</h4><ul class="subject-list"><li><span class="code">INP7078641</span> Industrial Controllers and Communication Networks</li><li><span class="code">INM0017897</span> Business Economics and Organisation</li><li><span class="code">IN08103834</span> Mechanical Plants</li><li><span class="code">INP7078577</span> Electrical Machines and Drives</li><li><span class="code">IN01121789</span> Measurements for Automation</li><li><span class="code">INO2043057</span> Electrical Safety in Mechatronic Systems</li><li><span class="code">INP8084618</span> Digital Circuit Theory, Microcontrollers and DSP (integrated course)</li></ul><h4 class="course-year">Other</h4><ul class="subject-list"><li><span class="code">INN1031400</span> English language B2 (receptive skills)</li><li><span class="code">INM0014874</span> Final exam</li></ul></div></details><p><strong>Thesis:</strong> <a class="inline-link" href="#detail-1" data-panel="detail-1">Characterization of a drone’s thruster →</a></p></article>
-          <article class="timeline-card education-card"><p class="timeline-type" data-content-key="education.master.type">2021 — 2024 · Master’s degree</p><h3 data-content-key="education.master.title">Mechatronics Engineering</h3><p>University of Padua.</p><details class="course-details"><summary data-content-key="education.subjects.toggle">Show subjects</summary><div class="course-years"><h4 class="course-year">Year 1</h4><ul class="subject-list"><li><span class="code">INQ0090758</span> Drives for Industry and Electric Mobility</li><li><span class="code">IN01101595</span> Complements of Mathematics</li><li><span class="code">IN01122553</span> Industrial Plant Management</li><li><span class="code">INP4068317</span> English language B2 (productive skills)</li><li><span class="code">IN05105686</span> Mechanics of Vibrations</li><li><span class="code">IN01122661</span> Embedded Systems Programming</li><li><span class="code">INP5070926</span> Systems Theory and Optimal and Adaptive Control (integrated course)</li></ul><h4 class="course-year">Year 2</h4><ul class="subject-list"><li><span class="code">INL1001809</span> Control of Mechanical Systems</li><li><span class="code">IN03102547</span> Power Electronics</li><li><span class="code">INQ0090759</span> Electronics for Energy and Electric Mobility</li><li><span class="code">INP4062559</span> Electric Drives Laboratory</li><li><span class="code">INO2043163</span> Control Systems Design</li><li><span class="code">INL1000874</span> Industrial Robotics</li><li><span class="code">INL1004103</span> Internship</li></ul><h4 class="course-year">Other</h4><ul class="subject-list"><li><span class="code">INL1003827</span> Final exam</li></ul></div></details><p><strong>Thesis:</strong> <a class="inline-link" href="#detail-2" data-panel="detail-2">Control system for a TWPA amplifier characterisation station →</a></p></article>
-          <article class="timeline-card education-card cert-card"><p class="timeline-type" data-content-key="education.cert.type">Certifications</p><h3 data-content-key="education.cert.title">Beyond the degrees</h3><ul class="cert-list"><li data-content-key="hero.cert.karate">Karate First-Level Technician</li><li data-content-key="hero.cert.diver">Open Water Diver</li><li data-content-key="hero.cert.gpm">Foundations of Project Management</li><li data-content-key="hero.cert.git">Introduction to Git and GitHub</li><li data-content-key="hero.cert.python">Crash Course on Python</li><li class="cert-wip"><span class="status-chip">In progress</span> <span data-content-key="hero.cert.gpmc">Google Project Management</span></li><li class="cert-wip"><span class="status-chip">In progress</span> <span data-content-key="hero.cert.comm">High-Impact Workplace Communication</span></li></ul></article>
+          <article class="timeline-card education-card"><p class="timeline-type" data-content-key="education.diploma.type">2013 — 2018 · Diploma</p><h3 data-content-key="education.diploma.title">Electronics and Electrotechnology</h3><p data-content-key="education.diploma.description">G. Marconi Technical Institute, Padua.</p><p data-content-key="education.p.01"><strong>Thesis:</strong> LEGO elevator model controlled by Ladder programmable logic.</p></article>
+          <article class="timeline-card education-card"><p class="timeline-type" data-content-key="education.bachelor.type">2018 — 2021 · Bachelor’s degree</p><h3 data-content-key="education.bachelor.title">Mechatronics Engineering</h3><p data-content-key="education.p.02">University of Padua.</p><details class="course-details"><summary data-content-key="education.subjects.toggle">Show subjects</summary><div class="course-years"><h4 data-content-key="education.h4.01" class="course-year">Year 1</h4><ul class="subject-list"><li data-content-key="education.li.01"><span class="code">IN10100190</span> Mathematical Analysis 1</li><li data-content-key="education.li.02"><span class="code">INP7078339</span> General Physics</li><li data-content-key="education.li.03"><span class="code">IN08122537</span> Fundamentals of Linear Algebra and Geometry</li><li data-content-key="education.li.04"><span class="code">INP7078338</span> Fundamentals of Mathematical Analysis 2</li><li data-content-key="education.li.05"><span class="code">IN18103361</span> Fundamentals of Computer Science</li><li data-content-key="education.li.06"><span class="code">INP7078358</span> Elements of Metallurgy</li></ul><h4 data-content-key="education.h4.02" class="course-year">Year 2</h4><ul class="subject-list"><li data-content-key="education.li.07"><span class="code">IN08101661</span> Automatic Control</li><li data-content-key="education.li.08"><span class="code">IN09111793</span> Analog Electronics</li><li data-content-key="education.li.09"><span class="code">IN19102562</span> Electrical Engineering</li><li data-content-key="education.li.10"><span class="code">IN12103169</span> Technical Physics</li><li data-content-key="education.li.11"><span class="code">INP7078637</span> Fundamentals of Structural Design</li><li data-content-key="education.li.12"><span class="code">INP7078397</span> Applied Mechanics of Machines</li><li data-content-key="education.li.13"><span class="code">INO2043715</span> Signals and Systems</li></ul><h4 data-content-key="education.h4.03" class="course-year">Year 3</h4><ul class="subject-list"><li data-content-key="education.li.14"><span class="code">INP7078641</span> Industrial Controllers and Communication Networks</li><li data-content-key="education.li.15"><span class="code">INM0017897</span> Business Economics and Organisation</li><li data-content-key="education.li.16"><span class="code">IN08103834</span> Mechanical Plants</li><li data-content-key="education.li.17"><span class="code">INP7078577</span> Electrical Machines and Drives</li><li data-content-key="education.li.18"><span class="code">IN01121789</span> Measurements for Automation</li><li data-content-key="education.li.19"><span class="code">INO2043057</span> Electrical Safety in Mechatronic Systems</li><li data-content-key="education.li.20"><span class="code">INP8084618</span> Digital Circuit Theory, Microcontrollers and DSP (integrated course)</li></ul><h4 data-content-key="education.h4.04" class="course-year">Other</h4><ul class="subject-list"><li data-content-key="education.li.21"><span class="code">INN1031400</span> English language B2 (receptive skills)</li><li data-content-key="education.li.22"><span class="code">INM0014874</span> Final exam</li></ul></div></details><p><strong data-content-key="education.st.01">Thesis:</strong> <a data-content-key="education.a.01" class="inline-link" href="#detail-1" data-panel="detail-1">Characterization of a drone’s thruster →</a></p></article>
+          <article class="timeline-card education-card"><p class="timeline-type" data-content-key="education.master.type">2021 — 2024 · Master’s degree</p><h3 data-content-key="education.master.title">Mechatronics Engineering</h3><p data-content-key="education.p.02">University of Padua.</p><details class="course-details"><summary data-content-key="education.subjects.toggle">Show subjects</summary><div class="course-years"><h4 data-content-key="education.h4.01" class="course-year">Year 1</h4><ul class="subject-list"><li data-content-key="education.li.23"><span class="code">INQ0090758</span> Drives for Industry and Electric Mobility</li><li data-content-key="education.li.24"><span class="code">IN01101595</span> Complements of Mathematics</li><li data-content-key="education.li.25"><span class="code">IN01122553</span> Industrial Plant Management</li><li data-content-key="education.li.26"><span class="code">INP4068317</span> English language B2 (productive skills)</li><li data-content-key="education.li.27"><span class="code">IN05105686</span> Mechanics of Vibrations</li><li data-content-key="education.li.28"><span class="code">IN01122661</span> Embedded Systems Programming</li><li data-content-key="education.li.29"><span class="code">INP5070926</span> Systems Theory and Optimal and Adaptive Control (integrated course)</li></ul><h4 data-content-key="education.h4.02" class="course-year">Year 2</h4><ul class="subject-list"><li data-content-key="education.li.30"><span class="code">INL1001809</span> Control of Mechanical Systems</li><li data-content-key="education.li.31"><span class="code">IN03102547</span> Power Electronics</li><li data-content-key="education.li.32"><span class="code">INQ0090759</span> Electronics for Energy and Electric Mobility</li><li data-content-key="education.li.33"><span class="code">INP4062559</span> Electric Drives Laboratory</li><li data-content-key="education.li.34"><span class="code">INO2043163</span> Control Systems Design</li><li data-content-key="education.li.35"><span class="code">INL1000874</span> Industrial Robotics</li><li data-content-key="education.li.36"><span class="code">INL1004103</span> Internship</li></ul><h4 data-content-key="education.h4.04" class="course-year">Other</h4><ul class="subject-list"><li data-content-key="education.li.37"><span class="code">INL1003827</span> Final exam</li></ul></div></details><p><strong data-content-key="education.st.01">Thesis:</strong> <a data-content-key="education.a.02" class="inline-link" href="#detail-2" data-panel="detail-2">Control system for a TWPA amplifier characterisation station →</a></p></article>
+          <article class="timeline-card education-card cert-card"><p class="timeline-type" data-content-key="education.cert.type">Certifications</p><h3 data-content-key="education.cert.title">Beyond the degrees</h3><ul class="cert-list"><li data-content-key="hero.cert.karate">Karate First-Level Technician</li><li data-content-key="hero.cert.diver">Open Water Diver</li><li data-content-key="hero.cert.gpm">Foundations of Project Management</li><li data-content-key="hero.cert.git">Introduction to Git and GitHub</li><li data-content-key="hero.cert.python">Crash Course on Python</li><li class="cert-wip"><span data-content-key="projects.progress.eyebrow" class="status-chip">In progress</span> <span data-content-key="hero.cert.gpmc">Google Project Management</span></li><li class="cert-wip"><span data-content-key="projects.progress.eyebrow" class="status-chip">In progress</span> <span data-content-key="hero.cert.comm">High-Impact Workplace Communication</span></li></ul></article>
           <div class="panel-cta">
             <button class="button button-quiet" type="button" data-panel="projects"><span data-content-key="education.projects">View selected projects</span> <span aria-hidden="true">→</span></button>
             <button class="button button-primary" type="button" data-panel="connect"><span data-content-key="education.cta">Contact me</span> <span aria-hidden="true">→</span></button>
@@ -265,178 +270,178 @@ Photos and details will follow.</p>
         <div class="detail-content thesis-page">
 <div class="r-head">
 <div class="r-head-text">
-<p class="eyebrow">Projects · Bachelor’s thesis</p>
-<h2 id="detail-1-title">Characterization of a drone thruster</h2>
-<p class="lede">A test bench that measures how much thrust a brushless motor and propeller produce as a function of the control signal — the missing piece of the drone’s flight-control model.</p>
-<ul class="meta"><li>University of Padua · DTG</li><li>Mechatronics Engineering</li><li>Jul — Sep 2021</li><li>Team: HEXA-DRONE</li><li>Supervisor: Prof. R. Oboe</li></ul>
+<p data-content-key="d1.p.01" class="eyebrow">Projects · Bachelor’s thesis</p>
+<h2 data-content-key="timeline.bthesis.main.title" id="detail-1-title">Characterization of a drone thruster</h2>
+<p data-content-key="d1.p.02" class="lede">A test bench that measures how much thrust a brushless motor and propeller produce as a function of the control signal — the missing piece of the drone’s flight-control model.</p>
+<ul class="meta"><li data-content-key="d1.li.01">University of Padua · DTG</li><li data-content-key="education.bachelor.title">Mechatronics Engineering</li><li data-content-key="d1.li.02">Jul — Sep 2021</li><li data-content-key="d1.li.03">Team: HEXA-DRONE</li><li data-content-key="d1.li.04">Supervisor: Prof. R. Oboe</li></ul>
 </div>
-<figure class="hero-photo"><img src="img/bachelor/drone.jpg" alt="Hexacopter drone developed by the student team"><figcaption>The drone the thruster belongs to, developed by the student team.</figcaption></figure>
+<figure class="hero-photo"><img data-content-attr="alt:projects.alt.03" src="img/bachelor/drone.jpg" alt="Hexacopter drone developed by the student team"><figcaption data-content-key="d1.cap.01">The drone the thruster belongs to, developed by the student team.</figcaption></figure>
 </div>
 
-<nav class="toc" aria-label="Sections"><a href="#b-s1">1 Context</a><a href="#b-s2">2 The bench</a><a href="#b-s3">3 Challenges</a><a href="#b-s4">4 Before / after</a><a href="#b-s5">5 Results</a><a href="#b-s6">6 Outcome</a></nav>
+<nav data-content-attr="aria-label:d1.aria.01" class="toc" aria-label="Sections"><a data-content-key="d1.a.01" href="#b-s1">1 Context</a><a data-content-key="d1.a.02" href="#b-s2">2 The bench</a><a data-content-key="d1.a.03" href="#b-s3">3 Challenges</a><a data-content-key="d1.a.04" href="#b-s4">4 Before / after</a><a data-content-key="d1.a.05" href="#b-s5">5 Results</a><a data-content-key="d1.a.06" href="#b-s6">6 Outcome</a></nav>
 
-<h2 id="b-s1"><span>01 · CONTEXT</span>Why the thrust has to be known</h2>
-<p>In a drone the remote controller sends a command to the flight controller, which drives each Electronic Speed Controller (ESC). The ESC changes the speed of a brushless motor with a propeller — the <em>thruster</em>. The thesis defines the thrust of the thruster as a function of the input signal, so the rest of the drone can be modelled and controlled with real data.</p>
-<figure><img loading="lazy" src="img/bachelor/scope_diagram.jpg" alt="Block diagram: remote controller, flight controller, ESC, thruster"><figcaption>Drone power and signal chain. The thesis characterizes the final block: ESC driver and thruster.</figcaption></figure>
+<h2 data-content-key="d1.h2.01" id="b-s1"><span>01 · CONTEXT</span>Why the thrust has to be known</h2>
+<p data-content-key="d1.p.03">In a drone the remote controller sends a command to the flight controller, which drives each Electronic Speed Controller (ESC). The ESC changes the speed of a brushless motor with a propeller — the <em>thruster</em>. The thesis defines the thrust of the thruster as a function of the input signal, so the rest of the drone can be modelled and controlled with real data.</p>
+<figure><img data-content-attr="alt:d1.alt.01" loading="lazy" src="img/bachelor/scope_diagram.jpg" alt="Block diagram: remote controller, flight controller, ESC, thruster"><figcaption data-content-key="d1.cap.02">Drone power and signal chain. The thesis characterizes the final block: ESC driver and thruster.</figcaption></figure>
 
-<h2 id="b-s2"><span>02 · THE BENCH</span>A measurement chain built from scratch</h2>
-<p>The experimental bench replaces the flight controller with an Arduino UNO that generates the Pulse-Width Modulation (PWM) throttle signal. A second Arduino decodes the ESC telemetry. A parallel-beam load cell measures the thrust, and a data-acquisition board (CB-68LPR) sends the force signal to Matlab/Simulink on the computer.</p>
-<figure><img loading="lazy" src="img/bachelor/bench.jpg" alt="Experimental bench block diagram"><figcaption>Experimental bench: PWM generation, ESC driver (TEKKO32), thruster, load cell and telemetry, with two separate power supplies (22.2 Vdc and 12 Vdc).</figcaption></figure>
+<h2 data-content-key="d1.h2.02" id="b-s2"><span>02 · THE BENCH</span>A measurement chain built from scratch</h2>
+<p data-content-key="d1.p.04">The experimental bench replaces the flight controller with an Arduino UNO that generates the Pulse-Width Modulation (PWM) throttle signal. A second Arduino decodes the ESC telemetry. A parallel-beam load cell measures the thrust, and a data-acquisition board (CB-68LPR) sends the force signal to Matlab/Simulink on the computer.</p>
+<figure><img data-content-attr="alt:d1.alt.02" loading="lazy" src="img/bachelor/bench.jpg" alt="Experimental bench block diagram"><figcaption data-content-key="d1.cap.03">Experimental bench: PWM generation, ESC driver (TEKKO32), thruster, load cell and telemetry, with two separate power supplies (22.2 Vdc and 12 Vdc).</figcaption></figure>
 
-<h2 id="b-s3"><span>03 · CHALLENGES</span>From a raw sensor to a trustworthy measurement</h2>
-<h3>Load-cell calibration</h3>
-<p>The TAL220 load cell was calibrated with known masses applied in steps of 100 g: 10 s wait after each change, then 30 s of acquisition, averaged with a moving average. The fit gives the cell characteristic.</p>
+<h2 data-content-key="d1.h2.03" id="b-s3"><span>03 · CHALLENGES</span>From a raw sensor to a trustworthy measurement</h2>
+<h3 data-content-key="d1.h3.01">Load-cell calibration</h3>
+<p data-content-key="d1.p.05">The TAL220 load cell was calibrated with known masses applied in steps of 100 g: 10 s wait after each change, then 30 s of acquisition, averaged with a moving average. The fit gives the cell characteristic.</p>
 <div class="grid">
-<figure><img loading="lazy" src="img/bachelor/cell_steps.jpg" alt="Calibration mass steps"><figcaption>Calibration mass steps.</figcaption></figure>
-<figure><img loading="lazy" src="img/bachelor/cell_curve.jpg" alt="Calibration curve of the load cell"><figcaption>Resulting characteristic: k = 44.26 mV/N, V<sub>ofs</sub> = 1.2 mV.</figcaption></figure>
+<figure><img data-content-attr="alt:d1.alt.03" loading="lazy" src="img/bachelor/cell_steps.jpg" alt="Calibration mass steps"><figcaption data-content-key="d1.cap.04">Calibration mass steps.</figcaption></figure>
+<figure><img data-content-attr="alt:d1.alt.04" loading="lazy" src="img/bachelor/cell_curve.jpg" alt="Calibration curve of the load cell"><figcaption data-content-key="d1.cap.05">Resulting characteristic: k = 44.26 mV/N, V<sub>ofs</sub> = 1.2 mV.</figcaption></figure>
 </div>
-<h3>ESC arming and PWM calibration</h3>
-<p>The ESC must be armed and calibrated (BLHeliSuite32, programmed through an Arduino) before it accepts the reference signal. With the standard PWM protocol the signal runs at 488 Hz (period 2049 µs): minimum throttle is 1024 µs (50 % duty) and maximum 2008 µs (98 %).</p>
+<h3 data-content-key="d1.h3.02">ESC arming and PWM calibration</h3>
+<p data-content-key="d1.p.06">The ESC must be armed and calibrated (BLHeliSuite32, programmed through an Arduino) before it accepts the reference signal. With the standard PWM protocol the signal runs at 488 Hz (period 2049 µs): minimum throttle is 1024 µs (50 % duty) and maximum 2008 µs (98 %).</p>
 <table>
-<tr><th>Parameter</th><th>Value</th></tr>
-<tr><td>PWM frequency</td><td>488 Hz (T = 2049 µs)</td></tr>
-<tr><td>Minimum throttle</td><td>1024 µs · 50 % duty</td></tr>
-<tr><td>Maximum throttle</td><td>2008 µs · 98 % duty</td></tr>
-<tr><td>Load cell sensitivity</td><td>44.26 mV/N · offset 1.2 mV</td></tr>
+<tr><th data-content-key="d1.th.01">Parameter</th><th data-content-key="d1.th.02">Value</th></tr>
+<tr><td data-content-key="d1.td.01">PWM frequency</td><td data-content-key="d1.td.02">488 Hz (T = 2049 µs)</td></tr>
+<tr><td data-content-key="d1.td.03">Minimum throttle</td><td data-content-key="d1.td.04">1024 µs · 50 % duty</td></tr>
+<tr><td data-content-key="d1.td.05">Maximum throttle</td><td data-content-key="d1.td.06">2008 µs · 98 % duty</td></tr>
+<tr><td data-content-key="d1.td.07">Load cell sensitivity</td><td data-content-key="d1.td.08">44.26 mV/N · offset 1.2 mV</td></tr>
 </table>
-<h3>Safety around a spinning propeller</h3>
-<p>Tests are run inside an IPXXB protective cage. Microswitches on the cage feed a dedicated safety circuit (Safety Box) on the ESC power line.</p>
+<h3 data-content-key="d1.h3.03">Safety around a spinning propeller</h3>
+<p data-content-key="d1.p.07">Tests are run inside an IPXXB protective cage. Microswitches on the cage feed a dedicated safety circuit (Safety Box) on the ESC power line.</p>
 <div class="grid3">
-<figure><img loading="lazy" src="img/bachelor/cage.jpg" alt="IPXXB protective cage"><figcaption>Protective cage.</figcaption></figure>
-<figure><img loading="lazy" src="img/bachelor/microswitch.jpg" alt="Microswitch on the cage"><figcaption>Microswitch.</figcaption></figure>
-<figure><img loading="lazy" src="img/bachelor/safety.jpg" alt="Safety circuit"><figcaption>Safety circuit.</figcaption></figure>
+<figure><img data-content-attr="alt:d1.alt.05" loading="lazy" src="img/bachelor/cage.jpg" alt="IPXXB protective cage"><figcaption data-content-key="d1.cap.06">Protective cage.</figcaption></figure>
+<figure><img data-content-attr="alt:d1.alt.06" loading="lazy" src="img/bachelor/microswitch.jpg" alt="Microswitch on the cage"><figcaption data-content-key="d1.cap.07">Microswitch.</figcaption></figure>
+<figure><img data-content-attr="alt:d1.alt.07" loading="lazy" src="img/bachelor/safety.jpg" alt="Safety circuit"><figcaption data-content-key="d1.cap.08">Safety circuit.</figcaption></figure>
 </div>
-<div class="callout">Telemetry is saved with CoolTerm and analysed in post-processing, because real-time analysis would have been too complex.</div>
+<div data-content-key="d1.div.01" class="callout">Telemetry is saved with CoolTerm and analysed in post-processing, because real-time analysis would have been too complex.</div>
 
-<h2 id="b-s4"><span>04 · BEFORE / AFTER</span>What the thesis changed</h2>
+<h2 data-content-key="d1.h2.04" id="b-s4"><span>04 · BEFORE / AFTER</span>What the thesis changed</h2>
 <div class="ba">
-<div class="b"><h3>Before</h3><p>The thrust of the thruster as a function of the control signal had to be defined from measurements: it was the unknown block in the drone chain.</p></div>
-<div class="a"><h3>After</h3><p>A repeatable, calibrated procedure and a complete bench that measures thrust, voltage, speed, temperature and current against the duty cycle.</p></div>
+<div class="b"><h3 data-content-key="d1.h3.04">Before</h3><p data-content-key="d1.p.08">The thrust of the thruster as a function of the control signal had to be defined from measurements: it was the unknown block in the drone chain.</p></div>
+<div class="a"><h3 data-content-key="d1.h3.05">After</h3><p data-content-key="d1.p.09">A repeatable, calibrated procedure and a complete bench that measures thrust, voltage, speed, temperature and current against the duty cycle.</p></div>
 </div>
-<figure><img loading="lazy" src="img/bachelor/full_setup.jpg" alt="Complete test setup"><figcaption>Complete setup: computer (Matlab, Arduino, CoolTerm), ESC, thruster in the cage, load cell and Safety Box.</figcaption></figure>
+<figure><img data-content-attr="alt:d1.alt.08" loading="lazy" src="img/bachelor/full_setup.jpg" alt="Complete test setup"><figcaption data-content-key="d1.cap.09">Complete setup: computer (Matlab, Arduino, CoolTerm), ESC, thruster in the cage, load cell and Safety Box.</figcaption></figure>
 
-<h2 id="b-s5"><span>05 · RESULTS</span>Telemetry and characteristic curves</h2>
-<p>Thrust was measured over the 50–90 % duty range in both rotation directions, together with the ESC telemetry.</p>
+<h2 data-content-key="d1.h2.05" id="b-s5"><span>05 · RESULTS</span>Telemetry and characteristic curves</h2>
+<p data-content-key="d1.p.10">Thrust was measured over the 50–90 % duty range in both rotation directions, together with the ESC telemetry.</p>
 <div class="grid3">
-<figure><img loading="lazy" src="img/bachelor/t_cw.jpg" alt="Thrust vs duty, clockwise"><figcaption>Thrust, clockwise.</figcaption></figure>
-<figure><img loading="lazy" src="img/bachelor/t_ccw.jpg" alt="Thrust vs duty, counter-clockwise"><figcaption>Thrust, counter-clockwise.</figcaption></figure>
-<figure><img loading="lazy" src="img/bachelor/t_rpm.jpg" alt="Speed in rpm"><figcaption>Speed (rpm).</figcaption></figure>
-<figure><img loading="lazy" src="img/bachelor/t_volt.jpg" alt="Voltage"><figcaption>Voltage.</figcaption></figure>
-<figure><img loading="lazy" src="img/bachelor/t_temp.jpg" alt="Temperature"><figcaption>Temperature.</figcaption></figure>
-<figure><img loading="lazy" src="img/bachelor/t_curr.jpg" alt="Current"><figcaption>Current.</figcaption></figure>
+<figure><img data-content-attr="alt:d1.alt.09" loading="lazy" src="img/bachelor/t_cw.jpg" alt="Thrust vs duty, clockwise"><figcaption data-content-key="d1.cap.10">Thrust, clockwise.</figcaption></figure>
+<figure><img data-content-attr="alt:d1.alt.10" loading="lazy" src="img/bachelor/t_ccw.jpg" alt="Thrust vs duty, counter-clockwise"><figcaption data-content-key="d1.cap.11">Thrust, counter-clockwise.</figcaption></figure>
+<figure><img data-content-attr="alt:d1.alt.11" loading="lazy" src="img/bachelor/t_rpm.jpg" alt="Speed in rpm"><figcaption data-content-key="d1.cap.12">Speed (rpm).</figcaption></figure>
+<figure><img data-content-attr="alt:d1.alt.12" loading="lazy" src="img/bachelor/t_volt.jpg" alt="Voltage"><figcaption data-content-key="d1.cap.13">Voltage.</figcaption></figure>
+<figure><img data-content-attr="alt:d1.alt.13" loading="lazy" src="img/bachelor/t_temp.jpg" alt="Temperature"><figcaption data-content-key="d1.cap.14">Temperature.</figcaption></figure>
+<figure><img data-content-attr="alt:d1.alt.14" loading="lazy" src="img/bachelor/t_curr.jpg" alt="Current"><figcaption data-content-key="d1.cap.15">Current.</figcaption></figure>
 </div>
 <ul>
-<li>The procedure confirms the team’s expectations and is valid for any thrust measurement system with a thruster.</li>
-<li>Telemetry is reliable, except the current and consumption estimates, which turned out to be incorrect.</li>
+<li data-content-key="d1.li.05">The procedure confirms the team’s expectations and is valid for any thrust measurement system with a thruster.</li>
+<li data-content-key="d1.li.06">Telemetry is reliable, except the current and consumption estimates, which turned out to be incorrect.</li>
 </ul>
 
-<h2 id="b-s6"><span>06 · OUTCOME</span>What I took from it</h2>
-<p>Hands-on experimentation, teamwork inside the HEXA-DRONE team, and working alongside more experienced people.</p>
+<h2 data-content-key="d1.h2.06" id="b-s6"><span>06 · OUTCOME</span>What I took from it</h2>
+<p data-content-key="d1.p.11">Hands-on experimentation, teamwork inside the HEXA-DRONE team, and working alongside more experienced people.</p>
 
-<p class="source-note">Source: thesis presentation “Caratterizzazione di un thruster per drone”, 21 September 2021 (translated and condensed). Figures are cropped from the presentation.</p>
+<p data-content-key="d1.p.12" class="source-note">Source: thesis presentation “Caratterizzazione di un thruster per drone”, 21 September 2021 (translated and condensed). Figures are cropped from the presentation.</p>
 </div>
       </section>
 
       <section class="section-shell section-block panel detail-panel" id="detail-2" data-panel-view="detail-2" aria-labelledby="detail-2-title" hidden>
         <button class="panel-back" type="button" data-back="projects" data-content-key="back.projects.master">← Projects</button>
         <div class="detail-content thesis-page">
-<p class="eyebrow">Projects · Master’s thesis</p>
-<h2 id="detail-2-title">Design, development and testing of the control system of a characterization station for TWPA amplifiers</h2>
-<p class="lede">From a bench run by hand, paper logbooks and a fragile LabVIEW interface, to a PLC-based control system with safety logic, a touch HMI, logging and remote notifications — built for the cryogenic setup of an experiment that hunts for dark-matter axions.</p>
-<ul class="meta"><li>INFN · Legnaro National Laboratories</li><li>Project QUAX</li><li>Mechatronics Engineering · University of Padua</li><li>Mar — Sep 2024</li></ul>
+<p data-content-key="d2.p.01" class="eyebrow">Projects · Master’s thesis</p>
+<h2 data-content-key="d2.h2.01" id="detail-2-title">Design, development and testing of the control system of a characterization station for TWPA amplifiers</h2>
+<p data-content-key="d2.p.02" class="lede">From a bench run by hand, paper logbooks and a fragile LabVIEW interface, to a PLC-based control system with safety logic, a touch HMI, logging and remote notifications — built for the cryogenic setup of an experiment that hunts for dark-matter axions.</p>
+<ul class="meta"><li data-content-key="d2.li.01">INFN · Legnaro National Laboratories</li><li data-content-key="d2.li.02">Project QUAX</li><li data-content-key="d2.li.03">Mechatronics Engineering · University of Padua</li><li data-content-key="timeline.thesis.main.date">Mar — Sep 2024</li></ul>
 
 <details>
-<summary>Abstract (full text)</summary>
-<p>Cosmological axions are theorised elementary particles whose existence has not yet been verified. They were formulated in 1978 as the cause to the problem of strong Conjugation symmetry and Parity symmetry (CP), but have not yet been detected. If their existence were confirmed, due to their very low mass, they could constitute dark matter. The detection of these particles requires a complex experimental setup which includes resonant radio-frequency-controlled cavities, amplifiers with variable gain Traveling Wave Parametric Amplifier (TWPA), intense static magnetic fields, ultra-cryogenic environments and ultra-vacuum regimes.</p>
-<p>At the Legnaro National Laboratories (LNL) of the National Institute of Nuclear Physics (INFN) is installed an apparatus called an aloscope dedicated to the search for cosmological axions. The system consists of a dump capable of reaching the ultra-vacuum regime, a magnet that produces an intense static magnetic field, a cryogenic circuit based on a <sup>3</sup>He/<sup>4</sup>He dilution chiller and an internal cavity containing the experimental apparatus. The cavity is the place where axions should be observed in the form of photons when certain conditions are reached. For this reason, it is equipped with numerous high-frequency sensors. The system requires reliable and robust control to ensure the repeatability and the long life of the experiments.</p>
-<p>The aim of this master’s thesis is to design and realise a control system for a test station for TWPA amplifiers developed on a Programmable Logic Controller (PLC). The first phase consists of the study of the theoretical background necessary to understand the operation of the process and the instruments used, such as measurement controllers or vacuum pumps. The exchange signals with these instruments were divided into serial communication via RS-232 protocol, automation signals, or digital signals from internal relays of the instrument, of safety. From the Input/Output list, the necessary components were chosen and started the electrical design of the automation panel. The mechanical design was carried out in parallel to define the layout of the components.</p>
-<p>We proceeded with the development of Machine Protection System (MPS) software for the protection and automatic control of the test station. The graphic interface was programmed on a Human Machine Interface (HMI) through which it is possible to monitor operating parameters and save them in logs together with alarms relating to safety conditions. The implemented functionalities were successfully tested and validated. The design of the system took into account possible future expansions by ensuring an adequate number of spare signals and rack space. On the software side, a logging system was implemented for monitoring of operations and working conditions. The design, development and installation of the new control system for the TWPA amplifier characterisation station made it possible to carry out experimental campaigns more quickly and safely, as well as allow monitoring of parameters and intervention in the event of anomalies.</p>
+<summary data-content-key="d2.sum.01">Abstract (full text)</summary>
+<p data-content-key="d2.p.03">Cosmological axions are theorised elementary particles whose existence has not yet been verified. They were formulated in 1978 as the cause to the problem of strong Conjugation symmetry and Parity symmetry (CP), but have not yet been detected. If their existence were confirmed, due to their very low mass, they could constitute dark matter. The detection of these particles requires a complex experimental setup which includes resonant radio-frequency-controlled cavities, amplifiers with variable gain Traveling Wave Parametric Amplifier (TWPA), intense static magnetic fields, ultra-cryogenic environments and ultra-vacuum regimes.</p>
+<p data-content-key="d2.p.04">At the Legnaro National Laboratories (LNL) of the National Institute of Nuclear Physics (INFN) is installed an apparatus called an aloscope dedicated to the search for cosmological axions. The system consists of a dump capable of reaching the ultra-vacuum regime, a magnet that produces an intense static magnetic field, a cryogenic circuit based on a <sup>3</sup>He/<sup>4</sup>He dilution chiller and an internal cavity containing the experimental apparatus. The cavity is the place where axions should be observed in the form of photons when certain conditions are reached. For this reason, it is equipped with numerous high-frequency sensors. The system requires reliable and robust control to ensure the repeatability and the long life of the experiments.</p>
+<p data-content-key="d2.p.05">The aim of this master’s thesis is to design and realise a control system for a test station for TWPA amplifiers developed on a Programmable Logic Controller (PLC). The first phase consists of the study of the theoretical background necessary to understand the operation of the process and the instruments used, such as measurement controllers or vacuum pumps. The exchange signals with these instruments were divided into serial communication via RS-232 protocol, automation signals, or digital signals from internal relays of the instrument, of safety. From the Input/Output list, the necessary components were chosen and started the electrical design of the automation panel. The mechanical design was carried out in parallel to define the layout of the components.</p>
+<p data-content-key="d2.p.06">We proceeded with the development of Machine Protection System (MPS) software for the protection and automatic control of the test station. The graphic interface was programmed on a Human Machine Interface (HMI) through which it is possible to monitor operating parameters and save them in logs together with alarms relating to safety conditions. The implemented functionalities were successfully tested and validated. The design of the system took into account possible future expansions by ensuring an adequate number of spare signals and rack space. On the software side, a logging system was implemented for monitoring of operations and working conditions. The design, development and installation of the new control system for the TWPA amplifier characterisation station made it possible to carry out experimental campaigns more quickly and safely, as well as allow monitoring of parameters and intervention in the event of anomalies.</p>
 </details>
 
-<nav class="toc" aria-label="Sections"><a href="#m-s1">1 Context</a><a href="#m-s2">2 Apparatus</a><a href="#m-s3">3 Hardware</a><a href="#m-s4">4 Software</a><a href="#m-s5">5 HMI &amp; supervision</a><a href="#m-s6">6 Results &amp; limits</a></nav>
+<nav data-content-attr="aria-label:d1.aria.01" class="toc" aria-label="Sections"><a data-content-key="d1.a.01" href="#m-s1">1 Context</a><a data-content-key="d2.a.01" href="#m-s2">2 Apparatus</a><a data-content-key="d2.a.02" href="#m-s3">3 Hardware</a><a data-content-key="d2.a.03" href="#m-s4">4 Software</a><a data-content-key="d2.a.04" href="#m-s5">5 HMI &amp; supervision</a><a data-content-key="d2.a.05" href="#m-s6">6 Results &amp; limits</a></nav>
 
-<figure><img loading="lazy" src="img/thesis/fig2_2.png" alt="QUAX experimental apparatus"><figcaption>The QUAX experimental apparatus at INFN-LNL (thesis Fig. 2.2).</figcaption></figure>
+<figure><img data-content-attr="alt:d2.alt.01" loading="lazy" src="img/thesis/fig2_2.png" alt="QUAX experimental apparatus"><figcaption data-content-key="d2.cap.01">The QUAX experimental apparatus at INFN-LNL (thesis Fig. 2.2).</figcaption></figure>
 
-<h2 id="m-s1"><span>01 · CONTEXT</span>Hunting for axions needs a machine that never misbehaves</h2>
-<p>Axions are hypothetical particles proposed in 1978 to solve the strong CP problem; if they exist, their very low mass makes them a dark-matter candidate. QUAX, at the INFN Legnaro National Laboratories, searches for them with an <em>aloscope</em>: a resonant cavity inside a strong static magnetic field, cooled to ultra-cryogenic temperature by a <sup>3</sup>He/<sup>4</sup>He dilution refrigerator, under ultra-high vacuum, with TWPA amplifiers reading out the weakest signals.</p>
-<p>Such a campaign is long and delicate. A pump that fails at the wrong time, or a valve opened out of sequence, can cost weeks of cooling. The thesis asks a simple question: <em>how do we make the station controllable, repeatable and safe?</em></p>
+<h2 data-content-key="d2.h2.02" id="m-s1"><span>01 · CONTEXT</span>Hunting for axions needs a machine that never misbehaves</h2>
+<p data-content-key="d2.p.07">Axions are hypothetical particles proposed in 1978 to solve the strong CP problem; if they exist, their very low mass makes them a dark-matter candidate. QUAX, at the INFN Legnaro National Laboratories, searches for them with an <em>aloscope</em>: a resonant cavity inside a strong static magnetic field, cooled to ultra-cryogenic temperature by a <sup>3</sup>He/<sup>4</sup>He dilution refrigerator, under ultra-high vacuum, with TWPA amplifiers reading out the weakest signals.</p>
+<p data-content-key="d2.p.08">Such a campaign is long and delicate. A pump that fails at the wrong time, or a valve opened out of sequence, can cost weeks of cooling. The thesis asks a simple question: <em>how do we make the station controllable, repeatable and safe?</em></p>
 
-<h2 id="m-s2"><span>02 · THE APPARATUS</span>A cryostat, a dilution circuit and a dozen instruments</h2>
-<p>The station is built around a dilution refrigerator with its vacuum, helium circulation and air circuits. The cryostat is organised in stages (OVC, IVC, 1K pot, still, cold plate, mixing chamber) and the whole process is divided into experimental phases: preparation, vacuum start-up, filling of the OVC, cooling, and normal circulation.</p>
-<figure class="narrow"><img loading="lazy" src="img/thesis/fig2_7.png" alt="Cryostat of the QUAX experiment with component details"><figcaption>The cryostat and its main stages: OVC, IVC, 1KP, still, cold plate, sintered silver heat exchangers and mixing chamber (thesis Figs. 2.7–2.9).</figcaption></figure>
-<figure class="narrow"><img loading="lazy" src="img/thesis/fig2_10.png" alt="Functional diagram of vacuum, helium circulation and air circuits"><figcaption>Functional diagram of the vacuum, helium-circulation and air circuit — the process the PLC has to supervise (Fig. 2.10).</figcaption></figure>
+<h2 data-content-key="d2.h2.03" id="m-s2"><span>02 · THE APPARATUS</span>A cryostat, a dilution circuit and a dozen instruments</h2>
+<p data-content-key="d2.p.09">The station is built around a dilution refrigerator with its vacuum, helium circulation and air circuits. The cryostat is organised in stages (OVC, IVC, 1K pot, still, cold plate, mixing chamber) and the whole process is divided into experimental phases: preparation, vacuum start-up, filling of the OVC, cooling, and normal circulation.</p>
+<figure class="narrow"><img data-content-attr="alt:d2.alt.02" loading="lazy" src="img/thesis/fig2_7.png" alt="Cryostat of the QUAX experiment with component details"><figcaption data-content-key="d2.cap.02">The cryostat and its main stages: OVC, IVC, 1KP, still, cold plate, sintered silver heat exchangers and mixing chamber (thesis Figs. 2.7–2.9).</figcaption></figure>
+<figure class="narrow"><img data-content-attr="alt:d2.alt.03" loading="lazy" src="img/thesis/fig2_10.png" alt="Functional diagram of vacuum, helium circulation and air circuits"><figcaption data-content-key="d2.cap.03">Functional diagram of the vacuum, helium-circulation and air circuit — the process the PLC has to supervise (Fig. 2.10).</figcaption></figure>
 
-<h3>The starting point: manual control</h3>
-<p>Before this work the machine was driven through a Leiden interface panel with no automatic control devices, plus a LabVIEW interface that logged data. Instruments — CryoCon 18i temperature controller, Pfeiffer MaxiGauge/SingleGauge vacuum gauges, Twickenham helium depth indicator, AVS-47 resistance bridge, still, 1K and IVC pumps, cold traps — were operated and read by hand.</p>
+<h3 data-content-key="d2.h3.01">The starting point: manual control</h3>
+<p data-content-key="d2.p.10">Before this work the machine was driven through a Leiden interface panel with no automatic control devices, plus a LabVIEW interface that logged data. Instruments — CryoCon 18i temperature controller, Pfeiffer MaxiGauge/SingleGauge vacuum gauges, Twickenham helium depth indicator, AVS-47 resistance bridge, still, 1K and IVC pumps, cold traps — were operated and read by hand.</p>
 <div class="grid">
-<figure><img loading="lazy" src="img/thesis/fig3_1.png" alt="Manual control system"><figcaption>Manual control station (Fig. 3.1).</figcaption></figure>
-<figure><img loading="lazy" src="img/thesis/fig2_12.png" alt="Leiden interface panel"><figcaption>Leiden interface panel: no automatic control (Fig. 2.12).</figcaption></figure>
+<figure><img data-content-attr="alt:d2.alt.04" loading="lazy" src="img/thesis/fig3_1.png" alt="Manual control system"><figcaption data-content-key="d2.cap.04">Manual control station (Fig. 3.1).</figcaption></figure>
+<figure><img data-content-attr="alt:d2.alt.05" loading="lazy" src="img/thesis/fig2_12.png" alt="Leiden interface panel"><figcaption data-content-key="d2.cap.05">Leiden interface panel: no automatic control (Fig. 2.12).</figcaption></figure>
 </div>
-<figure class="narrow"><img loading="lazy" src="img/thesis/fig2_13.png" alt="LabVIEW interface"><figcaption>The LabVIEW interface of the previous system (Fig. 2.13).</figcaption></figure>
+<figure class="narrow"><img data-content-attr="alt:d2.alt.06" loading="lazy" src="img/thesis/fig2_13.png" alt="LabVIEW interface"><figcaption data-content-key="d2.cap.06">The LabVIEW interface of the previous system (Fig. 2.13).</figcaption></figure>
 
 <div class="ba">
-<div class="b"><h3>Before</h3><ul><li>Manual control and paper logbooks</li><li>LabVIEW interface not reliable enough</li><li>Constant human presence needed</li><li>Helium-3 recovery done manually, even at night</li></ul></div>
-<div class="a"><h3>After</h3><ul><li>PLC with safety logic (MPS) and automatic processes</li><li>Touch HMI with parameters, alarms and logs</li><li>Notifications to Telegram and e-mail</li><li>Spare signals and rack space for future expansion</li></ul></div>
+<div class="b"><h3 data-content-key="d1.h3.04">Before</h3><ul><li data-content-key="d2.li.04">Manual control and paper logbooks</li><li data-content-key="d2.li.05">LabVIEW interface not reliable enough</li><li data-content-key="d2.li.06">Constant human presence needed</li><li data-content-key="d2.li.07">Helium-3 recovery done manually, even at night</li></ul></div>
+<div class="a"><h3 data-content-key="d1.h3.05">After</h3><ul><li data-content-key="d2.li.08">PLC with safety logic (MPS) and automatic processes</li><li data-content-key="d2.li.09">Touch HMI with parameters, alarms and logs</li><li data-content-key="d2.li.10">Notifications to Telegram and e-mail</li><li data-content-key="d2.li.11">Spare signals and rack space for future expansion</li></ul></div>
 </div>
-<div class="callout">The cryogenic process is also a safety problem: a dedicated section of the thesis analyses the machine’s safety issues, and they became the first requirement of the new system.</div>
+<div data-content-key="d2.div.01" class="callout">The cryogenic process is also a safety problem: a dedicated section of the thesis analyses the machine’s safety issues, and they became the first requirement of the new system.</div>
 
-<h2 id="m-s3"><span>03 · HARDWARE DESIGN</span>From the I/O list to a real automation panel</h2>
-<p>The signals exchanged with the instruments fall into three families: <strong>RS-232 serial communication</strong>, <strong>automation signals</strong> and <strong>digital safety signals</strong> coming from internal instrument relays. From the Input/Output list the components were selected and the panel designed.</p>
+<h2 data-content-key="d2.h2.04" id="m-s3"><span>03 · HARDWARE DESIGN</span>From the I/O list to a real automation panel</h2>
+<p data-content-key="d2.p.11">The signals exchanged with the instruments fall into three families: <strong>RS-232 serial communication</strong>, <strong>automation signals</strong> and <strong>digital safety signals</strong> coming from internal instrument relays. From the Input/Output list the components were selected and the panel designed.</p>
 <table>
-<tr><th>Choice</th><th>Tool / component</th></tr>
-<tr><td>Controller</td><td>Siemens SIMATIC S7-1500 PLC</td></tr>
-<tr><td>Operator interface</td><td>SIMATIC HMI MTP1000 Unified Comfort Panel (WinCC Unified)</td></tr>
-<tr><td>Electrical design</td><td>Sabik — custom symbols and macros, automatic component numbering, project summaries</td></tr>
-<tr><td>Mechanical layout</td><td>PTC Creo Parametric — 3D models of PLC, modules and panels</td></tr>
+<tr><th data-content-key="d2.th.01">Choice</th><th data-content-key="d2.th.02">Tool / component</th></tr>
+<tr><td data-content-key="d2.td.01">Controller</td><td data-content-key="d2.td.02">Siemens SIMATIC S7-1500 PLC</td></tr>
+<tr><td data-content-key="d2.td.03">Operator interface</td><td data-content-key="d2.td.04">SIMATIC HMI MTP1000 Unified Comfort Panel (WinCC Unified)</td></tr>
+<tr><td data-content-key="skills.engineering.6">Electrical design</td><td data-content-key="d2.td.05">Sabik — custom symbols and macros, automatic component numbering, project summaries</td></tr>
+<tr><td data-content-key="d2.td.06">Mechanical layout</td><td data-content-key="d2.td.07">PTC Creo Parametric — 3D models of PLC, modules and panels</td></tr>
 </table>
-<p>Electrical and mechanical design ran in parallel: the 3D model of the cabinet fixed where each component, connector and front-panel control sits, before anything was drilled.</p>
+<p data-content-key="d2.p.12">Electrical and mechanical design ran in parallel: the 3D model of the cabinet fixed where each component, connector and front-panel control sits, before anything was drilled.</p>
 <div class="grid">
-<figure><img loading="lazy" src="img/thesis/fig3_23.png" alt="3D model of the automation cabinet"><figcaption>3D model of the automation cabinet (Fig. 3.23).</figcaption></figure>
-<figure><img loading="lazy" src="img/thesis/fig5_1.png" alt="HMI mounted in the automation cabinet"><figcaption>The finished cabinet with the HMI installed (Fig. 5.1).</figcaption></figure>
+<figure><img data-content-attr="alt:d2.alt.07" loading="lazy" src="img/thesis/fig3_23.png" alt="3D model of the automation cabinet"><figcaption data-content-key="d2.cap.07">3D model of the automation cabinet (Fig. 3.23).</figcaption></figure>
+<figure><img data-content-attr="alt:d2.alt.08" loading="lazy" src="img/thesis/fig5_1.png" alt="HMI mounted in the automation cabinet"><figcaption data-content-key="d2.cap.08">The finished cabinet with the HMI installed (Fig. 5.1).</figcaption></figure>
 </div>
 <div class="grid">
-<figure><img loading="lazy" src="img/thesis/frontpanel.jpeg" alt="Front of the finished automation panel"><figcaption>The finished electrical panel, front.</figcaption></figure>
-<figure><img loading="lazy" src="img/thesis/backpanel.jpeg" alt="Rear of the finished automation panel"><figcaption>The finished electrical panel, rear.</figcaption></figure>
+<figure><img data-content-attr="alt:d2.alt.09" loading="lazy" src="img/thesis/frontpanel.jpeg" alt="Front of the finished automation panel"><figcaption data-content-key="d2.cap.09">The finished electrical panel, front.</figcaption></figure>
+<figure><img data-content-attr="alt:d2.alt.10" loading="lazy" src="img/thesis/backpanel.jpeg" alt="Rear of the finished automation panel"><figcaption data-content-key="d2.cap.10">The finished electrical panel, rear.</figcaption></figure>
 </div>
 
-<h2 id="m-s4"><span>04 · SOFTWARE</span>Safety first, then automation</h2>
-<p>The PLC is programmed in TIA Portal with Ladder (LAD) and Structured Control Language (SCL). Following a Hardware Abstraction Layer approach, the software is organised in four logical networks:</p>
+<h2 data-content-key="d2.h2.05" id="m-s4"><span>04 · SOFTWARE</span>Safety first, then automation</h2>
+<p data-content-key="d2.p.13">The PLC is programmed in TIA Portal with Ladder (LAD) and Structured Control Language (SCL). Following a Hardware Abstraction Layer approach, the software is organised in four logical networks:</p>
 <div class="nets">
-<div><b>Machine Protection System</b><br>Detects unsafe pump and pressure conditions and protects the machine, including the recovery valve.</div>
-<div><b>YV Activation System</b><br>Manages the valves of the primary and auxiliary circulation circuits.</div>
-<div><b>RS-232 Communication</b><br>A default communication block: send request, wait response, decode response, save values.</div>
-<div><b>Automatic Process Dilution</b><br>State machines for normal circulation and for the dilution sequence.</div>
+<div data-content-key="d2.div.02"><b>Machine Protection System</b><br>Detects unsafe pump and pressure conditions and protects the machine, including the recovery valve.</div>
+<div data-content-key="d2.div.03"><b>YV Activation System</b><br>Manages the valves of the primary and auxiliary circulation circuits.</div>
+<div data-content-key="d2.div.04"><b>RS-232 Communication</b><br>A default communication block: send request, wait response, decode response, save values.</div>
+<div data-content-key="d2.div.05"><b>Automatic Process Dilution</b><br>State machines for normal circulation and for the dilution sequence.</div>
 </div>
-<figure><img loading="lazy" src="img/thesis/fig4_4.png" alt="PLC hardware configuration in TIA Portal"><figcaption>PLC hardware configuration in TIA Portal (Fig. 4.4).</figcaption></figure>
+<figure><img data-content-attr="alt:d2.alt.11" loading="lazy" src="img/thesis/fig4_4.png" alt="PLC hardware configuration in TIA Portal"><figcaption data-content-key="d2.cap.11">PLC hardware configuration in TIA Portal (Fig. 4.4).</figcaption></figure>
 <div class="grid">
-<figure><img loading="lazy" src="img/thesis/fig4_19.png" alt="Main circuit: GHS, traps, dumps, main helium"><figcaption>Main circuit: Gas Handling System, traps, dumps, main helium (Fig. 4.19).</figcaption></figure>
-<figure><img loading="lazy" src="img/thesis/fig4_20.png" alt="Automatic process control flow chart"><figcaption>Automatic process control: initialization, mode selection, normal circulation or dilution (Fig. 4.20).</figcaption></figure>
+<figure><img data-content-attr="alt:d2.alt.12" loading="lazy" src="img/thesis/fig4_19.png" alt="Main circuit: GHS, traps, dumps, main helium"><figcaption data-content-key="d2.cap.12">Main circuit: Gas Handling System, traps, dumps, main helium (Fig. 4.19).</figcaption></figure>
+<figure><img data-content-attr="alt:d2.alt.13" loading="lazy" src="img/thesis/fig4_20.png" alt="Automatic process control flow chart"><figcaption data-content-key="d2.cap.13">Automatic process control: initialization, mode selection, normal circulation or dilution (Fig. 4.20).</figcaption></figure>
 </div>
-<p>The MPS was validated by simulation with PLCSIM. Automatic modes are driven by state machines that read parameters set from the HMI.</p>
+<p data-content-key="d2.p.14">The MPS was validated by simulation with PLCSIM. Automatic modes are driven by state machines that read parameters set from the HMI.</p>
 
-<h2 id="m-s5"><span>05 · HMI &amp; SUPERVISION</span>An interface built for the person at the panel</h2>
-<p>The HMI, designed in WinCC Unified, shows the live process diagram, the vacuum gauges and pumps, and lets the operator choose between manual and automatic operation. Alarms and operating parameters are written to logs that can be exported, and the Sm@rt Server makes the screen available remotely.</p>
+<h2 data-content-key="d2.h2.06" id="m-s5"><span>05 · HMI &amp; SUPERVISION</span>An interface built for the person at the panel</h2>
+<p data-content-key="d2.p.15">The HMI, designed in WinCC Unified, shows the live process diagram, the vacuum gauges and pumps, and lets the operator choose between manual and automatic operation. Alarms and operating parameters are written to logs that can be exported, and the Sm@rt Server makes the screen available remotely.</p>
 <div class="grid">
-<figure><img loading="lazy" src="img/thesis/fig5_7.png" alt="Selection of operating modes on the HMI"><figcaption>Selection of the operating mode: manual or automatic (Fig. 5.7).</figcaption></figure>
-<figure><img loading="lazy" src="img/thesis/fig5_9.png" alt="Automatic control screen during operation"><figcaption>Automatic control screen during operation (Fig. 5.9).</figcaption></figure>
+<figure><img data-content-attr="alt:d2.alt.14" loading="lazy" src="img/thesis/fig5_7.png" alt="Selection of operating modes on the HMI"><figcaption data-content-key="d2.cap.14">Selection of the operating mode: manual or automatic (Fig. 5.7).</figcaption></figure>
+<figure><img data-content-attr="alt:d2.alt.15" loading="lazy" src="img/thesis/fig5_9.png" alt="Automatic control screen during operation"><figcaption data-content-key="d2.cap.15">Automatic control screen during operation (Fig. 5.9).</figcaption></figure>
 </div>
-<h3>Notifications</h3>
-<p>The PLC acts as a Modbus TCP/IP server toward the experiment’s PC; a script there turns warnings and errors into messages sent via Telegram and e-mail, so nobody has to stand in front of the machine to know that something happened.</p>
+<h3 data-content-key="d2.h3.02">Notifications</h3>
+<p data-content-key="d2.p.16">The PLC acts as a Modbus TCP/IP server toward the experiment’s PC; a script there turns warnings and errors into messages sent via Telegram and e-mail, so nobody has to stand in front of the machine to know that something happened.</p>
 
-<h2 id="m-s6"><span>06 · RESULTS &amp; LIMITS</span>What worked, what is still open</h2>
-<p>The implemented functions were tested and validated, and the new control system makes experimental campaigns faster and safer, with monitoring of parameters and the possibility to intervene in case of anomalies.</p>
+<h2 data-content-key="d2.h2.07" id="m-s6"><span>06 · RESULTS &amp; LIMITS</span>What worked, what is still open</h2>
+<p data-content-key="d2.p.17">The implemented functions were tested and validated, and the new control system makes experimental campaigns faster and safer, with monitoring of parameters and the possibility to intervene in case of anomalies.</p>
 <ul>
-<li><strong>Validated:</strong> MPS logic (PLCSIM), logging and export, HMI, notifications.</li>
-<li><strong>Not yet validated in the field:</strong> the automatic dilution logic.</li>
-<li><strong>Limitation:</strong> the AVS-47 temperature cannot be read over RS-232.</li>
-<li><strong>Prepared, not wired:</strong> the instrument safety relays.</li>
-<li><strong>Future:</strong> spare I/O signals and rack space were left on purpose for extensions.</li>
+<li data-content-key="d2.li.12"><strong>Validated:</strong> MPS logic (PLCSIM), logging and export, HMI, notifications.</li>
+<li data-content-key="d2.li.13"><strong>Not yet validated in the field:</strong> the automatic dilution logic.</li>
+<li data-content-key="d2.li.14"><strong>Limitation:</strong> the AVS-47 temperature cannot be read over RS-232.</li>
+<li data-content-key="d2.li.15"><strong>Prepared, not wired:</strong> the instrument safety relays.</li>
+<li data-content-key="d2.li.16"><strong>Future:</strong> spare I/O signals and rack space were left on purpose for extensions.</li>
 </ul>
-<div class="callout">What I took from it: an industrial-grade design flow — specifications, I/O list, electrical and mechanical design, PLC software, HMI, validation — applied to a scientific instrument where failure is expensive.</div>
+<div data-content-key="d2.div.06" class="callout">What I took from it: an industrial-grade design flow — specifications, I/O list, electrical and mechanical design, PLC software, HMI, validation — applied to a scientific instrument where failure is expensive.</div>
 
-<p><a class="full" href="https://thesis.unipd.it/handle/20.500.12608/69315" target="_blank" rel="noopener">Download the full master’s thesis (University of Padua thesis archive) →</a></p>
+<p data-content-key="d2.p.18"><a class="full" href="https://thesis.unipd.it/handle/20.500.12608/69315" target="_blank" rel="noopener">Download the full master’s thesis (University of Padua thesis archive) →</a></p>
 
-<p class="source-note">Source: master’s thesis “Progettazione, sviluppo e test del sistema di controllo di una stazione di caratterizzazione per amplificatori TWPA” (translated and condensed). Figures are taken from the thesis PDF.</p>
+<p data-content-key="d2.p.19" class="source-note">Source: master’s thesis “Progettazione, sviluppo e test del sistema di controllo di una stazione di caratterizzazione per amplificatori TWPA” (translated and condensed). Figures are taken from the thesis PDF.</p>
 </div>
       </section>
 
@@ -445,76 +450,76 @@ Photos and details will follow.</p>
         <div class="detail-content r290">
           <div class="r-head">
             <div class="r-head-text">
-            <p class="eyebrow">Projects · Daikin Applied Europe · Nov 2024 — Jun 2026</p>
-          <h2 id="detail-3-title">VFD for heatpump Design &amp; Testing</h2>
-          <p class="lede">Design and validation of the Variable Frequency Drive (VFD) and the electrical panel of the Daikin Applied R290 Small Inverter Chiller (EWYK-CZ). My role: design leader of the project, and hardware test &amp; design engineer.</p>
-          <div class="tag-row"><span>VFD design &amp; testing</span><span>Standards compliance</span><span>Test automation</span><span>Electrical panel</span><span>Hardware validation</span><span>R290 safety</span></div>
+            <p data-content-key="d3.p.01" class="eyebrow">Projects · Daikin Applied Europe · Nov 2024 — Jun 2026</p>
+          <h2 data-content-key="d3.h2.01" id="detail-3-title">VFD for heatpump Design &amp; Testing</h2>
+          <p data-content-key="d3.p.02" class="lede">Design and validation of the Variable Frequency Drive (VFD) and the electrical panel of the Daikin Applied R290 Small Inverter Chiller (EWYK-CZ). My role: design leader of the project, and hardware test &amp; design engineer.</p>
+          <div data-content-key="d3.div.01" class="tag-row"><span>VFD design &amp; testing</span><span>Standards compliance</span><span>Test automation</span><span>Electrical panel</span><span>Hardware validation</span><span>R290 safety</span></div>
             </div>
-            <figure class="hero-photo"><img alt="Open electrical panel of the R290 chiller" src="img/daikin/quadro-aperto.jpg"><figcaption>Open electrical panel of the EWA(Y)K-CZ. Frame from the official Daikin video. © Daikin.</figcaption></figure>
+            <figure class="hero-photo"><img data-content-attr="alt:d3.alt.01" alt="Open electrical panel of the R290 chiller" src="img/daikin/quadro-aperto.jpg"><figcaption data-content-key="d3.cap.01">Open electrical panel of the EWA(Y)K-CZ. Frame from the official Daikin video. © Daikin.</figcaption></figure>
           </div>
 
-          <nav class="toc" aria-label="Sections"><a href="#d-s1">1 The project</a><a href="#d-s2">2 Objectives</a><a href="#d-s3">3 Concept to production</a><a href="#d-s4">4 Scope</a><a href="#d-s5">5 Contribution</a><a href="#d-s6">6 Results</a><a href="#d-s7">7 The chiller</a></nav>
+          <nav data-content-attr="aria-label:d1.aria.01" class="toc" aria-label="Sections"><a data-content-key="d3.a.01" href="#d-s1">1 The project</a><a data-content-key="d3.a.02" href="#d-s2">2 Objectives</a><a data-content-key="d3.a.03" href="#d-s3">3 Concept to production</a><a data-content-key="d3.a.04" href="#d-s4">4 Scope</a><a data-content-key="d3.a.05" href="#d-s5">5 Contribution</a><a data-content-key="d3.a.06" href="#d-s6">6 Results</a><a data-content-key="d3.a.07" href="#d-s7">7 The chiller</a></nav>
 
           <div class="r-facts">
-            <div class="r-fact"><b>Chiller</b>R290 Small Inverter Chiller (EWYK-CZ)</div>
-            <div class="r-fact"><b>Company</b>Daikin Applied Europe</div>
-            <div class="r-fact"><b>My scope</b>VFD and electrical panel</div>
-            <div class="r-fact"><b>My role</b>Design leader · Hardware test &amp; design engineer</div>
+            <div data-content-key="d3.div.02" class="r-fact"><b>Chiller</b>R290 Small Inverter Chiller (EWYK-CZ)</div>
+            <div data-content-key="d3.div.03" class="r-fact"><b>Company</b>Daikin Applied Europe</div>
+            <div data-content-key="d3.div.04" class="r-fact"><b>My scope</b>VFD and electrical panel</div>
+            <div data-content-key="d3.div.05" class="r-fact"><b>My role</b>Design leader · Hardware test &amp; design engineer</div>
           </div>
 
-          <h2 id="d-s1"><span>01 · THE PROJECT</span>The electronics behind a natural-refrigerant chiller</h2>
-          <p>The R290 Small Inverter Chiller (EWYK-CZ) is a compact air-cooled chiller and heat pump from the new Daikin Applied R290 range, with a dedicated Safety Shield concept for the natural refrigerant. My work covers its electrical heart, not the whole machine: the VFD that controls the compressor, the electrical panel that hosts it, and the test process that proves both.</p>
-          <figure class="inline-photo"><img alt="Daikin R290 air-cooled units installed on a rooftop" src="https://www.daikin-ce.com/en_us/press-releases/2026/r-290-applied-heat-pumps/_jcr_content/root/main_container/content_container/simple_container/twocolumncontainer_9/column-container-2/image.coreimg.jpeg/1773045151852/ewa-y-k-cz-rooftop-800x600.jpeg" onerror="this.closest('figure').hidden=true"><figcaption>EWA(Y)K-CZ on a rooftop. © Daikin.</figcaption></figure>
+          <h2 data-content-key="d3.h2.02" id="d-s1"><span>01 · THE PROJECT</span>The electronics behind a natural-refrigerant chiller</h2>
+          <p data-content-key="d3.p.03">The R290 Small Inverter Chiller (EWYK-CZ) is a compact air-cooled chiller and heat pump from the new Daikin Applied R290 range, with a dedicated Safety Shield concept for the natural refrigerant. My work covers its electrical heart, not the whole machine: the VFD that controls the compressor, the electrical panel that hosts it, and the test process that proves both.</p>
+          <figure class="inline-photo"><img data-content-attr="alt:d3.alt.02" alt="Daikin R290 air-cooled units installed on a rooftop" src="https://www.daikin-ce.com/en_us/press-releases/2026/r-290-applied-heat-pumps/_jcr_content/root/main_container/content_container/simple_container/twocolumncontainer_9/column-container-2/image.coreimg.jpeg/1773045151852/ewa-y-k-cz-rooftop-800x600.jpeg" onerror="this.closest('figure').hidden=true"><figcaption data-content-key="d3.cap.02">EWA(Y)K-CZ on a rooftop. © Daikin.</figcaption></figure>
 
-          <h2 id="d-s2"><span>02 · OBJECTIVES</span>What the project has to deliver</h2>
+          <h2 data-content-key="d3.h2.03" id="d-s2"><span>02 · OBJECTIVES</span>What the project has to deliver</h2>
           <ul>
-            <li>Develop and validate the inverter drive and the electrical panel as one system.</li>
-            <li>Define a repeatable test process: functional, electrical and safety checks on every unit.</li>
-            <li>Plan and run the tests needed to certify the product against the applicable safety, EMC and protection-degree standards.</li>
-            <li>Prepare documentation and test equipment for the transition to series production.</li>
+            <li data-content-key="d3.li.01">Develop and validate the inverter drive and the electrical panel as one system.</li>
+            <li data-content-key="d3.li.02">Define a repeatable test process: functional, electrical and safety checks on every unit.</li>
+            <li data-content-key="d3.li.03">Plan and run the tests needed to certify the product against the applicable safety, EMC and protection-degree standards.</li>
+            <li data-content-key="d3.li.04">Prepare documentation and test equipment for the transition to series production.</li>
           </ul>
 
-          <h2 id="d-s3"><span>03 · FROM CONCEPT TO PRODUCTION</span>How the work progressed</h2>
+          <h2 data-content-key="d3.h2.04" id="d-s3"><span>03 · FROM CONCEPT TO PRODUCTION</span>How the work progressed</h2>
           <ol class="phases">
-            <li><strong>Concept</strong><span>Requirements, applications and first evaluation of the drive and panel solution.</span></li>
-            <li><strong>Prototype</strong><span>Design and build of the drive and panel prototypes, with the first test plans.</span></li>
-            <li><strong>Validation</strong><span>Testing of panel and drive, test bench development and certification tests against the reference standards.</span></li>
-                      <li><strong>Production</strong><span>Transfer to series production: panel assembly, end-of-line test process and production documentation.</span></li>
+            <li data-content-key="d3.li.05"><strong>Concept</strong><span>Requirements, applications and first evaluation of the drive and panel solution.</span></li>
+            <li data-content-key="d3.li.06"><strong>Prototype</strong><span>Design and build of the drive and panel prototypes, with the first test plans.</span></li>
+            <li data-content-key="d3.li.07"><strong>Validation</strong><span>Testing of panel and drive, test bench development and certification tests against the reference standards.</span></li>
+                      <li data-content-key="d3.li.08"><strong>Production</strong><span>Transfer to series production: panel assembly, end-of-line test process and production documentation.</span></li>
           </ol>
 
-          <h2 id="d-s4"><span>04 · SCOPE OF WORK</span>What I worked on</h2>
+          <h2 data-content-key="d3.h2.05" id="d-s4"><span>04 · SCOPE OF WORK</span>What I worked on</h2>
           <ul class="roles">
-            <li class="me">VFD for the heat pump<em>Design &amp; testing</em></li>
-            <li>Electrical panel<em>Design &amp; manufacturing</em></li>
-            <li>Automated test bench<em>Hardware &amp; software</em></li>
-            <li>Test plan &amp; certification<em>Safety · EMC · IP degree</em></li>
-            <li>Project management<em>Coordination with stakeholders</em></li>
-            <li>Technical documentation<em>Technical specifications</em></li>
+            <li data-content-key="d3.li.09" class="me">VFD for the heat pump<em>Design &amp; testing</em></li>
+            <li data-content-key="d3.li.10">Electrical panel<em>Design &amp; manufacturing</em></li>
+            <li data-content-key="d3.li.11">Automated test bench<em>Hardware &amp; software</em></li>
+            <li data-content-key="d3.li.12">Test plan &amp; certification<em>Safety · EMC · IP degree</em></li>
+            <li data-content-key="d3.li.13">Project management<em>Coordination with stakeholders</em></li>
+            <li data-content-key="d3.li.14">Technical documentation<em>Technical specifications</em></li>
           </ul>
 
-          <h2 id="d-s5"><span>05 · MY CONTRIBUTION</span>From design to test bench</h2>
+          <h2 data-content-key="d3.h2.06" id="d-s5"><span>05 · MY CONTRIBUTION</span>From design to test bench</h2>
           <ul>
-            <li>Design leader of the project: coordinated the design of the VFD and the electrical panel, together with partners and suppliers.</li>
-            <li>Took part in the hardware design and in the testing of the panel and the drive, and followed the manufacturing of the electrical panel.</li>
-            <li>Defined the test plan to reach certification against IEC 61800-5-1 (electrical safety), IEC 61800-3 (EMC) and IEC 60529 (IP degree of protection).</li>
-            <li>Prepared the test plan for the panels and kept the electrical schematics aligned with design changes.</li>
-            <li>Developed test software for the automated bench, with operator confirmation steps for the checks that need a person.</li>
-            <li>Managed the project and kept stakeholders aligned with regular updates and shared decisions.</li>
-            <li>Wrote technical documentation and technical specifications for the drive and the panel.</li>
-            <li>Collected and sorted wiring and test defects, and sent recaps of decisions and actions.</li>
+            <li data-content-key="d3.li.15">Design leader of the project: coordinated the design of the VFD and the electrical panel, together with partners and suppliers.</li>
+            <li data-content-key="d3.li.16">Took part in the hardware design and in the testing of the panel and the drive, and followed the manufacturing of the electrical panel.</li>
+            <li data-content-key="d3.li.17">Defined the test plan to reach certification against IEC 61800-5-1 (electrical safety), IEC 61800-3 (EMC) and IEC 60529 (IP degree of protection).</li>
+            <li data-content-key="d3.li.18">Prepared the test plan for the panels and kept the electrical schematics aligned with design changes.</li>
+            <li data-content-key="d3.li.19">Developed test software for the automated bench, with operator confirmation steps for the checks that need a person.</li>
+            <li data-content-key="d3.li.20">Managed the project and kept stakeholders aligned with regular updates and shared decisions.</li>
+            <li data-content-key="d3.li.21">Wrote technical documentation and technical specifications for the drive and the panel.</li>
+            <li data-content-key="d3.li.22">Collected and sorted wiring and test defects, and sent recaps of decisions and actions.</li>
           </ul>
 
-          <h2 id="d-s6"><span>06 · RESULTS</span>What has been achieved</h2>
+          <h2 data-content-key="d3.h2.07" id="d-s6"><span>06 · RESULTS</span>What has been achieved</h2>
           <ul>
-            <li>The project progressed from concept to prototype and validation.</li>
-            <li>Test plans, technical documentation and an automated test bench defined and in use.</li>
-            <li>The electrical panel and the VFD were developed, manufactured and tested for the R290 chiller.</li>
+            <li data-content-key="d3.li.23">The project progressed from concept to prototype and validation.</li>
+            <li data-content-key="d3.li.24">Test plans, technical documentation and an automated test bench defined and in use.</li>
+            <li data-content-key="d3.li.25">The electrical panel and the VFD were developed, manufactured and tested for the R290 chiller.</li>
           </ul>
-          <p class="notice">Results are described at a high level: this page contains only general, non-confidential information.</p>
+          <p data-content-key="d3.p.04" class="notice">Results are described at a high level: this page contains only general, non-confidential information.</p>
 
-          <h2 id="d-s7"><span>07 · THE CHILLER</span>The product in a video from Daikin</h2>
-          <figure class="hero-video"><video controls autoplay muted loop playsinline preload="auto" poster="media/ewa-yk-cz-poster.jpg"><source src="media/ewa-yk-cz.webm" type="video/webm"><source src="media/ewa-yk-cz.mp4" type="video/mp4"></video><figcaption>Daikin EWA/YK-CZ — official video. Source: <a href="https://www.linkedin.com/posts/daikin-applied-europe_daikin-hvac-heatpump-activity-7477303009513918464-66a0">Daikin Applied Europe on LinkedIn</a>. © Daikin.</figcaption></figure>
-          <p class="notice">Sources: <a href="https://www.linkedin.com/posts/daikin-applied-europe_daikin-hvac-heatpump-activity-7477303009513918464-66a0">Daikin Applied Europe on LinkedIn</a> and <a href="https://www.daikin-ce.com/en_us/press-releases/2026/r-290-applied-heat-pumps.html">Daikin press release on the R290 Applied heat pumps</a>. Video and picture are official Daikin marketing material.</p>
+          <h2 data-content-key="d3.h2.08" id="d-s7"><span>07 · THE CHILLER</span>The product in a video from Daikin</h2>
+          <figure class="hero-video"><video controls autoplay muted loop playsinline preload="auto" poster="media/ewa-yk-cz-poster.jpg"><source src="media/ewa-yk-cz.webm" type="video/webm"><source src="media/ewa-yk-cz.mp4" type="video/mp4"></video><figcaption data-content-key="d3.cap.03">Daikin EWA/YK-CZ — official video. Source: <a href="https://www.linkedin.com/posts/daikin-applied-europe_daikin-hvac-heatpump-activity-7477303009513918464-66a0">Daikin Applied Europe on LinkedIn</a>. © Daikin.</figcaption></figure>
+          <p data-content-key="d3.p.05" class="notice">Sources: <a href="https://www.linkedin.com/posts/daikin-applied-europe_daikin-hvac-heatpump-activity-7477303009513918464-66a0">Daikin Applied Europe on LinkedIn</a> and <a href="https://www.daikin-ce.com/en_us/press-releases/2026/r-290-applied-heat-pumps.html">Daikin press release on the R290 Applied heat pumps</a>. Video and picture are official Daikin marketing material.</p>
         </div>
       </section>
 
@@ -526,19 +531,25 @@ Photos and details will follow.</p>
           <p class="section-intro lines" data-content-key="skills.intro">Skills are the foundations of my engineering profile: each category is an atom, each skill an electron, held together by tools, methods and real project experience.
 They keep growing through study, experimentation and responsibility.</p>
         </div>
-        <div class="core-skills">
+        <div class="core-skills atom-core">
           <p class="eyebrow" data-content-key="skills.core.eyebrow">Core strengths</p>
-          <ul class="core-list">
-            <li data-project="detail-3" tabindex="0" role="link" data-content-key="skills.core.1">Power electronics</li>
-            <li data-project="detail-3" tabindex="0" role="link" data-content-key="skills.core.2">Custom PCB design</li>
-            <li data-project="detail-3" tabindex="0" role="link" data-content-key="skills.core.3">Hardware validation</li>
-            <li data-project="detail-3" tabindex="0" role="link" data-content-key="skills.core.6">Thermal management and validation</li>
-            <li data-project="detail-2" tabindex="0" role="link" data-content-key="skills.core.4">PLC and real-time control</li>
-            <li data-project="detail-2" tabindex="0" role="link" data-content-key="skills.core.5">Python</li>
-          </ul>
-          <p class="core-hint" data-content-key="skills.hint">Select a skill to see where I used it.</p>
+          <div class="atom-layout">
+            <div class="atom-stage"><canvas id="atom-canvas" aria-hidden="true"></canvas></div>
+            <div class="atom-side">
+              <div class="atom-cap" id="atom-cap" aria-live="polite"><span class="atom-cap-name"></span> <button class="atom-open" type="button" data-project="detail-3" data-content-key="skills.core.open" hidden>See the related project →</button></div>
+              <ul class="core-list atom-list" id="atom-list">
+              <li data-atom-project="detail-3"><button type="button" aria-pressed="false"><span class="num" aria-hidden="true"></span><span data-content-key="skills.core.1">Power electronics</span></button></li>
+              <li data-atom-project="detail-2"><button type="button" aria-pressed="false"><span class="num" aria-hidden="true"></span><span data-content-key="skills.core.2">Electrical design</span></button></li>
+              <li data-atom-project="detail-3"><button type="button" aria-pressed="false"><span class="num" aria-hidden="true"></span><span data-content-key="skills.core.3">Hardware validation</span></button></li>
+              <li data-atom-project="detail-3"><button type="button" aria-pressed="false"><span class="num" aria-hidden="true"></span><span data-content-key="skills.core.6">Thermal management and validation</span></button></li>
+              <li data-atom-project="detail-2"><button type="button" aria-pressed="false"><span class="num" aria-hidden="true"></span><span data-content-key="skills.core.4">PLC and real-time control</span></button></li>
+              <li data-atom-project="detail-2"><button type="button" aria-pressed="false"><span class="num" aria-hidden="true"></span><span data-content-key="skills.core.5">Python</span></button></li>
+              </ul>
+              <p class="core-hint" data-content-key="skills.hint">Select a skill to see where I used it.</p>
+            </div>
+          </div>
         </div>
-        <div class="skill-groups" role="group" aria-label="Skills molecule: each category is an atom and each listed skill is an electron">
+        <div data-content-attr="aria-label:skills.aria.01" class="skill-groups" role="group" aria-label="Skills molecule: each category is an atom and each listed skill is an electron">
           <section class="skill-group">
             <h3 data-content-key="skills.engineering.title">Engineering</h3>
             <ul class="skill-electrons">
@@ -674,7 +685,12 @@ The pond is a small engineering project: I work on it with the turtles’ enviro
       <span data-content-key="footer.caption">Engineering portfolio · Draft preview · Built with AI-assisted coding</span>
       <button class="footer-home" type="button" data-panel="home"><span data-content-key="footer.home">Back to Home</span> ↑</button>
     </footer>
+    <script src="i18n-data.js"></script>
     <script>
+      // Lingua: dizionario della lingua attiva (EN come base, IT sovrascrive); t() restituisce il testo o il fallback inglese
+      const i18n = { lang: "en", dict: {} };
+      const t = (key, fallback) => (typeof i18n.dict[key] === "string" ? i18n.dict[key] : fallback);
+
       const savedTheme = localStorage.getItem("portfolio-theme");
       const preferredTheme = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
       const initialTheme = savedTheme || preferredTheme;
@@ -684,7 +700,7 @@ The pond is a small engineering project: I work on it with the turtles’ enviro
       function updateThemeControl() {
         const isLight = document.body.dataset.theme === "light";
         themeToggle.setAttribute("aria-pressed", String(isLight));
-        themeToggle.setAttribute("aria-label", isLight ? "Switch to dark theme" : "Switch to light theme");
+        themeToggle.setAttribute("aria-label", isLight ? t("ui.theme.toDark", "Switch to dark theme") : t("ui.theme.toLight", "Switch to light theme"));
       }
       updateThemeControl();
       themeToggle.addEventListener("click", () => {
@@ -697,10 +713,13 @@ The pond is a small engineering project: I work on it with the turtles’ enviro
       const today = new Date();
       const pad = (value) => String(value).padStart(2, "0");
       const datedName = `CV_${today.getFullYear()}${pad(today.getMonth() + 1)}${pad(today.getDate())}_AlverdiMattia.pdf`;
-      document.querySelectorAll(".cv-download").forEach((link) => {
-        link.download = datedName;
-        link.setAttribute("aria-label", `Download ${datedName}`);
-      });
+      function updateDownloadLinks() {
+        document.querySelectorAll(".cv-download").forEach((link) => {
+          link.download = datedName;
+          link.setAttribute("aria-label", t("ui.download.aria", "Download {name}").replace("{name}", datedName));
+        });
+      }
+      updateDownloadLinks();
 
       const panels = [...document.querySelectorAll("[data-panel-view]")];
       const triggers = [...document.querySelectorAll("[data-panel]")];
@@ -709,11 +728,13 @@ The pond is a small engineering project: I work on it with the turtles’ enviro
       let activePanel = "home";
       let transitionToken = 0;
       const originLabels = { timeline: "← Timeline", skills: "← Skills", education: "← Education", projects: "← Projects", home: "← Projects" };
+      const originKeys = { timeline: "back.origin.timeline", skills: "back.origin.skills", education: "back.origin.education", projects: "back.origin.projects" };
 
-      function showPanel(id, direction = "forward", remember = true) {
+      function showPanel(id, direction = "forward", remember = true, push = true) {
         const nextPanel = panels.find((panel) => panel.dataset.panelView === id);
         if (!nextPanel || id === activePanel) return;
         if (remember) panelHistory.push(id);
+        if (push) history.pushState({ panel: id }, "", "#" + id);
 
         const previousPanel = panels.find((panel) => panel.dataset.panelView === activePanel);
         // Il dettaglio di un progetto torna alla pagina da cui è stato aperto (Timeline, Skills, Education o Projects)
@@ -721,7 +742,8 @@ The pond is a small engineering project: I work on it with the turtles’ enviro
           const origin = originLabels[activePanel] && activePanel !== "home" ? activePanel : "projects";
           const backButton = nextPanel.querySelector("[data-back]");
           backButton.dataset.back = origin;
-          backButton.textContent = originLabels[origin];
+          backButton.dataset.contentKey = originKeys[origin];
+          backButton.textContent = t(originKeys[origin], originLabels[origin]);
         }
         previousPanel.hidden = true;
         previousPanel.classList.remove("is-active", "enter-from-left", "enter-from-right");
@@ -777,6 +799,18 @@ The pond is a small engineering project: I work on it with the turtles’ enviro
         });
       });
 
+      // History API: il tasto Indietro dello smartphone torna al pannello precedente senza uscire dal sito
+      history.replaceState({ panel: "home" }, "", "#home");
+      window.addEventListener("popstate", (event) => {
+        const id = (event.state && event.state.panel) || location.hash.slice(1) || "home";
+        while (panelHistory.length > 1 && panelHistory[panelHistory.length - 1] !== activePanel) panelHistory.pop();
+        if (panelHistory.length > 1) panelHistory.pop();
+        if (panelHistory[panelHistory.length - 1] !== id) panelHistory.push(id);
+        showPanel(id, "back", false, false);
+      });
+      const initialHash = location.hash.slice(1);
+      if (initialHash && initialHash !== "home") showPanel(initialHash, "forward", true, true);
+
       document.querySelectorAll(".cert-chip").forEach((chip) => {
         chip.addEventListener("click", () => {
           const detail = document.getElementById(chip.getAttribute("aria-controls"));
@@ -793,7 +827,7 @@ The pond is a small engineering project: I work on it with the turtles’ enviro
       document.querySelectorAll("[data-project]").forEach((skill) => {
         skill.setAttribute("tabindex", "0");
         skill.setAttribute("role", "link");
-        skill.setAttribute("title", "See the related project");
+        skill.setAttribute("title", t("ui.skill.related", "See the related project"));
         const open = () => showPanel(skill.dataset.project, "forward");
         skill.addEventListener("click", open);
         skill.addEventListener("keydown", (event) => {
@@ -804,19 +838,82 @@ The pond is a small engineering project: I work on it with the turtles’ enviro
         });
       });
 
-      async function loadContent() {
+      const LANGS = ["it", "en"];
+      const contentCache = {};
+      async function fetchContent(lang) {
+        if (contentCache[lang]) return contentCache[lang];
         try {
-          const response = await fetch("source/content/content.json");
-          if (!response.ok) return;
-          const content = await response.json();
-          document.querySelectorAll("[data-content-key]").forEach((element) => {
-            const value = content[element.dataset.contentKey];
-            if (typeof value === "string") element.textContent = value;
-          });
-        } catch {
-          // Keep the HTML copy visible when fetch is unavailable, including file:// previews.
+          const response = await fetch(lang === "en" ? "source/content/content.json" : `source/content/content.${lang}.json`);
+          if (!response.ok) throw new Error(`content ${lang}`);
+          contentCache[lang] = await response.json();
+        } catch (error) {
+          // file:// o rete assente: usa i JSON incorporati in i18n-data.js
+          if (!window.__I18N__ || !window.__I18N__[lang]) throw error;
+          contentCache[lang] = window.__I18N__[lang];
         }
+        return contentCache[lang];
       }
+
+      function applyContent() {
+        document.querySelectorAll("[data-content-key]").forEach((element) => {
+          const value = i18n.dict[element.dataset.contentKey];
+          if (typeof value !== "string") return;
+          if (/[<&]/.test(value)) element.innerHTML = value;
+          else element.textContent = value;
+        });
+        document.querySelectorAll("[data-content-attr]").forEach((element) => {
+          element.dataset.contentAttr.split(/\s+/).forEach((pair) => {
+            const cut = pair.indexOf(":");
+            const value = i18n.dict[pair.slice(cut + 1)];
+            if (cut > 0 && typeof value === "string") element.setAttribute(pair.slice(0, cut), value);
+          });
+        });
+        document.querySelectorAll("[data-project]").forEach((skill) => skill.setAttribute("title", t("ui.skill.related", "See the related project")));
+        updateThemeControl();
+        updateDownloadLinks();
+        const description = document.querySelector('meta[name="description"]');
+        if (description) description.setAttribute("content", t("meta.description", description.getAttribute("content")));
+        const heading = document.querySelector(`[data-panel-view="${activePanel}"]`)?.querySelector("h1, h2");
+        document.title = activePanel === "home" || !heading ? t("meta.title", document.title) : `${heading.textContent.trim()} — Mattia Alverdi`;
+      }
+
+      // Tasto lingua unico: mostra la lingua verso cui si passa e alterna al click
+      const langToggle = document.getElementById("lang-toggle");
+      function renderLangSwitch() {
+        if (!langToggle) return;
+        const target = i18n.lang === "it" ? "en" : "it";
+        langToggle.querySelector(".lang-code").textContent = target.toUpperCase();
+        langToggle.dataset.lang = target;
+        langToggle.lang = i18n.lang;
+        langToggle.setAttribute("aria-label", t("ui.lang.switch", target === "it" ? "Switch to Italian" : "Passa all'inglese"));
+      }
+      if (langToggle) langToggle.addEventListener("click", () => setLang(langToggle.dataset.lang || (i18n.lang === "it" ? "en" : "it")));
+
+      async function setLang(lang, persist = true) {
+        try {
+          const base = await fetchContent("en");
+          const extra = lang === "en" ? {} : await fetchContent(lang);
+          i18n.dict = { ...base, ...extra };
+          i18n.lang = lang;
+        } catch (error) {
+          console.warn("Traduzione non caricata:", error);
+          renderLangSwitch();
+          return;
+        }
+        if (persist) localStorage.setItem("portfolio-lang", lang);
+        document.documentElement.lang = lang;
+        applyContent();
+        renderLangSwitch();
+        drawMetro();
+        document.dispatchEvent(new Event("langchange"));
+      }
+
+      function initialLang() {
+        const saved = localStorage.getItem("portfolio-lang");
+        if (LANGS.includes(saved)) return saved;
+        return (navigator.language || "").toLowerCase().startsWith("it") ? "it" : "en";
+      }
+      renderLangSwitch();
 
       const metro = document.getElementById("metro");
       const metroSvg = document.getElementById("metro-svg");
@@ -876,7 +973,7 @@ The pond is a small engineering project: I work on it with the turtles’ enviro
         const mid = (covidTop + covidBottom) / 2;
         const label = svgNode("text", { x: x[0] + 16, y: mid, class: "metro-covid-label", transform: `rotate(-90 ${x[0] + 16} ${mid})`, "text-anchor": "middle" }, g);
         label.textContent = "COVID-19";
-        svgNode("title", {}, label).textContent = "COVID-19 · state of emergency in Italy, 31 Jan 2020 — 31 Mar 2022 (2 years, 2 months)";
+        svgNode("title", {}, label).textContent = t("timeline.covid.title", "COVID-19 · state of emergency in Italy, 31 Jan 2020 — 31 Mar 2022 (2 years, 2 months)");
 
         metroBranches.forEach((branch) => {
           const bx = x[branch.lane];
@@ -922,7 +1019,9 @@ The pond is a small engineering project: I work on it with the turtles’ enviro
       window.addEventListener("resize", drawMetro);
       if (document.fonts) document.fonts.ready.then(drawMetro);
 
-      loadContent().then(drawMetro);
+      setLang(initialLang(), false);
     </script>
-  </body>
+  <script src="atom.js" defer></script>
+  <script src="atom-mini.js" defer></script>
+</body>
 </html>

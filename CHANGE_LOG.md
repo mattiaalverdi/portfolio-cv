@@ -1,5 +1,41 @@
 # CHANGE LOG — NewCVStructure
 
+## Iterazione 31 — 2027-01-01 (q2: atomi animati nelle card skill, PCB -> Electrical design)
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| CREA | `src/atom-mini.js` | Canvas animato (flusso magnetico) per ogni `.skill-group`, una rAF, pausa se Skills nascosto, frame fisso con reduced-motion. |
+| MOD | `src/atom.css` | Ellissi CSS nascoste, `.mini-atom` 2.4rem (-30%); `.atom-stage` max 364 px (-30%). |
+| MOD | `src/atom.js` | Colore core 2 lime al posto dell'arancio. |
+| MOD | `src/index.html` | Core 2 = Electrical design -> detail-2; script atom-mini.js. |
+| MOD | `src/source/content/content.json`, `content.it.json` | `skills.core.2` Electrical design / Progettazione elettrica. |
+| MOD | `src/i18n-data.js` | Rigenerato dai JSON. |
+
+## Iterazione 30 — 2027-01-01 (q2: Projects a 3 colonne, tasto lingua unico)
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| MOD | `src/index.html` | `#lang-switch` sostituito da `<button id="lang-toggle" class="theme-toggle lang-toggle">`; `renderLangSwitch` e click a tasto unico; `fetchContent` con fallback `window.__I18N__`; include `i18n-data.js`. |
+| MOD | `src/styles.css` | `.project-list` a 3 colonne (1 sotto 800 px), immagini 16/9 contain; `.lang-toggle` al posto di `.lang-switch`. |
+| MOD | `src/source/content/content.json`, `content.it.json` | Nuova chiave `ui.lang.switch`. |
+| CREA | `src/i18n-data.js`, `src/tools/build-i18n-data.py` | Fallback per file:// generato dai due JSON. |
+
+## Iterazione 29 — 2027-01-01 (q1.2, beta 1.2.3 sito)
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| MOD | `src/index.html` | Header: tema fuori da nav, `#lang-switch`; card-cta nei progetti; History API in `showPanel`; Karate; BETA 1.2.3. |
+| MOD | `src/styles.css` | Projects 1 colonna, immagini 16/9 contain, tag con "•", pulsanti senza contorno oro, header 2 righe su smartphone, blocco "mobile 1.2.3" (fix VFD heatpump). |
+| MOD | `src/source/content/content.json` | `hero.cert.karate.detail`, `beta.label` 1.2.3, nuova chiave `projects.view`. |
+
+## Iterazione 28 — 2027-01-01 (q1.2, traduzione IT)
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| MOD | `src/index.html` | ~300 data-content-key/attr aggiunte; JS i18n (t, setLang, selettore IT/EN in #lang-switch, localStorage, langchange). |
+| MOD | `src/source/content/content.json` | Chiavi EN estese a 562 (dettagli progetto, timeline, footer, aria/alt, meta, ui). |
+| CREA | `src/source/content/content.it.json` | Traduzione italiana, stesse chiavi (da validare dal PM). |
+
 ## Iterazione 27 — 2026-12-29
 
 | Azione | File / Percorso | Note |
@@ -266,3 +302,4 @@
 | MOD | `02 - output/site-prototype/index.html` | Convertita la pagina in pannelli navigabili (Home, Timeline, Projects, Education, Skills, Personal, Connect), con dettagli dedicati per tesi e progetto Daikin. Aggiunti COVID, timeline aggiornata, riquadro Languages e beta 1.1.3. |
 | MOD | `02 - output/site-prototype/styles.css` | Aggiunte transizioni laterali, navigazione responsive, zoom delle schede timeline e supporto reduced-motion. |
 | MOD | `02 - output/site-prototype/README.md` | Aggiornata la descrizione del prototipo e delle sezioni disponibili. |
+

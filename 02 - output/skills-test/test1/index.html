@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skills — prova test1 (atomo 6b integrato)</title>
+<link rel="stylesheet" href="../../../src/styles.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-theme="dark">
+<header class="site-header test-bar">
+  <span class="wordmark">Mattia Alverdi · prova Skills test1</span>
+  <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch to light theme" aria-pressed="false"><span aria-hidden="true">◐</span><span class="theme-text">Theme</span></button>
+</header>
+<main id="main" class="panel-stack">
+<section class="section-shell section-block skills-section panel is-active" id="skills" aria-labelledby="skills-title">
+  <div class="section-heading">
+    <p class="eyebrow">05 / Toolkit</p>
+    <h2 id="skills-title"><span>Tools for making</span><br><span>systems work.</span></h2>
+    <p class="section-intro lines">Skills are the foundations of my engineering profile: each category is an atom, each skill an electron, held together by tools, methods and real project experience.
+They keep growing through study, experimentation and responsibility.</p>
+  </div>
+
+  <div class="atom-core">
+    <p class="eyebrow">Core strengths</p>
+    <div class="atom-layout">
+      <div>
+        <div class="atom-stage"><canvas id="cv" width="840" height="840" role="img" aria-label="Atom with 6 electrons, one for each core skill"></canvas></div>
+        <div class="atom-cap" id="cap" aria-live="polite">Select an electron<small>6 electrons = 6 core skills</small></div>
+      </div>
+      <div class="atom-side">
+        <ul class="atom-list" id="list"></ul>
+        <div class="atom-tools"><button id="auto" type="button" aria-pressed="false">▶ Auto demo</button></div>
+        <p class="core-hint">Select a skill (or an electron) to see it highlighted. Tap again to lock it.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="skill-groups" role="group" aria-label="Skills molecule: each category is an atom and each listed skill is an electron">
+    <section class="skill-group">
+      <h3>Engineering</h3>
+      <ul class="skill-electrons">
+        <li>Power electronics</li>
+        <li>Variable Frequency Drive (VFD) systems</li>
+        <li>Hardware design</li>
+        <li>Electrical design</li>
+        <li>Test benches</li>
+        <li>Electrical drives</li>
+      </ul>
+    </section>
+    <section class="skill-group">
+      <h3>Validation &amp; control</h3>
+      <ul class="skill-electrons">
+        <li>Instrumentation</li>
+        <li>Functional testing</li>
+        <li>Thermal performance</li>
+        <li>Programmable Logic Controller (PLC)</li>
+        <li>Real-time control</li>
+      </ul>
+    </section>
+    <section class="skill-group">
+      <h3>Software &amp; data</h3>
+      <ul class="skill-electrons">
+        <li>Python</li>
+        <li>C++</li>
+        <li>MATLAB</li>
+        <li>Simulink</li>
+        <li>TIA Portal</li>
+        <li>WinCC</li>
+        <li>GitHub</li>
+      </ul>
+    </section>
+    <section class="skill-group">
+      <h3>Project delivery</h3>
+      <ul class="skill-electrons">
+        <li>Requirements analysis</li>
+        <li>Design reviews</li>
+        <li>Planning</li>
+        <li>Cross-functional coordination</li>
+        <li>Technical communication</li>
+      </ul>
+    </section>
+    <section class="skill-group">
+      <h3>AI-assisted development</h3>
+      <ul class="skill-electrons">
+        <li>AI-assisted coding (vibe coding)</li>
+        <li>Prompt design</li>
+        <li>Reviewing and testing generated code</li>
+        <li>GitHub Pages delivery</li>
+      </ul>
+    </section>
+  </div>
+
+  <aside class="language-card atom-card" aria-labelledby="languages-title">
+    <p class="eyebrow">Languages</p><h3 id="languages-title">Communicate across teams.</h3>
+    <ul class="language-list"><li><span>Italian</span><strong>C1</strong></li><li><span>English</span><strong>B2</strong></li><li><span>French</span><strong>A1</strong></li></ul>
+    <p class="language-caption">Levels as reported in the CV; Common European Framework of Reference for Languages (CEFR).</p>
+  </aside>
+</section>
+</main>
+
+<script>
+const savedTheme=localStorage.getItem("portfolio-theme");
+document.body.dataset.theme=/light/.test(location.hash)?"light":(savedTheme||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));
+const themeToggle=document.getElementById("theme-toggle");
+const updTheme=()=>{const l=document.body.dataset.theme==="light";themeToggle.setAttribute("aria-pressed",String(l));themeToggle.setAttribute("aria-label",l?"Switch to dark theme":"Switch to light theme")};
+updTheme();
+
+/* Atomo 6b: stesse skill, effetti E6-1…E6-6 (il nome dell'effetto NON e' mostrato sul canvas) */
+const SK=[
+ {n:"Power electronics",dk:"#22d3ee",lt:"#0e7490"},
+ {n:"Custom PCB design",dk:"#ff8a1f",lt:"#c2410c"},
+ {n:"Hardware validation",dk:"#ff4d4d",lt:"#b91c1c"},
+ {n:"PLC and real-time control",dk:"#b56cff",lt:"#6d28d9"},
+ {n:"Python",dk:"#4f7cff",lt:"#1d4ed8"},
+ {n:"Thermal management and validation",dk:"#ff4fd8",lt:"#be185d"}];
+const N=SK.length,W=420,cv=document.getElementById("cv"),c=cv.getContext("2d");c.scale(cv.width/W,cv.width/W);
+const body=document.body,cap=document.getElementById("cap"),list=document.getElementById("list"),autoBtn=document.getElementById("auto");
+const isLight=()=>body.dataset.theme==="light";
+const css=n=>getComputedStyle(body).getPropertyValue(n).trim();
+const rgba=(h,a)=>{const n=parseInt(h.slice(1),16);return `rgba(${n>>16},${n>>8&255},${n&255},${a})`};
+const col=i=>isLight()?SK[i].lt:SK[i].dk;
+list.innerHTML=SK.map((s,i)=>`<li><button type="button" data-i="${i}" aria-pressed="false" style="--c:${s.dk}"><span class="num">${i+1}</span><span>${s.n}</span></button></li>`).join("");
+let sel=-1,locked=false,hit=[],ang=0,t=0,auto=false,autoT=0;
+const trail=[];
+const setSel=(i,lock)=>{if(i!==sel)trail.length=0;sel=i;if(lock!==undefined)locked=lock;
+ list.querySelectorAll("button").forEach((b,k)=>{b.classList.toggle("on",k===i);b.setAttribute("aria-pressed",String(k===i));b.style.setProperty("--c",col(k))});
+ cap.innerHTML=i<0?"Select an electron<small>6 electrons = 6 core skills</small>":`<span style="color:${col(i)}">${i+1}/${N} · ${SK[i].n}</span>`};
+const stopAuto=()=>{auto=false;autoBtn.classList.remove("on");autoBtn.setAttribute("aria-pressed","false")};
+list.querySelectorAll("button").forEach((b,k)=>{b.onmouseenter=()=>{if(!locked&&!auto)setSel(k)};b.onfocus=()=>{if(!locked&&!auto)setSel(k)};b.onclick=()=>{stopAuto();const un=sel===k&&locked;setSel(un?-1:k,!un)}});
+autoBtn.onclick=()=>{auto=!auto;autoBtn.classList.toggle("on",auto);autoBtn.setAttribute("aria-pressed",String(auto));locked=false;autoT=0;if(!auto)setSel(-1)};
+const TILT=[.5,1.2,-.9],R0=150;
+function pos(i,k=1){const o=i%3,ph=Math.floor(i/3)*Math.PI+o*1.0+t*(1+o*.25),R=R0*k;
+ const x=R*Math.cos(ph),y=R*Math.sin(ph)*Math.cos(TILT[o]),z=R*Math.sin(ph)*Math.sin(TILT[o]);
+ const ca=Math.cos(ang),sa=Math.sin(ang),x2=x*ca+z*sa,z2=-x*sa+z*ca,p=500/(500+z2);return{x:210+x2*p,y:210+y*p,z:z2,s:p}}
+const pt=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left)*W/r.width,(e.clientY-r.top)*W/r.height]};
+const find=e=>{const[x,y]=pt(e);let b,bd=1e9;hit.forEach(h=>{const d=Math.hypot(h.x-x,h.y-y);if(d<h.r+14&&d<bd){bd=d;b=h}});return b};
+cv.onmousemove=e=>{if(locked||auto)return;const h=find(e);if(h)setSel(h.i)};
+cv.onclick=e=>{stopAuto();const h=find(e);if(h&&!(h.i===sel&&locked))setSel(h.i,true);else setSel(-1,false)};
+themeToggle.addEventListener("click",()=>{const n=isLight()?"dark":"light";body.dataset.theme=n;try{localStorage.setItem("portfolio-theme",n)}catch(e){}updTheme();setSel(sel)});
+function sphere(x,y,r,base,alpha=1){c.globalAlpha=alpha;const g=c.createRadialGradient(x-r*.35,y-r*.35,r*.1,x,y,r);g.addColorStop(0,"#fff");g.addColorStop(.45,base);g.addColorStop(1,rgba(base,.55));c.fillStyle=g;c.beginPath();c.arc(x,y,r,0,7);c.fill();c.globalAlpha=1}
+function nucleus(){if(!isLight()){c.fillStyle=css("--milestone");c.beginPath();c.arc(210,210,16,0,7);c.fill();return}
+ const P=[[0,0,"#c0392b"],[10,-4,"#9aa3ad"],[-9,-6,"#c0392b"],[-5,9,"#9aa3ad"],[8,8,"#c0392b"],[-12,5,"#9aa3ad"],[2,-12,"#9aa3ad"]];
+ P.forEach(([dx,dy,b])=>sphere(210+dx*1.5,210+dy*1.5,13,b))}
+const FX=[
+ function cometa(e,cl){trail.push([e.x,e.y]);if(trail.length>46)trail.shift();
+  trail.forEach(([x,y],j)=>{const u=j/trail.length;c.fillStyle=rgba(cl,.55*u);c.beginPath();c.arc(x,y,2+9*u*e.s,0,7);c.fill()});
+  const g=c.createRadialGradient(e.x,e.y,0,e.x,e.y,32*e.s);g.addColorStop(0,rgba(cl,.6));g.addColorStop(1,rgba(cl,0));c.fillStyle=g;c.beginPath();c.arc(e.x,e.y,32*e.s,0,7);c.fill();return 14*e.s},
+ function onda(e,cl,rt){for(let j=0;j<3;j++){const u=((rt*.8+j/3)%1);c.strokeStyle=rgba(cl,(1-u)*.9);c.lineWidth=3*(1-u)+.6;c.beginPath();c.arc(e.x,e.y,8+u*72*e.s,0,7);c.stroke()}
+  c.fillStyle=rgba(cl,.18);c.beginPath();c.arc(e.x,e.y,22*e.s,0,7);c.fill();return 13*e.s},
+ function pulsa(e,cl,rt){const ph=(rt*1.4)%1,b=Math.max(Math.exp(-Math.pow((ph-.1)*14,2)),.75*Math.exp(-Math.pow((ph-.34)*14,2)));
+  const g=c.createRadialGradient(e.x,e.y,0,e.x,e.y,(26+34*b)*e.s);g.addColorStop(0,rgba(cl,.85));g.addColorStop(1,rgba(cl,0));c.fillStyle=g;c.beginPath();c.arc(e.x,e.y,(26+34*b)*e.s,0,7);c.fill();return (10+9*b)*e.s},
+ function arco(e,cl,rt){const seed=Math.floor(rt*11);let rnd=seed*9301+49297;const R=()=>(rnd=(rnd*9301+49297)%233280)/233280;
+  for(let a=0;a<3;a++){const pts=[[e.x,e.y]],n=9,dx=210-e.x,dy=210-e.y,L=Math.hypot(dx,dy)||1,nx=-dy/L,ny=dx/L;
+   for(let j=1;j<n;j++){const u=j/n,off=(R()-.5)*(a?34:22);pts.push([e.x+dx*u+nx*off,e.y+dy*u+ny*off])}pts.push([210,210]);
+   const path=()=>{c.beginPath();pts.forEach(([x,y],j)=>j?c.lineTo(x,y):c.moveTo(x,y))};
+   c.lineJoin="round";c.strokeStyle=rgba(cl,.35);c.lineWidth=a?5:9;path();c.stroke();c.strokeStyle=a?rgba(cl,.9):"#fff";c.lineWidth=a?1.4:2.2;path();c.stroke()}
+  for(let j=0;j<7;j++){const a=R()*6.28,d=10+R()*26;c.fillStyle=rgba(cl,.9);c.fillRect(e.x+Math.cos(a)*d,e.y+Math.sin(a)*d,2.4,2.4)}return 12*e.s},
+ function salto(e,cl,rt,i){const u=rt%2.6,k=u<1.2?1:u<1.4?1-.4*((u-1.2)/.2):u<2.4?.6:.6+.4*((u-2.4)/.2);
+  const jump=(u>1.15&&u<1.55)||(u>2.35);
+  c.setLineDash([5,6]);c.strokeStyle=rgba(cl,.6);c.lineWidth=1.3;c.beginPath();for(let q=0;q<=64;q++){const ph=q/64*6.283,tl=TILT[i%3],x=R0*.6*Math.cos(ph),y=R0*.6*Math.sin(ph)*Math.cos(tl),z=R0*.6*Math.sin(ph)*Math.sin(tl),ca=Math.cos(ang),sa=Math.sin(ang),x2=x*ca+z*sa,z2=-x*sa+z*ca,p=500/(500+z2);q?c.lineTo(210+x2*p,210+y*p):c.moveTo(210+x2*p,210+y*p)}c.stroke();c.setLineDash([]);
+  const P=pos(i,k);if(jump){for(let g=1;g<=4;g++){const G=pos(i,k+(1-k)*g*.22);sphere(G.x,G.y,(9-g)*G.s,cl,.4/g)}
+   c.strokeStyle=rgba(cl,.9);c.lineWidth=2;c.beginPath();c.arc(P.x,P.y,16*P.s+((u*6)%1)*18,0,7);c.stroke()}
+  e.x=P.x;e.y=P.y;e.s=P.s;return 12*P.s},
+ function radar(e,cl,rt){const r=34*e.s;c.strokeStyle=rgba(cl,.85);c.lineWidth=2;c.beginPath();c.arc(e.x,e.y,r,0,7);c.stroke();
+  c.strokeStyle=rgba(cl,.35);c.lineWidth=1;c.beginPath();c.arc(e.x,e.y,r*.55,0,7);c.stroke();c.beginPath();c.moveTo(e.x-r,e.y);c.lineTo(e.x+r,e.y);c.moveTo(e.x,e.y-r);c.lineTo(e.x,e.y+r);c.stroke();
+  const a=rt*3.2;for(let j=0;j<14;j++){const a0=a-j*.07,a1=a-(j+1)*.07;c.fillStyle=rgba(cl,.5*(1-j/14));c.beginPath();c.moveTo(e.x,e.y);c.arc(e.x,e.y,r,a1,a0);c.closePath();c.fill()}
+  c.strokeStyle=cl;c.lineWidth=2.2;c.beginPath();c.moveTo(e.x,e.y);c.lineTo(e.x+r*Math.cos(a),e.y+r*Math.sin(a));c.stroke();
+  const pr=((rt*.9)%1);c.strokeStyle=rgba(cl,1-pr);c.lineWidth=2;c.beginPath();c.arc(e.x,e.y,r+pr*26*e.s,0,7);c.stroke();return 11*e.s}];
+function frame(now){const rt=now/1000;
+ if(auto){autoT+=.016;const i=Math.floor(autoT/3.4)%N;if(i!==sel)setSel(i)}
+ const calm=sel<0?1:.35;t+=.01*calm;ang+=.004*calm;
+ c.clearRect(0,0,W,W);c.lineWidth=1.3;c.strokeStyle=isLight()?"rgba(95,104,116,.6)":css("--line");
+ [0,1,2].forEach(o=>{c.beginPath();for(let q=0;q<=64;q++){const ph=q/64*6.283,x=R0*Math.cos(ph),y=R0*Math.sin(ph)*Math.cos(TILT[o]),z=R0*Math.sin(ph)*Math.sin(TILT[o]),ca=Math.cos(ang),sa=Math.sin(ang),x2=x*ca+z*sa,z2=-x*sa+z*ca,p=500/(500+z2);q?c.lineTo(210+x2*p,210+y*p):c.moveTo(210+x2*p,210+y*p)}c.stroke()});
+ const L=SK.map((s,i)=>({i,...pos(i)})).sort((a,b)=>b.z-a.z);hit=[];
+ const base=isLight()?"#6b7280":css("--mint");let drewNuc=false;
+ const drawNuc=()=>{if(!drewNuc){drewNuc=true;nucleus()}};
+ L.forEach(e=>{if(e.z<0)drawNuc();if(e.i===sel){const cl=col(e.i);let r=FX[e.i](e,cl,rt,e.i);sphere(e.x,e.y,r,cl);c.fillStyle="#fff";c.beginPath();c.arc(e.x-r*.3,e.y-r*.3,r*.22,0,7);c.fill();
+   hit.push({i:e.i,x:e.x,y:e.y,r})}
+  else{const r=11*e.s;sphere(e.x,e.y,r,base,.55+.45*e.s/1.4);hit.push({i:e.i,x:e.x,y:e.y,r})}});
+ drawNuc();requestAnimationFrame(frame)}
+const m=/sel=(\d)/.exec(location.hash);setSel(m?+m[1]:-1,!!m);
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>
