@@ -9,13 +9,14 @@
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27 fill=%27none%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27%3E%3Cpath d=%27M16 72V34L34 62%27 stroke=%27%23a69aff%27 stroke-width=%2710%27/%3E%3Cpath d=%27M34 62L50 30L66 62%27 stroke=%27%2389f0d0%27 stroke-width=%2710%27/%3E%3Ccircle cx=%2750%27 cy=%2750%27 r=%278%27 fill=%27%23ffd24a%27/%3E%3C/svg%3E">
     <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="atom.css">
+  <link rel="stylesheet" href="turtlepond/turtlepond.css">
   </head>
   <body>
     <a class="skip-link" href="#main" data-content-key="accessibility.skip">Skip to content</a>
 
     <header class="site-header">
       <a data-content-attr="aria-label:header.aria.01" class="wordmark" href="#home" data-panel="home" aria-label="Mattia Alverdi, home"><svg class="logo-mark" viewBox="0 0 100 100" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 72V34L34 62" stroke="#a69aff" stroke-width="8"/><path d="M34 62L50 30L66 62" stroke="#89f0d0" stroke-width="8"/><circle cx="50" cy="50" r="6" fill="#ffd24a"/></svg><b>M<span>.</span>A<span>.</span></b></a>
-      <span data-content-attr="title:header.title.01" class="beta-label" data-content-key="beta.label" title="Beta preview">BETA 1.2.3</span>
+      <span data-content-attr="title:header.title.01" class="beta-label" data-content-key="beta.label" title="Beta preview">BETA 1.2.4</span>
       <nav data-content-attr="aria-label:header.aria.02" aria-label="Main navigation">
         <button type="button" data-panel="home" aria-current="page" data-content-key="nav.home">Home</button>
         <button type="button" data-panel="timeline" data-content-key="nav.timeline">Timeline</button>
@@ -25,9 +26,9 @@
         <button type="button" data-panel="beyond" data-content-key="nav.beyond">Beyond work</button>
         <button type="button" data-panel="connect" data-content-key="nav.connect">Contact</button>
       </nav>
-      <button class="theme-toggle lang-toggle" type="button" id="lang-toggle" aria-label="Switch to Italian" lang="en"><span aria-hidden="true">🌐</span><span class="lang-code">IT</span></button>
+      <button class="theme-toggle lang-toggle" type="button" id="lang-toggle" aria-label="Switch to Italian" lang="en"><span class="btn-icon" aria-hidden="true">🌐</span><span class="lang-code">IT</span></button>
       <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch to light theme" aria-pressed="false">
-        <span aria-hidden="true">◐</span><span data-content-key="header.sp.01" class="theme-text">Theme</span>
+        <span class="btn-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></span><span data-content-key="header.sp.01" class="theme-text">Theme</span>
       </button>
     </header>
 
@@ -210,6 +211,8 @@ The legend below explains the lines and branches, with the matching details.</p>
             </div>
             <span class="card-cta"><span data-content-key="projects.view">View details</span> <span aria-hidden="true">→</span></span>
           </a>
+
+
           <a data-content-attr="aria-label:projects.aria.04" class="project-card thesis-card project-trigger" href="#detail-1" data-panel="detail-1" aria-label="Open bachelor thesis details">
             <img data-content-attr="alt:projects.alt.03" class="project-thumb" src="img/bachelor/drone.jpg" alt="Hexacopter drone developed by the student team" loading="lazy">
             <div class="project-topline">
@@ -226,6 +229,21 @@ The legend below explains the lines and branches, with the matching details.</p>
             </p>
             <div data-content-attr="aria-label:projects.aria.02" class="tag-row" aria-label="Project themes">
               <span data-content-key="projects.bachelor.tag1">Experimental testing</span><span data-content-key="projects.bachelor.tag2">Brushless motors</span><span data-content-key="projects.bachelor.tag3">PWM control</span>
+            </div>
+            <span class="card-cta"><span data-content-key="projects.view">View details</span> <span aria-hidden="true">→</span></span>
+          </a>
+          <a data-content-attr="aria-label:projects.aria.05" aria-label="Open Turtle Pond project details" class="project-card thesis-card project-trigger" href="#detail-4" data-panel="detail-4">
+            <img data-content-attr="alt:projects.alt.04" alt="Turtle pond in late summer, with the stream and waterfall on the right" class="project-thumb" src="img/turtlepond/card.jpg" loading="lazy">
+            <div class="project-topline">
+              <span class="project-number">04</span>
+              <span class="type-badge" data-content-key="projects.type.personal">Personal</span>
+              <span class="project-date"><time datetime="2025-04" data-content-key="projects.turtle.start">Apr 2025</time> — <span data-content-key="projects.turtle.end">ongoing</span></span>
+            </div>
+            <h3 data-content-key="projects.turtle.title">Turtle Pond</h3>
+            <p class="project-subtitle" data-content-key="projects.turtle.subtitle">Personal project · Home garden</p>
+            <p data-content-key="projects.turtle.description">From a 300&nbsp;L mini pond to a hand-dug, filtered and automated 1,200&nbsp;L pond for two freshwater turtles: design drawings, water system, seasonal operation and a photo timeline.</p>
+            <div data-content-attr="aria-label:projects.aria.02" class="tag-row" aria-label="Project themes">
+              <span data-content-key="projects.turtle.tag1">Water system</span><span data-content-key="projects.turtle.tag2">Filtration</span><span data-content-key="projects.turtle.tag3">Automation</span>
             </div>
             <span class="card-cta"><span data-content-key="projects.view">View details</span> <span aria-hidden="true">→</span></span>
           </a>
@@ -523,6 +541,103 @@ Photos and details will follow.</p>
         </div>
       </section>
 
+      <section class="section-shell section-block panel detail-panel" id="detail-4" data-panel-view="detail-4" aria-labelledby="detail-4-title" hidden>
+        <button class="panel-back" type="button" data-back="projects" data-content-key="back.projects.turtle">← Projects</button>
+        <div class="detail-content r290 turtle">
+          <div class="r-head">
+            <div class="r-head-text">
+            <p class="eyebrow" data-content-key="d4.p.01">Projects · Personal project · Apr 2025 — ongoing</p>
+          <h2 id="detail-4-title" data-content-key="d4.h2.01">Turtle Pond</h2>
+          <p class="lede" data-content-key="d4.p.02">A personal project: from a 300&nbsp;L mini pond to a hand-dug, filtered and automated 1,200&nbsp;L pond for two freshwater turtles. Started in spring 2025, still evolving.</p>
+          <div class="tag-row" data-content-key="d4.div.01"><span>Hand-dug pond</span><span>Water system</span><span>Filtration</span><span>Automation</span><span>Design drawings</span><span>Maintenance plan</span></div>
+            </div>
+            <figure class="hero-photo"><img loading="lazy" src="img/turtlepond/thumb-agosto25.jpg" data-content-attr="alt:d4.alt.01" alt="The turtle pond in late summer"><figcaption data-content-key="d4.cap.01">The pond in late summer · August 2025</figcaption></figure>
+          </div>
+
+          <nav data-content-attr="aria-label:d1.aria.01" class="toc" aria-label="Sections"><a href="#t-s1" data-content-key="d4.a.01">1 Timeline</a><a href="#t-s2" data-content-key="d4.a.02">2 Why</a><a href="#t-s3" data-content-key="d4.a.03">3 Design</a><a href="#t-s4" data-content-key="d4.a.04">4 Drawing</a><a href="#t-s5" data-content-key="d4.a.05">5 Plant</a><a href="#t-s6" data-content-key="d4.a.06">6 Electrical</a><a href="#t-s7" data-content-key="d4.a.07">7 Winter</a><a href="#t-s8" data-content-key="d4.a.08">8 Maintenance</a><a href="#t-s9" data-content-key="d4.a.09">9 Gallery</a></nav>
+
+          <div class="r-facts"><div class="r-fact" data-content-key="d4.div.02"><b>Volume</b>~1,200 L</div><div class="r-fact" data-content-key="d4.div.03"><b>Surface</b>~2 × 3 m</div><div class="r-fact" data-content-key="d4.div.04"><b>Maximum depth</b>1,200 mm</div><div class="r-fact" data-content-key="d4.div.05"><b>Pumps</b>2 submerged</div></div>
+
+          <h2 id="t-s1" data-content-key="d4.h2.02"><span>01 · TIMELINE</span>From a mini pond to 1,200 L</h2>
+          
+          <ol class="phases"><li data-content-key="d4.li.01"><strong>Apr 2025 · Planning</strong><span>The old 300&nbsp;L mini pond is too small: time to design a bigger one. Materials and the home-made water-matrix block get ready.</span></li><li data-content-key="d4.li.02"><strong>May 2025 · Digging and first test</strong><span>The hole takes shape, then the first test with water.</span></li><li data-content-key="d4.li.03"><strong>Jun 2025 · The tenants arrive</strong><span>The two turtles move in and settle down.</span></li><li data-content-key="d4.li.04"><strong>Aug 2025 · Filter, panel and stream</strong><span>External filter, electrical panel, waterfall and stream complete the plant.</span></li><li data-content-key="d4.li.05"><strong>Jan 2026 · First winter</strong><span>The pond goes through its first winter under cover.</span></li><li data-content-key="d4.li.06"><strong>Summer 2026 · One year later</strong><span>The planted stream and the pond, a year after the first test.</span></li></ol>
+          
+          <h2 id="t-s2" data-content-key="d4.h2.03"><span>02 · WHY</span>Why a bigger pond</h2>
+          
+          <p data-content-key="d4.p.03">The pond started as a small 300&nbsp;L mini pond: fine for the first months, too small as soon as the turtles and the plants grew. In spring 2025 I decided to dig a proper one. The shape is free-form, not a rectangle: it follows the space available in the garden and is built around a few simple ideas.</p>
+          
+          <ul><li data-content-key="d4.li.07">Different depths, so the animals can choose their temperature and the water can stay stable.</li><li data-content-key="d4.li.08">A very shallow “beach” to bask and walk in easily.</li><li data-content-key="d4.li.09">Filtered water returning through a planted stream and a small waterfall, for cleaning and oxygenation.</li></ul>
+          
+          <div class="t-phrow"><figure class="ph" data-f="ex-minipond"><img loading="lazy" src="img/turtlepond/thumb-ex-minipond.jpg" data-content-attr="alt:d4.ph.ex-minipond" alt="The old 300 L mini pond · April 2025"><figcaption data-content-key="d4.ph.ex-minipond">The old 300 L mini pond · April 2025</figcaption></figure><figure class="ph" data-f="location"><img loading="lazy" src="img/turtlepond/thumb-location.jpg" data-content-attr="alt:d4.ph.location" alt="The spot in the garden before digging · April 2025"><figcaption data-content-key="d4.ph.location">The spot in the garden before digging · April 2025</figcaption></figure></div>
+          
+          <h2 id="t-s3" data-content-key="d4.h2.04"><span>03 · DESIGN</span>Depths and zones</h2>
+          
+          <p data-content-key="d4.p.04">The maximum depth is <b>1,200&nbsp;mm</b>, where the deep intake of the main pump sits. The bottom is stepped so that the deepest water stays calm and at a stable temperature in winter.</p>
+          
+          <div class="t-table-wrap"><table><thead><tr><th data-content-key="d4.zones.h1">Zone</th><th data-content-key="d4.zones.h2">Depth</th><th data-content-key="d4.zones.h3">Role</th></tr></thead><tbody><tr><td data-content-key="d4.zones.r1c1">Deep pit</td><td data-content-key="d4.zones.r1c2">1,200 mm</td><td data-content-key="d4.zones.r1c3">Deepest water, main pump intake</td></tr><tr><td data-content-key="d4.zones.r2c1">Big step</td><td data-content-key="d4.zones.r2c2">1,000 mm</td><td data-content-key="d4.zones.r2c3">About 1 m², hosts a home-made water-matrix block and stones</td></tr><tr><td data-content-key="d4.zones.r3c1">Middle step</td><td data-content-key="d4.zones.r3c2">600 mm</td><td data-content-key="d4.zones.r3c3">Transition between deep and shallow water</td></tr><tr><td data-content-key="d4.zones.r4c1">Upper step</td><td data-content-key="d4.zones.r4c2">300 mm</td><td data-content-key="d4.zones.r4c3">Shallow zone</td></tr><tr><td data-content-key="d4.zones.r5c1">Pump zone</td><td data-content-key="d4.zones.r5c2">200 mm</td><td data-content-key="d4.zones.r5c3">Where the main pump and the auxiliary pump sit and the filter inlet pipes start</td></tr><tr><td data-content-key="d4.zones.r6c1">Beach</td><td data-content-key="d4.zones.r6c2">~50 mm</td><td data-content-key="d4.zones.r6c3">Basking and easy access</td></tr><tr><td data-content-key="d4.zones.r7c1">Slope</td><td data-content-key="d4.zones.r7c2">rises</td><td data-content-key="d4.zones.r7c3">A slope joining the low zone to the high one: rocks, soil and calla lilies</td></tr><tr><td data-content-key="d4.zones.r8c1">Stream</td><td data-content-key="d4.zones.r8c2">+400 mm</td><td data-content-key="d4.zones.r8c3">Winding path with a couple of bends, gravel and stones, raised 400 mm above the water surface; water returns to the pond through a waterfall on the side wall</td></tr></tbody></table></div>
+          
+          <p class="source-note" data-content-key="d4.p.05">Depths are indicative, in mm below the water surface (the stream is +400 mm above it). The steps follow one another as a continuous profile, with rounded outlines.</p>
+          
+          <div class="t-phrow"><figure class="ph" data-f="watermatrix"><img loading="lazy" src="img/turtlepond/thumb-watermatrix.jpg" data-content-attr="alt:d4.ph.watermatrix" alt="Home-made water-matrix block · April 2025"><figcaption data-content-key="d4.ph.watermatrix">Home-made water-matrix block · April 2025</figcaption></figure><figure class="ph" data-f="material1"><img loading="lazy" src="img/turtlepond/thumb-material1.jpg" data-content-attr="alt:d4.ph.material1" alt="Stones and pipes ready · April 2025"><figcaption data-content-key="d4.ph.material1">Stones and pipes ready · April 2025</figcaption></figure><figure class="ph" data-f="scavo"><img loading="lazy" src="img/turtlepond/thumb-scavo.jpg" data-content-attr="alt:d4.ph.scavo" alt="The hole takes shape · May 2025"><figcaption data-content-key="d4.ph.scavo">The hole takes shape · May 2025</figcaption></figure></div>
+          
+          <h2 id="t-s4" data-content-key="d4.h2.05"><span>04 · DRAWING</span>Cutaway and hydraulic flow</h2>
+          
+          <p data-content-key="d4.p.06">A cutaway of the pond with numbered callouts, plus the hydraulic flow from pump to filter, stream and waterfall. Positions are approximate; depths are in mm. Click a drawing to enlarge it: wheel to zoom, drag to move.</p>
+          
+          <div class="t-drawings"><button type="button" class="t-drawing" data-src="img/turtlepond/infografica-disegno.svg" data-content-attr="aria-label:d4.draw.1" aria-label="Cutaway of the pond (click to enlarge)"><img loading="lazy" src="img/turtlepond/infografica-disegno.svg" alt=""></button><button type="button" class="t-drawing" data-src="img/turtlepond/infografica-legenda.svg" data-content-attr="aria-label:d4.draw.2" aria-label="Legend of the numbered callouts (click to enlarge)"><img loading="lazy" src="img/turtlepond/infografica-legenda.svg" alt=""></button><button type="button" class="t-drawing" data-src="img/turtlepond/infografica-blocchi.svg" data-content-attr="aria-label:d4.draw.3" aria-label="Hydraulic flow diagram (click to enlarge)"><img loading="lazy" src="img/turtlepond/infografica-blocchi.svg" alt=""></button></div>
+          
+          <h2 id="t-s5" data-content-key="d4.h2.06"><span>05 · THE PLANT</span>Pumps, filter, stream and waterfall</h2>
+          
+          <div class="t-card"><h3 data-content-key="d4.h3.01">Main pump and auxiliary pump</h3><p data-content-key="d4.p.07">Both pumps work fully immersed, which keeps them cooled.</p><div class="t-table-wrap"><table><thead><tr><th data-content-key="d4.pumps.h1">Pump</th><th data-content-key="d4.pumps.h2">Rating</th><th data-content-key="d4.pumps.h3">Intake</th><th data-content-key="d4.pumps.h4">Operation</th></tr></thead><tbody><tr><td data-content-key="d4.pumps.r1c1">Main pump</td><td>90 W · 10,000 L/h</td><td data-content-key="d4.pumps.r1c3">Deep, from the bottom</td><td data-content-key="d4.pumps.r1c4">07:00 to 24:00 (spring, summer, autumn); off in winter</td></tr><tr><td data-content-key="d4.pumps.r2c1">Auxiliary pump</td><td>40 W · 3,000 L/h</td><td data-content-key="d4.pumps.r2c3">Surface</td><td data-content-key="d4.pumps.r2c4">00:00 to 07:00 (spring, summer, autumn); on 24 h in winter</td></tr></tbody></table></div><p data-content-key="d4.p.08">The main pump draws through pipes that hug the pit walls down to the bottom. The auxiliary pump draws from the surface on purpose: it leaves the deep water undisturbed, so its temperature stays stable through winter.</p></div>
+          
+          <div class="t-card"><h3 data-content-key="d4.h3.02">External filter, two tanks</h3><p data-content-key="d4.p.09"><b>Tank 1 — mechanical + UV.</b> Retains the larger particles; water then collects in a zone with a UV stage that disinfects it and fights bacteria and algae.</p><p data-content-key="d4.p.10"><b>Tank 2 — biological.</b> Filter media where beneficial bacteria grow and break down organic waste, keeping the pond balanced.</p><p data-content-key="d4.p.11"><b>Tank 3 — small buffer and outlet (removed).</b> A third tank acted as a small buffer and as the outlet towards the stream. It was removed after one season, and the outlet of tank 2 now feeds the stream directly.</p><div class="t-phrow"><figure class="ph" data-f="first-test"><img loading="lazy" src="img/turtlepond/thumb-first-test.jpg" data-content-attr="alt:d4.ph.first-test" alt="First test with water · May 2025"><figcaption data-content-key="d4.ph.first-test">First test with water · May 2025</figcaption></figure><figure class="ph" data-f="filtro-quadro"><img loading="lazy" src="img/turtlepond/thumb-filtro-quadro.jpg" data-content-attr="alt:d4.ph.filtro-quadro" alt="External filter and electrical panel · August 2025"><figcaption data-content-key="d4.ph.filtro-quadro">External filter and electrical panel · August 2025</figcaption></figure></div></div>
+          
+          <div class="t-card"><h3 data-content-key="d4.h3.03">Stream and waterfall</h3><p data-content-key="d4.p.12">Raised 400&nbsp;mm above the water surface, filled with gravel and small-to-medium stones that keep the soil in place and the water clean. Plants grow in a stable, oxygen-rich environment, and an artificial waterfall on the side wall brings the water back to the pond, adding movement and aeration.</p><div class="t-phrow"><figure class="ph" data-f="cascata-torrente"><img loading="lazy" src="img/turtlepond/thumb-cascata-torrente.jpg" data-content-attr="alt:d4.ph.cascata-torrente" alt="Waterfall and stream · August 2025"><figcaption data-content-key="d4.ph.cascata-torrente">Waterfall and stream · August 2025</figcaption></figure><figure class="ph" data-f="check-flora"><img loading="lazy" src="img/turtlepond/thumb-check-flora.jpg" data-content-attr="alt:d4.ph.check-flora" alt="Checking the plants · January 2026"><figcaption data-content-key="d4.ph.check-flora">Checking the plants · January 2026</figcaption></figure><figure class="ph" data-f="rusciello"><img loading="lazy" src="img/turtlepond/thumb-rusciello.jpg" data-content-attr="alt:d4.ph.rusciello" alt="The little stream, planted · Summer 2026"><figcaption data-content-key="d4.ph.rusciello">The little stream, planted · Summer 2026</figcaption></figure></div></div>
+          
+          <h2 id="t-s6" data-content-key="d4.h2.07"><span>06 · ELECTRICAL</span>Electrical side</h2>
+          
+          <p data-content-key="d4.p.13">A small electrical panel next to the filter provides isolation and protection against short circuits and overloads. A timed switch with a power relay starts the pumps automatically at set times; external push buttons allow manual on/off for direct control or maintenance.</p>
+          
+          <div class="t-phrow"><figure class="ph" data-f="filtro-quadro"><img loading="lazy" src="img/turtlepond/thumb-filtro-quadro.jpg" data-content-attr="alt:d4.ph.filtro-quadro" alt="External filter and electrical panel · August 2025"><figcaption data-content-key="d4.ph.filtro-quadro">External filter and electrical panel · August 2025</figcaption></figure><figure class="ph" data-f="update-quadro"><img loading="lazy" src="img/turtlepond/thumb-update-quadro.jpg" data-content-attr="alt:d4.ph.update-quadro" alt="The electrical panel, updated"><figcaption data-content-key="d4.ph.update-quadro">The electrical panel, updated</figcaption></figure></div>
+          
+          <h2 id="t-s7" data-content-key="d4.h2.08"><span>07 · OPERATION</span>Operation and winter</h2>
+          
+          <div class="t-table-wrap"><table><thead><tr><th data-content-key="d4.op.h1">Season</th><th data-content-key="d4.op.h2">Device</th><th data-content-key="d4.op.h3">Schedule</th></tr></thead><tbody><tr><td rowspan="2" data-content-key="d4.op.r1c1">Spring, summer, autumn</td><td data-content-key="d4.op.r1c2">Main pump 90 W</td><td data-content-key="d4.op.r1c3">On until midnight (07:00 to 24:00)</td></tr><tr><td data-content-key="d4.op.r2c1">Auxiliary pump 40 W</td><td data-content-key="d4.op.r2c2">Takes over from 00:00 to 07:00, then the main pump restarts</td></tr><tr><td rowspan="3" data-content-key="d4.op.r3c1">Winter</td><td data-content-key="d4.op.r3c2">Main pump 90 W</td><td data-content-key="d4.op.r3c3">Off</td></tr><tr><td data-content-key="d4.op.r4c1">Auxiliary pump 40 W</td><td data-content-key="d4.op.r4c2">Always on</td></tr><tr><td data-content-key="d4.op.r5c1">Heater 1 kW</td><td data-content-key="d4.op.r5c2">Timed 4 h, at night</td></tr></tbody></table></div>
+          
+          <p data-content-key="d4.p.14">The heater has no temperature target: the only goal is that the water never freezes. Keeping the water from getting too cold at night is enough, and avoiding strong heating avoids stressing the turtles.</p>
+          
+          <div class="t-phrow"><figure class="ph" data-f="primo-inverno"><img loading="lazy" src="img/turtlepond/thumb-primo-inverno.jpg" data-content-attr="alt:d4.ph.primo-inverno" alt="First winter under cover · January 2026"><figcaption data-content-key="d4.ph.primo-inverno">First winter under cover · January 2026</figcaption></figure></div>
+          
+          <h3 data-content-key="d4.h3.04">Energy estimate</h3>
+          
+          <p class="source-note" data-content-key="d4.p.15">Computed from nameplate powers and the schedule above.</p>
+          
+          <div class="t-table-wrap"><table><thead><tr><th data-content-key="d4.energy.h1">Load</th><th data-content-key="d4.energy.h2">Power</th><th data-content-key="d4.energy.h3">Energy</th></tr></thead><tbody><tr><td data-content-key="d4.energy.r1c1">Main pump, 17 h/day (warm seasons)</td><td>90 W</td><td data-content-key="d4.energy.r1c3">1.53 kWh/day</td></tr><tr><td data-content-key="d4.energy.r2c1">Auxiliary pump, 7 h/day (warm seasons)</td><td>40 W</td><td data-content-key="d4.energy.r2c3">0.28 kWh/day</td></tr><tr><td data-content-key="d4.energy.r3c1">Auxiliary pump, 24 h/day (winter)</td><td>40 W</td><td data-content-key="d4.energy.r3c3">0.96 kWh/day</td></tr><tr><td data-content-key="d4.energy.r4c1">Winter heater, 4 h/night</td><td>1 kW</td><td data-content-key="d4.energy.r4c3">4 kWh/night</td></tr></tbody></table></div>
+          
+          <h2 id="t-s8" data-content-key="d4.h2.09"><span>08 · MAINTENANCE</span>Maintenance</h2>
+          
+          <div class="t-table-wrap"><table><thead><tr><th data-content-key="d4.maint.h1">Task</th><th data-content-key="d4.maint.h2">Spring, summer, autumn</th><th data-content-key="d4.maint.h3">Winter</th></tr></thead><tbody><tr><td data-content-key="d4.maint.r1c1">Clean mechanical filter</td><td data-content-key="d4.maint.r1c2">About every 6 weeks</td><td>—</td></tr><tr><td data-content-key="d4.maint.r2c1">UV lamp check</td><td data-content-key="d4.maint.r2c2">About every 6 weeks</td><td data-content-key="d4.maint.r2c3">Monthly (the only winter task)</td></tr><tr><td data-content-key="d4.maint.r3c1">Biological media rinse</td><td data-content-key="d4.maint.r3c2">About every 6 weeks</td><td>—</td></tr><tr><td data-content-key="d4.maint.r4c1">Partial water change</td><td data-content-key="d4.maint.r4c2">About every 6 weeks</td><td>—</td></tr><tr><td data-content-key="d4.maint.r5c1">Pump intake check</td><td colspan="2" data-content-key="d4.maint.r5c2">Yearly, together with the full water change</td></tr><tr><td data-content-key="d4.maint.r6c1">Full water change, complete bottom cleaning and structure check</td><td colspan="2" data-content-key="d4.maint.r6c2">Yearly, at the first good moment of spring or summer</td></tr></tbody></table></div>
+          
+          <p class="source-note" data-content-key="d4.p.16">Water quality monitoring is planned as a future section.</p>
+          
+          <h2 id="t-s9" data-content-key="d4.h2.10"><span>09 · GALLERY</span>Photo gallery</h2>
+          
+          <h3 data-content-key="d4.h3.05">Digging and materials</h3><div class="t-grid"><figure class="ph" data-f="location"><img loading="lazy" src="img/turtlepond/thumb-location.jpg" data-content-attr="alt:d4.ph.location" alt="The spot in the garden before digging · April 2025"><figcaption data-content-key="d4.ph.location">The spot in the garden before digging · April 2025</figcaption></figure><figure class="ph" data-f="watermatrix"><img loading="lazy" src="img/turtlepond/thumb-watermatrix.jpg" data-content-attr="alt:d4.ph.watermatrix" alt="Home-made water-matrix block · April 2025"><figcaption data-content-key="d4.ph.watermatrix">Home-made water-matrix block · April 2025</figcaption></figure><figure class="ph" data-f="material1"><img loading="lazy" src="img/turtlepond/thumb-material1.jpg" data-content-attr="alt:d4.ph.material1" alt="Stones and pipes ready · April 2025"><figcaption data-content-key="d4.ph.material1">Stones and pipes ready · April 2025</figcaption></figure><figure class="ph" data-f="scavo"><img loading="lazy" src="img/turtlepond/thumb-scavo.jpg" data-content-attr="alt:d4.ph.scavo" alt="The hole takes shape · May 2025"><figcaption data-content-key="d4.ph.scavo">The hole takes shape · May 2025</figcaption></figure><figure class="ph" data-f="material2"><img loading="lazy" src="img/turtlepond/thumb-material2.jpg" data-content-attr="alt:d4.ph.material2" alt="More materials waiting to be used · May 2025"><figcaption data-content-key="d4.ph.material2">More materials waiting to be used · May 2025</figcaption></figure></div>
+          
+          <h3 data-content-key="d4.h3.06">Installation</h3><div class="t-grid"><figure class="ph" data-f="first-test"><img loading="lazy" src="img/turtlepond/thumb-first-test.jpg" data-content-attr="alt:d4.ph.first-test" alt="First test with water · May 2025"><figcaption data-content-key="d4.ph.first-test">First test with water · May 2025</figcaption></figure><figure class="ph" data-f="arrivo-inquilini"><img loading="lazy" src="img/turtlepond/thumb-arrivo-inquilini.jpg" data-content-attr="alt:d4.ph.arrivo-inquilini" alt="The tenants arrive · June 2025"><figcaption data-content-key="d4.ph.arrivo-inquilini">The tenants arrive · June 2025</figcaption></figure><figure class="ph" data-f="filtro-quadro"><img loading="lazy" src="img/turtlepond/thumb-filtro-quadro.jpg" data-content-attr="alt:d4.ph.filtro-quadro" alt="External filter and electrical panel · August 2025"><figcaption data-content-key="d4.ph.filtro-quadro">External filter and electrical panel · August 2025</figcaption></figure></div>
+          
+          <h3 data-content-key="d4.h3.07">Stream and plants</h3><div class="t-grid"><figure class="ph" data-f="agosto25"><img loading="lazy" src="img/turtlepond/thumb-agosto25.jpg" data-content-attr="alt:d4.ph.agosto25" alt="The pond in late summer · August 2025"><figcaption data-content-key="d4.ph.agosto25">The pond in late summer · August 2025</figcaption></figure><figure class="ph" data-f="cascata-torrente"><img loading="lazy" src="img/turtlepond/thumb-cascata-torrente.jpg" data-content-attr="alt:d4.ph.cascata-torrente" alt="Waterfall and stream · August 2025"><figcaption data-content-key="d4.ph.cascata-torrente">Waterfall and stream · August 2025</figcaption></figure><figure class="ph" data-f="check-flora"><img loading="lazy" src="img/turtlepond/thumb-check-flora.jpg" data-content-attr="alt:d4.ph.check-flora" alt="Checking the plants · January 2026"><figcaption data-content-key="d4.ph.check-flora">Checking the plants · January 2026</figcaption></figure><figure class="ph" data-f="agosto26"><img loading="lazy" src="img/turtlepond/thumb-agosto26.jpg" data-content-attr="alt:d4.ph.agosto26" alt="The pond one year later · June 2026"><figcaption data-content-key="d4.ph.agosto26">The pond one year later · June 2026</figcaption></figure><figure class="ph" data-f="rusciello"><img loading="lazy" src="img/turtlepond/thumb-rusciello.jpg" data-content-attr="alt:d4.ph.rusciello" alt="The little stream, planted · Summer 2026"><figcaption data-content-key="d4.ph.rusciello">The little stream, planted · Summer 2026</figcaption></figure></div>
+          
+          <h3 data-content-key="d4.h3.08">Winter</h3><div class="t-grid"><figure class="ph" data-f="primo-inverno"><img loading="lazy" src="img/turtlepond/thumb-primo-inverno.jpg" data-content-attr="alt:d4.ph.primo-inverno" alt="First winter under cover · January 2026"><figcaption data-content-key="d4.ph.primo-inverno">First winter under cover · January 2026</figcaption></figure></div>
+          
+          <h3 data-content-key="d4.h3.09">The tenants</h3><div class="t-grid"><figure class="ph" data-f="inquilini-pt2"><img loading="lazy" src="img/turtlepond/thumb-inquilini-pt2.jpg" data-content-attr="alt:d4.ph.inquilini-pt2" alt="Settling in · June 2025"><figcaption data-content-key="d4.ph.inquilini-pt2">Settling in · June 2025</figcaption></figure><figure class="ph" data-f="inquilini-pt3"><img loading="lazy" src="img/turtlepond/thumb-inquilini-pt3.jpg" data-content-attr="alt:d4.ph.inquilini-pt3" alt="Basking on the stones · June 2025"><figcaption data-content-key="d4.ph.inquilini-pt3">Basking on the stones · June 2025</figcaption></figure><figure class="ph" data-f="estate2026"><img loading="lazy" src="img/turtlepond/thumb-estate2026.jpg" data-content-attr="alt:d4.ph.estate2026" alt="Summer 2026"><figcaption data-content-key="d4.ph.estate2026">Summer 2026</figcaption></figure></div>
+          
+          <h3 data-content-key="d4.h3.10">Electrical</h3><div class="t-grid"><figure class="ph" data-f="update-quadro"><img loading="lazy" src="img/turtlepond/thumb-update-quadro.jpg" data-content-attr="alt:d4.ph.update-quadro" alt="The electrical panel, updated"><figcaption data-content-key="d4.ph.update-quadro">The electrical panel, updated</figcaption></figure></div>
+          
+          <div class="t-card t-thanks"><h3 data-content-key="d4.h3.11">Thanks</h3><p data-content-key="d4.p.17">Thanks to the friends who helped build this pond and supported the work through every phase, from the digging to the last adjustments.</p></div>
+        </div>
+      </section>
+
       <section class="section-shell section-block skills-section panel" id="skills" data-panel-view="skills" aria-labelledby="skills-title" hidden>
         <button class="panel-back" type="button" data-back="home" data-content-key="back.home.skills">← Home</button>
         <div class="section-heading">
@@ -602,12 +717,16 @@ They keep growing through study, experimentation and responsibility.</p>
               <li data-content-key="skills.ai.4">GitHub Pages delivery</li>
             </ul>
           </section>
+          <section class="skill-group language-group">
+            <h3 data-content-key="skills.languages.title">Languages</h3>
+            <ul class="skill-electrons">
+              <li><span data-content-key="languages.italian">Italian</span><strong>C1</strong></li>
+              <li><span data-content-key="languages.english">English</span><strong>B2</strong></li>
+              <li><span data-content-key="languages.french">French</span><strong>A1</strong></li>
+            </ul>
+            <p class="language-caption" data-content-key="languages.caption">Levels as reported in the CV; Common European Framework of Reference for Languages (CEFR).</p>
+          </section>
         </div>
-        <aside class="language-card atom-card" aria-labelledby="languages-title">
-          <p class="eyebrow" data-content-key="languages.eyebrow">Languages</p><h3 id="languages-title" data-content-key="languages.title">Communicate across teams.</h3>
-          <ul class="language-list"><li><span data-content-key="languages.italian">Italian</span><strong>C1</strong></li><li><span data-content-key="languages.english">English</span><strong>B2</strong></li><li><span data-content-key="languages.french">French</span><strong>A1</strong></li></ul>
-          <p class="language-caption" data-content-key="languages.caption">Levels as reported in the CV; Common European Framework of Reference for Languages (CEFR).</p>
-        </aside>
         <div class="panel-cta">
           <button class="button button-primary" type="button" data-panel="connect"><span data-content-key="skills.cta">Contact me</span> <span aria-hidden="true">→</span></button>
         </div>
@@ -648,6 +767,7 @@ I keep a personal portfolio of my dives.</p>
             <p class="lines" data-content-key="beyond.pond.text">I look after two Trachemys scripta scripta, a freshwater turtle species, and take care of them regularly.
 The pond is a small engineering project: I work on it with the turtles’ environment and wellbeing in mind.</p>
             <p class="beyond-link" data-content-key="beyond.pond.work">Care, observation, small improvements: the engineering loop, at home.</p>
+            <button class="text-link" type="button" data-panel="detail-4"><span data-content-key="beyond.pond.link">See the project</span> <span aria-hidden="true">→</span></button>
           </article>
         </div>
         <!-- UNKNOWN: foto personali (max 1 per area, nessun minore né nome di terzi) da fornire dal PM -->
@@ -727,8 +847,8 @@ The pond is a small engineering project: I work on it with the turtles’ enviro
       const panelHistory = ["home"];
       let activePanel = "home";
       let transitionToken = 0;
-      const originLabels = { timeline: "← Timeline", skills: "← Skills", education: "← Education", projects: "← Projects", home: "← Projects" };
-      const originKeys = { timeline: "back.origin.timeline", skills: "back.origin.skills", education: "back.origin.education", projects: "back.origin.projects" };
+      const originLabels = { timeline: "← Timeline", skills: "← Skills", education: "← Education", projects: "← Projects", beyond: "← Beyond work", home: "← Projects" };
+      const originKeys = { timeline: "back.origin.timeline", skills: "back.origin.skills", education: "back.origin.education", projects: "back.origin.projects", beyond: "back.origin.beyond" };
 
       function showPanel(id, direction = "forward", remember = true, push = true) {
         const nextPanel = panels.find((panel) => panel.dataset.panelView === id);
@@ -800,6 +920,7 @@ The pond is a small engineering project: I work on it with the turtles’ enviro
       });
 
       // History API: il tasto Indietro dello smartphone torna al pannello precedente senza uscire dal sito
+      const initialHash = location.hash.slice(1);
       history.replaceState({ panel: "home" }, "", "#home");
       window.addEventListener("popstate", (event) => {
         const id = (event.state && event.state.panel) || location.hash.slice(1) || "home";
@@ -808,7 +929,6 @@ The pond is a small engineering project: I work on it with the turtles’ enviro
         if (panelHistory[panelHistory.length - 1] !== id) panelHistory.push(id);
         showPanel(id, "back", false, false);
       });
-      const initialHash = location.hash.slice(1);
       if (initialHash && initialHash !== "home") showPanel(initialHash, "forward", true, true);
 
       document.querySelectorAll(".cert-chip").forEach((chip) => {
@@ -914,6 +1034,23 @@ The pond is a small engineering project: I work on it with the turtles’ enviro
         return (navigator.language || "").toLowerCase().startsWith("it") ? "it" : "en";
       }
       renderLangSwitch();
+
+      // Intestazione: una riga se logo, menu, versione e pulsanti entrano con margine di sicurezza, altrimenti due righe (classe is-compact)
+      const siteHeader = document.querySelector(".site-header");
+      function fitHeader() {
+        if (!siteHeader) return;
+        siteHeader.classList.remove("is-compact");
+        if (window.innerWidth <= 800) { siteHeader.classList.add("is-compact"); return; }
+        const last = [...siteHeader.children].reduce((a, b) => (a.getBoundingClientRect().right > b.getBoundingClientRect().right ? a : b));
+        const limit = siteHeader.clientWidth - 12;
+        if (last.getBoundingClientRect().right > limit || siteHeader.scrollWidth > siteHeader.clientWidth) siteHeader.classList.add("is-compact");
+      }
+      fitHeader();
+      window.addEventListener("resize", fitHeader);
+      window.addEventListener("orientationchange", fitHeader);
+      window.addEventListener("load", fitHeader);
+      document.addEventListener("langchange", fitHeader);
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitHeader);
 
       const metro = document.getElementById("metro");
       const metroSvg = document.getElementById("metro-svg");
@@ -1023,5 +1160,24 @@ The pond is a small engineering project: I work on it with the turtles’ enviro
     </script>
   <script src="atom.js" defer></script>
   <script src="atom-mini.js" defer></script>
+  <script src="turtlepond/turtlepond.js" defer></script>
+<!-- Overlay galleria/viewer: incolla prima di </body> (il JS li sposta comunque in body) -->
+<div id="t-lb" class="t-overlay" role="dialog" aria-modal="true" hidden>
+  <button class="t-ov-btn x" type="button" data-content-attr="aria-label:d4.ui.close" aria-label="Close">×</button>
+  <button class="t-ov-btn p" type="button" data-content-attr="aria-label:d4.ui.prev" aria-label="Previous">‹</button>
+  <img alt="">
+  <p class="t-cap"></p>
+  <button class="t-ov-btn n" type="button" data-content-attr="aria-label:d4.ui.next" aria-label="Next">›</button>
+</div>
+<div id="t-dz" class="t-overlay t-viewer" role="dialog" aria-modal="true" hidden>
+  <span class="t-hint" data-content-key="d4.ui.hint">Wheel / pinch = zoom · drag = move · double-click = reset · Esc = close</span>
+  <div class="t-vbtns">
+    <button type="button" data-z="in" data-content-attr="aria-label:d4.ui.zin" aria-label="Zoom in">+</button>
+    <button type="button" data-z="out" data-content-attr="aria-label:d4.ui.zout" aria-label="Zoom out">−</button>
+    <button type="button" data-z="reset" data-content-attr="aria-label:d4.ui.reset" aria-label="Reset view">⟲</button>
+  </div>
+  <button class="t-ov-btn x" type="button" data-content-attr="aria-label:d4.ui.close" aria-label="Close">×</button>
+  <img alt="" draggable="false">
+</div>
 </body>
 </html>

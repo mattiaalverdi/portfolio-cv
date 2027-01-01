@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1010 86 870 395" width="870" height="395" font-family="'Segoe UI', Inter, Arial, sans-serif">
+<defs>
+  <linearGradient id="bgg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12201b"/><stop offset="1" stop-color="#0f1a17"/></linearGradient>
+  <linearGradient id="wsec" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fdcec" stop-opacity=".40"/><stop offset=".5" stop-color="#3f9fc0" stop-opacity=".55"/><stop offset="1" stop-color="#1d5f7a" stop-opacity=".78"/></linearGradient>
+  <linearGradient id="wtop" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a4e8f5" stop-opacity=".34"/><stop offset=".55" stop-color="#4fb3d1" stop-opacity=".30"/><stop offset="1" stop-color="#1f6f8c" stop-opacity=".42"/></linearGradient>
+  <linearGradient id="grass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a7047"/><stop offset=".5" stop-color="#2b5a3b"/><stop offset="1" stop-color="#224a31"/></linearGradient>
+  <linearGradient id="fall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d6f4fb" stop-opacity=".95"/><stop offset="1" stop-color="#4fb3d1" stop-opacity=".75"/></linearGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#6fd3a0" fill-opacity=".07"/></pattern>
+  <pattern id="wm" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V5" stroke="#e3b95b" stroke-opacity=".75" stroke-width="1.2"/></pattern>
+  <pattern id="slidep" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-25)"><path d="M0 0V6" stroke="#dff7ff" stroke-opacity=".55" stroke-width="1.4"/></pattern>
+  <marker id="arA" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6fd3a0"/></marker>
+  <marker id="arC" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e8795b"/></marker>
+  <marker id="arG" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e3b95b"/></marker>
+  <marker id="arW" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#bfeaf5"/></marker>
+  <marker id="arM" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8fb0a0"/></marker>
+  <filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000" flood-opacity=".45"/></filter>
+  <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3"/></filter>
+</defs>
+<rect x="0" y="0" width="1400" height="1100" fill="#0f1a17"/>
+<g filter="url(#sh)"><rect x="1020" y="96" width="850" height="375" rx="14" fill="#17261f" stroke="#2c4438"/></g>
+<text x="1040" y="126" fill="#6fd3a0" font-size="16" font-weight="700" letter-spacing="1">LEGEND</text>
+<line x1="1040" y1="136" x2="1850" y2="136" stroke="#2c4438"/>
+<circle cx="1052" cy="160.0" r="12" fill="#e3b95b"/><text x="1052" y="164.5" fill="#1b1405" font-size="13" font-weight="800" text-anchor="middle">1</text>
+<text x="1074" y="159.0" fill="#e6f2ec" font-size="14.5" font-weight="600">Beach −50</text>
+<text x="1074" y="175.0" fill="#8fb0a0" font-size="12.2">wraps the right side and the bottom</text>
+<circle cx="1052" cy="196.0" r="12" fill="#e3b95b"/><text x="1052" y="200.5" fill="#1b1405" font-size="13" font-weight="800" text-anchor="middle">2</text>
+<text x="1074" y="195.0" fill="#e6f2ec" font-size="14.5" font-weight="600">Step −300</text>
+<text x="1074" y="211.0" fill="#8fb0a0" font-size="12.2">first real step, next to the beach</text>
+<circle cx="1052" cy="232.0" r="12" fill="#e3b95b"/><text x="1052" y="236.5" fill="#1b1405" font-size="13" font-weight="800" text-anchor="middle">3</text>
+<text x="1074" y="231.0" fill="#e6f2ec" font-size="14.5" font-weight="600">Step −600</text>
+<text x="1074" y="247.0" fill="#8fb0a0" font-size="12.2">stair in sequence: −50 → −300 → −600</text>
+<circle cx="1052" cy="268.0" r="12" fill="#e3b95b"/><text x="1052" y="272.5" fill="#1b1405" font-size="13" font-weight="800" text-anchor="middle">4</text>
+<text x="1074" y="267.0" fill="#e6f2ec" font-size="14.5" font-weight="600">Water matrix on −1000</text>
+<text x="1074" y="283.0" fill="#8fb0a0" font-size="12.2">covers the whole −1000 zone (~1 m²)</text>
+<circle cx="1052" cy="304.0" r="12" fill="#e3b95b"/><text x="1052" y="308.5" fill="#1b1405" font-size="13" font-weight="800" text-anchor="middle">5</text>
+<text x="1074" y="303.0" fill="#e6f2ec" font-size="14.5" font-weight="600">Pit −1200</text>
+<text x="1074" y="319.0" fill="#8fb0a0" font-size="12.2">diagonal lens inside the −1000 zone</text>
+<circle cx="1052" cy="340.0" r="12" fill="#e3b95b"/><text x="1052" y="344.5" fill="#1b1405" font-size="13" font-weight="800" text-anchor="middle">6</text>
+<text x="1074" y="339.0" fill="#e6f2ec" font-size="14.5" font-weight="600">Pump zone −200</text>
+<text x="1074" y="355.0" fill="#8fb0a0" font-size="12.2">top lobe; one drop straight to −1000</text>
+<circle cx="1052" cy="376.0" r="12" fill="#e3b95b"/><text x="1052" y="380.5" fill="#1b1405" font-size="13" font-weight="800" text-anchor="middle">7</text>
+<text x="1074" y="375.0" fill="#e6f2ec" font-size="14.5" font-weight="600">Main pump deep intake</text>
+<text x="1074" y="391.0" fill="#8fb0a0" font-size="12.2">from the −1200 pit, along the bottom</text>
+<circle cx="1467" cy="160.0" r="12" fill="#e3b95b"/><text x="1467" y="164.5" fill="#1b1405" font-size="13" font-weight="800" text-anchor="middle">8</text>
+<text x="1489" y="159.0" fill="#e6f2ec" font-size="14.5" font-weight="600">Auxiliary pump intake</text>
+<text x="1489" y="175.0" fill="#8fb0a0" font-size="12.2">floating surface intake</text>
+<circle cx="1467" cy="196.0" r="12" fill="#e3b95b"/><text x="1467" y="200.5" fill="#1b1405" font-size="13" font-weight="800" text-anchor="middle">9</text>
+<text x="1489" y="195.0" fill="#e6f2ec" font-size="14.5" font-weight="600">Pipes pumps → filters</text>
+<text x="1489" y="211.0" fill="#8fb0a0" font-size="12.2">curved route (approx.)</text>
+<circle cx="1467" cy="232.0" r="12" fill="#e3b95b"/><text x="1467" y="236.5" fill="#1b1405" font-size="13" font-weight="800" text-anchor="middle">10</text>
+<text x="1489" y="231.0" fill="#e6f2ec" font-size="14.5" font-weight="600">Filters</text>
+<text x="1489" y="247.0" fill="#8fb0a0" font-size="12.2">tank 1 over tank 2 (1 mech.+UV, 2 bio.)</text>
+<circle cx="1467" cy="268.0" r="12" fill="#e3b95b"/><text x="1467" y="272.5" fill="#1b1405" font-size="13" font-weight="800" text-anchor="middle">11</text>
+<text x="1489" y="267.0" fill="#e6f2ec" font-size="14.5" font-weight="600">Stream +400</text>
+<text x="1489" y="283.0" fill="#8fb0a0" font-size="12.2">winding, top-right of the sketch</text>
+<circle cx="1467" cy="304.0" r="12" fill="#e3b95b"/><text x="1467" y="308.5" fill="#1b1405" font-size="13" font-weight="800" text-anchor="middle">12</text>
+<text x="1489" y="303.0" fill="#e6f2ec" font-size="14.5" font-weight="600">Waterfall</text>
+<text x="1489" y="319.0" fill="#8fb0a0" font-size="12.2">from the side wall, at the pit / pump zone corner</text>
+<circle cx="1467" cy="340.0" r="12" fill="#e3b95b"/><text x="1467" y="344.5" fill="#1b1405" font-size="13" font-weight="800" text-anchor="middle">13</text>
+<text x="1489" y="339.0" fill="#e6f2ec" font-size="14.5" font-weight="600">Rocky slope, calla lilies</text>
+<text x="1489" y="355.0" fill="#8fb0a0" font-size="12.2">soil + rocks, next to the waterfall (approx.)</text>
+<line x1="1040" y1="406.0" x2="1850" y2="406.0" stroke="#2c4438"/>
+<rect x="1040" y="418.0" width="15" height="11" rx="3" fill="#e8795b" fill-opacity="1"/><text x="1063" y="428.0" fill="#e6f2ec" font-size="12.5">Main pump</text>
+<rect x="1230" y="418.0" width="15" height="11" rx="3" fill="#e3b95b" fill-opacity="1"/><text x="1253" y="428.0" fill="#e6f2ec" font-size="12.5">Auxiliary pump</text>
+<rect x="1420" y="418.0" width="15" height="11" rx="3" fill="#4fb3d1" fill-opacity="0.6"/><text x="1443" y="428.0" fill="#e6f2ec" font-size="12.5">water</text>
+<rect x="1610" y="418.0" width="15" height="11" rx="3" fill="#6a563a" fill-opacity="1"/><text x="1633" y="428.0" fill="#e6f2ec" font-size="12.5">soil strata*</text>
+<text x="1040" y="458.0" fill="#8fb0a0" font-size="11.5">* strata illustrative. Depths in mm. Pond ~3 × 2 m.</text>
+</svg>

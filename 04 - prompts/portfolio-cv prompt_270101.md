@@ -98,6 +98,7 @@ risposte alle domande:
 5. a
 
 ### quest 2
+**ESITO q2:** Eseguita e pubblicata (beta 1.2.3): https://mattiaalverdi.github.io/portfolio-cv/ . Tasto lingua unico stile tema (causa: fetch JSON bloccato da file://, ora fallback incorporato), Projects di nuovo a 3 card affiancate con immagini 16/9 uniformi, atomi animati (campo magnetico) nelle card Skills ridotti del 30%, Core: Electrical design al posto di Custom PCB design. Workflow Pages aggiornato con i file nuovi.
 
 il tasto italiano inglese non funziona, non vedo la traduzione e nemmeno si attiva, ad ogni modo nel css c'è il tasto ita/eng adatto è simeile al tema chiaro scuro, non voglio due pulsanti separati.
 
@@ -113,4 +114,33 @@ in realtà mi piace però è troppo grande, quindi riducili del 30% e togli la s
 e aggiungi electrical design correlata alla tesi magistrale.
 
 con questi aggiornamenti fai il deploy on line così verifico da smartphone
+
+#### q2.1
+ottimo lavoro, per i progetti., ottimo lavoro col pulsante italiano/inglese
+ci sono degli errori di traduzione poco fluida, te li giro però intatno fai un check generale del testo. in particolare community è comunità, poi crescita continua invece di cresere di continuo.
+insomma umanizza e rendi più naturale la traduzione.
+
+in skills metti pure languages come card con gli atomi.
+
+la sezione in sklills di core strengths puoi ridurla un altro po, soprattutto in altezza, compattala.
+fai in modo che se il mouse non punta più su una skill strength, l'animazione dell'atomo torni alla dimensione ridotta.
+
+visualizzazione smartphone approvata.
+l'unica cosa da sistemare è l'icona del pulsate tema chiaro scuro chè è molto più piccolad dell icona di italiano inglese.
+sistemala e adattala alla dimensione del pulsante.
+un altro bug, se metto lo schermo in orizzontale mantieni le due righe dell'intestazione dei pulsanti (italiano/inglese e tema chiaro/scuro) allineate correttamente.
+
+un altro bug nella visualizzazione desktop(lo stesso dello smarphone in orizzontale): 
+![1798826152950](image/portfolio-cvprompt_270101/1798826152950.png)
+i pulstanti escono dalla visualizzazione.
+metti dei margini di sicurezza per far in modo che se la finestra viene ridimensionata i pulsanti rimangano sempre visibili all'interno della visualizzazione.
+quindi se hai sufficiente spazio fai 1 riga, altrimenti mantieni 2 se lo spazio non è sufficiente o non sei sicuro.
+quindi stiamo nel giusto e cerca di mantenere sempre i pulsanti visibili e allineati correttamente sia in orizzontale che in verticale.
+
+ora:
+1. sistema secondo i commenti fatti
+2. integra il progetto turtle pond che vedi nella directory 03 -turtlepond nel portfolio.
+   1.  linka la pagina a tutte le pagine del portfolio dove è pertinente.
+   2.  adegua lo stile della pagina al portfolio. quindi colori palette e css.
+
 ---

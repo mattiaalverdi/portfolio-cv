@@ -1,5 +1,35 @@
 # CHANGE LOG — NewCVStructure
 
+## Iterazione 33 — 2027-01-01 (q3: Turtle Pond, frammenti)
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| CREA | `src/turtlepond/_frag-card.html`, `_frag-detail.html`, `_frag-i18n.json` | Card 04 e dettaglio `detail-4`, chiavi EN/IT da unire a content*.json |
+| CREA | `src/turtlepond/turtlepond.css`, `turtlepond.js` | Stili specifici, lightbox e viewer zoom/pan |
+| CREA | `src/tools/gen_turtlepond_frag.py` | Generatore dei frammenti |
+| CREA | `src/img/turtlepond/` | Foto full e thumb, 3 SVG infografica, card.jpg |
+| MOD | `.github/workflows/pages.yml` | Trigger e copia di `turtlepond.css/js` in `public/turtlepond/` |
+
+
+## Iterazione 33 — 2027-01-01 (q2.1: Turtle Pond come 4° progetto)
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| MOD | `src/index.html` | card 04, section detail-4, overlay, link CSS/JS, pulsante Beyond work, originLabels beyond, fix deep link (hash letto prima di replaceState) |
+| MOD | `src/styles.css` | Projects in griglia 2x2 sopra 800 px |
+| MOD | `src/source/content/content.json`, `content.it.json` | +184 chiavi Turtle Pond, `back.origin.beyond`, `projects.intro` a 4 progetti |
+| MOD | `src/i18n-data.js` | rigenerato |
+| DEL | `src/turtlepond/_frag-*` | frammenti integrati |
+## Iterazione 32 — 2027-01-01 (q2.1: beta 1.2.4)
+
+| Azione | File / Percorso | Note |
+|--------|-----------------|------|
+| MOD | `src/source/content/content.it.json` | ~37 testi IT umanizzati, beta 1.2.4, chiave `skills.languages.title` |
+| MOD | `src/source/content/content.json` | beta 1.2.4, chiave `skills.languages.title` |
+| MOD | `src/i18n-data.js` | rigenerato |
+| MOD | `src/index.html` | card Languages, icone `.btn-icon`, `fitHeader()`, BETA 1.2.4 |
+| MOD | `src/styles.css` | header a 1-2 righe con safe-area, pulsanti uniformi |
+| MOD | `src/atom.css`, `src/atom.js` | Core strengths compatto; reset atomo su mouse/touch uscita |
 ## Iterazione 31 — 2027-01-01 (q2: atomi animati nelle card skill, PCB -> Electrical design)
 
 | Azione | File / Percorso | Note |

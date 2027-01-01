@@ -16,6 +16,8 @@ on:
       - "src/atom-mini.js"
       - "src/i18n-data.js"
       - "src/img/**"
+      - "src/turtlepond/turtlepond.css"
+      - "src/turtlepond/turtlepond.js"
       - "src/media/**"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
@@ -52,6 +54,8 @@ jobs:
           cp src/atom.js src/atom.css src/atom-mini.js src/i18n-data.js public/
           cp -r "src/img" public/img
           cp -r "src/media" public/media
+          mkdir -p public/turtlepond
+          cp src/turtlepond/turtlepond.css src/turtlepond/turtlepond.js public/turtlepond/
           mkdir -p public/source/content
           cp src/source/content/content.json src/source/content/content.it.json public/source/content/
       - name: Upload Pages artifact

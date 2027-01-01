@@ -68,6 +68,17 @@
     b.addEventListener("click", () => { const un = sel === k && locked; setSel(un ? -1 : k, !un); });
   });
 
+  // Uscita del puntatore dal blocco (atomo + legenda + pulsante progetto) o tap fuori: torna alla dimensione ridotta, anche se bloccato
+  const layout = cv.closest(".atom-layout") || list.parentElement;
+  const release = () => { if (sel >= 0) setSel(-1, false); };
+  layout.addEventListener("pointerleave", (e) => { if (e.pointerType === "mouse" || e.pointerType === "pen") release(); });
+  layout.addEventListener("mouseleave", release);
+  layout.addEventListener("focusout", (e) => { if (!layout.contains(e.relatedTarget)) release(); });
+  document.addEventListener("pointerdown", (e) => { if (e.pointerType !== "mouse" && !layout.contains(e.target)) release(); });
+  document.addEventListener("touchend", (e) => { if (!layout.contains(e.target)) release(); }, { passive: true });
+  btns.forEach((b) => b.addEventListener("mouseleave", () => { if (!locked) release(); }));
+  cv.addEventListener("pointerleave", () => { if (!locked) release(); });
+
   const pt = (e) => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) * W / r.width, (e.clientY - r.top) * W / r.height]; };
   const find = (e) => {
     const [x, y] = pt(e); let b, bd = 1e9;

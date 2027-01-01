@@ -1736,8 +1736,8 @@ body[data-theme="light"] .button-primary, body[data-theme="light"] .button-prima
 body[data-theme="light"] .button-primary:hover { background: var(--tint-l); }
 
 /* ===== Beta 1.2.3 (q1.2): Projects, pulsanti cliccabili, header ===== */
-/* Projects: 3 card affiancate come nella 1.2.2, immagini identiche (rapporto fisso, senza crop); 1 colonna sotto 800px */
-.project-list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; align-items: stretch; }
+/* Projects: 4 card in griglia 2x2, immagini identiche (rapporto fisso, senza crop); 1 colonna sotto 800px */
+.project-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem; align-items: stretch; }
 .project-card { padding: clamp(1.1rem, 1.8vw, 1.6rem); display: flex; flex-direction: column; }
 .project-card .project-thumb { display: block; width: 100%; max-width: none; height: auto; max-height: none; aspect-ratio: 16 / 9; margin: 0 0 0.9rem; object-fit: contain; object-position: center; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; }
 .project-card .project-topline { flex-wrap: wrap; align-items: center; gap: 0.3rem 0.8rem; }
@@ -1807,4 +1807,35 @@ body .button.button-primary:active, body .button.button-quiet:active { transform
   .wordmark { font-size: 1rem; }
   .site-header .beta-label { padding: 0.1rem 0.45rem; font-size: 0.7rem; }
   .lang-toggle { gap: 0.25rem; padding: 0 0.45rem !important; }
+}
+
+/* ===== Beta 1.2.4: intestazione con margini di sicurezza e due righe solo se serve ===== */
+.site-header {
+  box-sizing: border-box; max-width: 100%;
+  padding-left: max(1.5rem, calc((100% - var(--width)) / 2), env(safe-area-inset-left));
+  padding-right: max(1.5rem, calc((100% - var(--width)) / 2), env(safe-area-inset-right));
+}
+/* Lingua e tema: stessa altezza e stessa dimensione dell'icona */
+.site-header .theme-toggle { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; height: 2.75rem; min-height: 2.75rem; flex: 0 0 auto; line-height: 1; }
+.btn-icon { display: inline-grid; place-items: center; flex: 0 0 auto; width: 1.4rem; height: 1.4rem; font-size: 1.15rem; line-height: 1; }
+.btn-icon svg { display: block; width: 100%; height: 100%; }
+.site-header.is-compact {
+  flex-wrap: wrap; align-items: center; gap: 0.2rem 0.6rem; min-height: 0; padding-top: 0.4rem; padding-bottom: 0;
+  padding-left: max(1rem, env(safe-area-inset-left)); padding-right: max(1rem, env(safe-area-inset-right));
+}
+.site-header.is-compact .wordmark { order: 1; margin-right: 0; }
+.site-header.is-compact .beta-label { order: 2; margin-right: 0; }
+.site-header.is-compact .theme-toggle { order: 3; margin-left: auto; width: 2.75rem; min-width: 2.75rem; padding: 0 !important; }
+.site-header.is-compact .theme-toggle .theme-text { display: none; }
+.site-header.is-compact .lang-toggle { order: 4; margin-left: 0; width: auto; padding: 0 0.6rem !important; gap: 0.3rem; }
+.site-header.is-compact nav { order: 5; flex: 0 0 100%; width: 100%; max-width: 100%; min-width: 0; gap: 1.1rem; padding: 0; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; }
+.site-header.is-compact nav::-webkit-scrollbar { display: none; }
+.site-header.is-compact nav button { min-height: 2.75rem; padding: 0 0.1rem; }
+@media (max-width: 400px) {
+  .site-header.is-compact { gap: 0.2rem 0.35rem; padding-left: max(0.75rem, env(safe-area-inset-left)); padding-right: max(0.75rem, env(safe-area-inset-right)); }
+  .site-header.is-compact .lang-toggle { padding: 0 0.45rem !important; }
+}
+/* Smartphone in orizzontale: intestazione non fissa per non togliere altezza al contenuto */
+@media (max-height: 480px) and (orientation: landscape) {
+  .site-header { position: relative; }
 }
